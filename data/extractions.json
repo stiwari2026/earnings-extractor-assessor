@@ -1781,5 +1781,96 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/leds-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/0001193125-26-479475-index.htm",
     "saved_at": "2026-11-29T06:08:13+08:00"
+  },
+  {
+    "cik": "1943896",
+    "company": "Rubrik, Inc.",
+    "accession": "0001943896-26-000063",
+    "release_date": "2026-11-30",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 461.514,
+        "unit": "USD millions",
+        "quote": "Total revenue | 461,514"
+      },
+      "operating_income": {
+        "value": -58.409,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (58,409)"
+      },
+      "net_income": {
+        "value": -48.674,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (48,674)"
+      },
+      "diluted_eps": {
+        "value": -0.23,
+        "unit": "USD per share",
+        "quote": "Net loss per share, basic and diluted | $ | (0.23)"
+      }
+    },
+    "guidance": {
+      "text": "Rubrik expects revenue of $456 million to $458 million for the fourth quarter of fiscal 2027.",
+      "quote": "Revenue of $456 million to $458 million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The release says third quarter revenue grew 32% year-over-year to $461.5 million.",
+        "quote": "Third quarter revenue grew 32% year-over-year to $461.5 million"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CFO says Subscription ARR grew 32% while its contribution margin expanded by over 600 basis points and free cash flow was $96 million.",
+        "quote": "Growing Subscription ARR 32% while expanding Subscription ARR contribution margin by over 600 basis points and generating $96 million of free cash flow demonstrates strong growth at scale combined with operating leverage."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CFO says the company is raising its outlook for the full year.",
+        "quote": "We are raising our outlook for the full year and look forward to ending the year strong."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO says the third quarter results show the company's momentum and that it is more confident than ever in the opportunity ahead.",
+        "quote": "Our third quarter results clearly demonstrate Rubrik’s momentum, and we are more confident than ever in the opportunity ahead"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of momentum and confidence, and the CFO of strong growth at scale and a raised full-year outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1943896-0001943896-26-000063.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/0001943896-26-000063-index.htm",
+    "saved_at": "2026-12-02T06:08:16+08:00"
+  },
+  {
+    "cik": "2145371",
+    "company": "Quantum Space, Inc.",
+    "accession": "0001213900-26-124660",
+    "release_date": "2026-11-30",
+    "period_end": "2026-11-30",
+    "period_label": "no quarterly results given (audited years ended 31 December 2025 and 2024)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/2145371-0001213900-26-124660.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea031258801ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/0001213900-26-124660-index.htm",
+    "saved_at": "2026-12-02T06:08:16+08:00"
   }
 ]

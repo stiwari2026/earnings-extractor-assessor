@@ -1,0 +1,228 @@
+Company: Citi Trends Inc (CIK 1318484)
+Accession: 0001104659-26-133049
+Results released: 2026-12-01
+Press release: https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/tm2630856d1_ex99-1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/0001104659-26-133049-index.htm
+Saved: 2026-12-03T06:08:04+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 tm2630856d1_ex99-1.htm EXHIBIT 99.1
+Exhibit 99.1
+CITITRENDS REPORTS 7.3% COMPARABLE STORE SALES GROWTH IN Q3 2026, ITS NINTH CONSECUTIVE QUARTER OF GROWTH
+Q3 2026 total sales increased 7.9% to $212.6 million, and comparable store sales increased 18.1% on a two-year basis
+Net Income for the first nine months improved $2.7 million from prior year to $0.5 million, and adjusted EBITDA* rose $16.5 million to $20.4 million
+Updated Fiscal 2026 outlook includes 9% to 10% comparable store sales growth and $38 million to $40 million of adjusted EBITDA*
+SAVANNAH, GA (December 1, 2026) — Citi Trends, Inc. (NASDAQ: CTRN), a leading off-price value retailer of apparel, accessories and home trends primarily for Black families in the United States, today reported results for the third quarter ended October 31, 2026. For purposes of comparison, unless otherwise stated, metrics in this release are compared to the 13-week quarter and 39-week year-to-date period ended November 1, 2025.
+CITITRENDS Brand Promise:
+Styles That See You, Prices That Amaze You and Trends That Tell Your Story
+Chief Executive Officer Comments
+Ken Seipel, Chairman and Chief Executive Officer said: “I am pleased to report another strong quarter, with comparable store sales increasing 7.3%, or 18.1% on a two-year basis, marking our ninth consecutive quarter of comparable store sales growth. Results were driven by a strong back-to-school season, a higher average basket and increased transactions in the quarter. Our loyal CITITRENDS customers are resilient and consistently respond to our trend-right, balanced, three-tiered merchandise assortment all at compelling values, which has in turn allowed us to improve profitability and generate consistent returns to shareholders.
+Our holiday season is off to a good start following a strong Thanksgiving week and we remain confident in the season ahead. Our compelling assortment, exceptional values and culturally relevant gifting bring our brand promise to life. Our holiday marketing campaign, “Your Culture, Your Way,” celebrates our customers across social media and out-of-home channels. And since the July launch of the CRM platform, our Insiders Club has enrolled more than one million members, strengthening our direct connection with our most engaged customers.
+We are making continued progress on our strategic transformation, focused on disciplined execution, sales flow-through to profit and sustainable growth. We are deepening our relationship with our core Black consumer through relevant merchandising and marketing, while elevating the in-store experience, strengthening our leadership team and maintaining a strong, debt-free balance sheet. Together, we believe these strengths position Citi Trends to deliver meaningful long-term shareholder value.”
+Financial Highlights – Third Quarter 2026
+· | Total sales of $212.6 million increased $15.6 million, or 7.9% vs. Q3 2025; comparable store sales increased 7.3% compared to Q3 2025 driven by increases in average basket and transaction count
+· | Gross margin of 40.0% an increase of 110 basis points vs. Q3 2025 due to improved merchandise margin and investments to reduce shrink, slightly offset by higher freight due to increased fuel surcharges
+· | SG&A expense dollars of $86.2 million, $84.1 million as adjusted*, or 39.5% of sales vs. Q3 2025 SG&A expense of $79.3 million, or $78.0 million as adjusted*, or 39.6% of sales; dollar increase to last year was due to store and DC expenses to support higher sales and to prepare for the Q4 holiday, new store expenses and higher rent from increased triple net expenses. Q3 2026 included approximately $1.8 million, or 90 basis points, of non-recurring items
+· | Net loss of $6.4 million or adjusted net loss* of $4.3 million vs. net loss of $6.9 million in Q3 2025, or adjusted net loss* of $5.5 million
+· | Adjusted EBITDA* of $1.0 million, an increase of $2.3 million compared to adjusted EBITDA* loss of $1.4 million in Q3 2025
+· | Real Estate: Opened five stores and closed two, ending the period with 597 locations. Remodeled 15 stores, completing 66 remodels for the year
+· | Cash of $50.2 million at quarter-end, with no debt and no borrowings under a $75 million credit facility
+· | Merchandise inventory was $141.5 million at the end of the quarter, an increase of 14.6% vs. Q3 2025, driven primarily by assortment mix as we execute our good, better, best merchandise strategy plus the impact of inventory for new stores
+Financial Highlights – 39 weeks ended October 31, 2026
+· | Total sales of $655.1 million increased $65.6 million, or 11.1% vs. 2025; comparable store sales increased 10.6% compared to 2025, 20.6% on a two-year basis
+· | Net income of $0.5 million, $5.7 million as adjusted*, vs. net loss of $2.2 million in 2025, including the $11.0 million gain on the sale of the Savannah office building in Q2 2025, or adjusted net loss* of $8.5 million
+· | Adjusted EBITDA* of $20.4 million compared to adjusted EBITDA* of $3.9 million in 2025; improvement to last year of $16.5 million driven by higher sales, 70 basis point increase in gross margin rate and 180 basis points of SG&A leverage
+Capital Allocation Update
+The Company recently took steps to eliminate its $100 million shelf registration statement and intends to resume repurchasing shares pursuant to the $40 million of authorization remaining under the Company’s share repurchase program. Together, these actions reflect the Company’s commitment to a balanced and disciplined capital allocation framework, designed to deploy capital where it can create the greatest long-term shareholder value while maintaining financial flexibility and returning excess capital to shareholders when appropriate.
+Fiscal 2026 Outlook
+The Company is updating its outlook for fiscal 2026 to incorporate third quarter results. Resulting outlook for fiscal 2026 compared to fiscal 2025 is as follows:
+· | Expecting full year comparable store sales growth in the range of 9% to 10%. Total sales growth is expected to be 10% to 11% for the year
+· | Gross margin is expected to expand approximately 80 to 90 basis points, on merchandise margin expansion and lower shrink expense
+· | Adjusted SG&A* is expected to leverage approximately 120 to 140 basis points
+· | Adjusted EBITDA* is expected to be in the range of $38 million to $40 million; at the midpoint, adjusted EBITDA margin* is expected to expand by approximately 220 basis points
+· | New store count for 2026 is expected to be approximately 20 stores. The company has completed 66 remodels in 2026
+· | Capital expenditures are expected to be in the range of $35 million to $37 million, with the majority of the spend on new stores and remodels
+While the Company does not provide quarterly guidance, given where it is in its fiscal year, it is offering the following comments about the fourth quarter of fiscal 2026:
+· | Q4 comparable store sales are expected to grow by mid to high single-digits compared to Q4 2025
+· | Q4 gross margin is expected to be in the range of 40% to 41%
+· | SG&A is expected to be approximately $85 million
+· | Q4 EBITDA* is expected to be in the range of $18 million to $20 million
+Investor Conference Call and Webcast
+CITITRENDS will host a conference call today at 9:00 a.m. ET. The live broadcast of CITITRENDS’ conference call will be available online at the Company’s website, cititrends.com, under the Investor Relations section, beginning today at 9:00 a.m. ET. The online replay will follow shortly after the call and will be available for replay for one year.
+The live conference call can also be accessed by dialing (877) 407-0779. A replay of the conference call will be available until December 8, 2026, by dialing (844) 512-2921 and entering the passcode,13763275.
+During the conference call, the Company may discuss and answer questions concerning business and financial developments and trends that have occurred after quarter-end. The Company’s responses to questions, as well as other matters discussed during the call, may contain or constitute information that has not been disclosed previously.
+*Non-GAAP Financial Measures
+The historical non-GAAP financial measures discussed herein are reconciled to their corresponding GAAP measures at the end of this press release. The Company is unable to provide a full reconciliation of the forward-looking non-GAAP financial measures under the header “Fiscal 2026 Outlook” without unreasonable effort because it is not possible to predict certain of its adjustment items with a reasonable degree of certainty. This information is dependent upon future events and may be outside of the Company’s control and its unavailability could have a significant impact on its financial results.
+About CITITRENDS
+Citi Trends, Inc. is a leading off-price value retailer of apparel, accessories and home trends primarily for Black families in the United States. The CITITRENDS brand promise is clear: styles that see you, prices that amaze you and trends that tell your story. The Company operates 597 stores located in 33 states. For more information, visit cititrends.com or your local store.
+Forward-Looking Statements
+All statements other than historical facts contained in this news release, including statements regarding the Company’s future financial results and position, business policy and plans, objectives and expectations of management for future operations and capital allocation expectations, are forward-looking statements as defined in the Private Securities Litigation Reform Act of 1995 that are subject to material risks and uncertainties. The words “believe,” “may,” “could,” “plans,” “estimate,” “expects,” “continue,” “anticipate,” “intend,” “expect,” “upcoming,” “trend,” “guidance,” “outlook” and similar expressions, as they relate to the Company, are intended to identify forward-looking statements, although not all forward-looking statements contain such language. Statements with respect to earnings, sales or new store guidance, including under the section “Fiscal 2026 Outlook” and our ability to deliver on such financial outlook are forward-looking statements. Investors are cautioned that any such forward-looking statements are subject to the finalization of the Company’s quarter-end financial and accounting procedures, are not guarantees of future performance or results, and are inherently subject to risks and uncertainties, some of which cannot be predicted or quantified. Actual results or developments may differ materially from those included in the forward-looking statements as a result of various factors which are discussed in our Annual Reports and Quarterly Reports on Forms 10-K and 10-Q, respectively, and any amendments thereto, filed with the Securities and Exchange Commission. These risks and uncertainties include, but are not limited to, uncertainties relating to general economic conditions, including inflation, energy and fuel costs, unemployment levels, and any deterioration whether caused by acts of war, terrorism, political or social unrest (including any resulting store closures, damage or loss of inventory) or other factors; changes in market interest rates and market levels of wages; the imposition of new taxes on imports, new tariffs and changes in existing tariff rates; the imposition of new trade restrictions and changes in existing trade restrictions or trade relationships; impacts of natural disasters such as hurricanes; uncertainty and economic impact of pandemics, epidemics or other public health emergencies; transportation and distribution delays or interruptions; changes in freight rates; the Company’s ability to attract and retain workers; the Company’s ability to negotiate effectively the cost and purchase of merchandise inventory risks due to shifts in market demand and to manage inventory shrinkage; the Company’s ability to gauge fashion trends and changing consumer preferences; consumer confidence and changes in consumer spending patterns; competition within the industry; competition in the Company’s markets; the duration and extent of any economic stimulus programs; changes in product mix; interruptions in suppliers’ businesses; risks related to cybersecurity, data privacy and intellectual property; temporary changes in demand due to weather patterns; seasonality of the Company’s business; the results of pending or threatened litigation; delays and costs associated with building, remodeling, assuming leases, opening and operating new stores; delays and costs associated with building, and opening or expanding new or existing distribution centers; changes in regulator’s requirements or stakeholder’s expectations on environmental, social and sustainability related topics; challenges in effectively managing the use of artificial intelligence; strategic transactions that could negatively impact our liquidity, increase our expenses, or present significant distractions to management; and debt and equity market conditions, including the ability to access capital markets on favorable terms or at all. Any forward-looking statements by the Company, with respect to guidance, the repurchase of shares pursuant to a share repurchase program, or otherwise, are intended to speak only as of the date such statements are made. Except as required by applicable law, including the securities laws of the United States and the rules and regulations of the Securities and Exchange Commission, the Company does not undertake to publicly update any forward-looking statements in this news release or with respect to matters described herein, whether as a result of any new information, future events or otherwise.
+Contact:
+Tom Filandro
+ICR, Inc.
+CitiTrendsIR@icrinc.com
+CITI TRENDS, INC.
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (unaudited)
+(in thousands, except per share data)
+Third Quarter
+2026 | 2025 | 2024
+Net sales | $ | 212,647 | $ | 197,091 | $ | 179,066
+Cost of sales (exclusive of depreciation shown separately below) | (127,624 | ) | (120,462 | ) | (107,833 | )
+Selling, general and administrative expenses | (86,159 | ) | (79,346 | ) | (74,730 | )
+Depreciation | (5,639 | ) | (4,627 | ) | (4,755 | )
+Asset impairment | - | - | (574 | )
+Income (loss) from operations | (6,775 | ) | (7,344 | ) | (8,826 | )
+Interest income | 507 | 541 | 482
+Interest expense | (86 | ) | (91 | ) | (79 | )
+Income (loss) before income taxes | (6,354 | ) | (6,894 | ) | (8,423 | )
+Income tax benefit | - | - | 1,271
+Net income (loss) | $ | (6,354 | ) | $ | (6,894 | ) | $ | (7,152 | )
+Basic net income (loss) per common share | $ | (0.78 | ) | $ | (0.86 | ) | $ | (0.86 | )
+Diluted net income (loss) per common share | $ | (0.78 | ) | $ | (0.86 | ) | $ | (0.86 | )
+Weighted average number of shares outstanding
+Basic | 8,195 | 8,050 | 8,356
+Diluted | 8,195 | 8,050 | 8,356
+Thirty-Nine Weeks Ended
+October 31, 2026 | November 1, 2025 | November 2, 2024
+Net sales | $ | 655,137 | $ | 589,569 | $ | 541,907
+Cost of sales (exclusive of depreciation shown separately below) | (391,997 | ) | (356,857 | ) | (343,710 | )
+Selling, general and administrative expenses | (248,200 | ) | (233,138 | ) | (222,721 | )
+Depreciation | (16,193 | ) | (13,545 | ) | (14,331 | )
+Asset impairment | - | (327 | ) | (1,835 | )
+Gain on insurance | 146 | - | -
+Gain on sale of building | - | 10,960 | -
+Income (loss) from operations | (1,107 | ) | (3,338 | ) | (40,690 | )
+Interest income | 1,695 | 1,388 | 1,942
+Interest expense | (261 | ) | (255 | ) | (238 | )
+Income (loss) before income taxes | 327 | (2,205 | ) | (38,986 | )
+Income tax (expense) benefit | 142 | - | 9,995
+Net income (loss) | $ | 469 | $ | (2,205 | ) | $ | (28,991 | )
+Basic net income (loss) per common share | $ | 0.06 | $ | (0.27 | ) | $ | (3.49 | )
+Diluted net income (loss) per common share | $ | 0.06 | $ | (0.27 | ) | $ | (3.49 | )
+Weighted average number of shares outstanding
+Basic | 8,168 | 8,039 | 8,315
+Diluted | 8,499 | 8,039 | 8,315
+CITI TRENDS, INC.
+CONDENSED CONSOLIDATED BALANCE SHEETS (unaudited)
+October 31, 2026 | November 1, 2025
+Assets:
+Cash and cash equivalents | 50,210 | $ | 51,098
+Inventory | 141,519 | 123,536
+Prepaid and other current assets | 16,596 | 17,458
+Property and equipment, net | 63,621 | 53,161
+Operating lease right of use assets | 233,759 | 217,187
+Other noncurrent assets | 2,238 | 1,820
+Total assets | $ | 507,943 | $ | 464,260
+Liabilities and Stockholders' Equity:
+Accounts payable | $ | 115,286 | $ | 97,986
+Current operating lease liabilities | 46,893 | 43,585
+Accrued liabilities | 32,453 | 36,268
+Other current liabilities | 1,881 | 2,008
+Noncurrent operating lease liabilities | 189,416 | 174,453
+Other noncurrent liabilities | 2,430 | 2,130
+Total liabilities | 388,359 | 356,430
+Total stockholders' equity | 119,584 | 107,830
+Total liabilities and stockholders' equity | $ | 507,943 | $ | 464,260
+CITI TRENDS, INC.
+RECONCILIATION OF NON-GAAP FINANCIAL MEASURES (unaudited)
+(in thousands, except per share data)
+The Company uses certain financial measures, including adjusted SG&A, adjusted net income (loss), adjusted EBITDA, and adjusted EBITDA margin to understand and evaluate the Company’s current operating performance and to allow for period-to-period comparisons. The Company believes these non-GAAP financial measures provide meaningful supplemental information about our financial results to investors. These non-GAAP measures may not be comparable to similarly titled non-GAAP measures of other companies and should be considered in addition to and not as a substitute for, or superior to, any measure of performance, cash flow or liquidity prepared in accordance with GAAP. These Non-GAAP measures have no standardized meanings and are not defined by GAAP. The Company is providing a reconciliation of each of these non-GAAP financial measures to their most comparable financial measures on a GAAP basis.
+Beginning in 2026 the Company updated its definition of Adjusted Net Income, Adjusted EBITDA and Adjusted SG&A to include an addback of equity-based compensation expense. Equity-based compensation is a non-cash expense that the Company does not use to assess core profitability and the Company believes excluding equity-based compensation will improve comparability and provide greater transparency of cash generated from operations. Prior period information presented has been adjusted to reflect this change.
+During Q1 2026, the Company announced to its associates a workforce model transition program designed to shift the Company from a location-flexible workforce model adopted in 2020 to an office-based workforce model concentrated in Savannah and New York. The program requires relocation of approximately 30 leadership and associate roles in certain support functions. Implementation, beginning in Q2 2026, will result in costs including severance, relocation assistance, and recruiting costs. The program is expected to be completed during Q1 2027, with no further implementation expenses to be incurred after that time frame.
+Third Quarter
+October 31, 2026 | November 1, 2025
+Reconciliation of Adjusted SG&A
+SG&A | $ | (86,159 | ) | $ | (79,346 | )
+Equity based compensation | 1,373 | 1,550
+Leadership succession2 | 317 | —
+Workforce model transition | 280 | —
+M&A evaluation costs6 | 130 | —
+Cyber incident expenses3 | — | (195 | )
+Adjusted SG&A | $ | (84,059 | ) | $ | (77,991 | )
+Third Quarter
+October 31, 2026 | November 1, 2025
+Reconciliation of Adjusted Net Income (Loss)
+Net (loss) income | $ | (6,354 | ) | $ | (6,894 | )
+Equity based compensation | 1,373 | 1,550
+Leadership succession2 | 317 | —
+Workforce model transition | 280 | —
+M&A evaluation costs6 | 130 | —
+Cyber incident expenses3 | — | (195 | )
+Tax effect | — | —
+Adjusted net income (loss) | $ | (4,254 | ) | $ | (5,539 | )
+Third Quarter
+October 31, 2026 | November 1, 2025
+Reconciliation of Adjusted EBITDA
+Net income (loss) | $ | (6,354 | ) | $ | (6,894 | )
+Interest income | (507 | ) | (541 | )
+Interest expense | 86 | 91
+Income tax expense | — | —
+Depreciation | 5,639 | 4,627
+Equity based compensation | 1,373 | 1,550
+Leadership succession2 | 317 | —
+Workforce model transition | 280 | —
+M&A evaluation costs6 | 130 | —
+Cyber incident expenses3 | — | (195 | )
+Adjusted EBITDA | $ | 964 | $ | (1,362 | )
+Third Quarter
+October 31, 2026 | November 1, 2025
+Adjusted EBITDA Margin
+Sales | $ | 212,647 | $ | 197,091
+Adjusted EBITDA | 964 | (1,362 | )
+Adjusted EBITDA margin | 0.5 | % | -0.7 | %
+Thirty-Nine Weeks Ended
+October 31, 2026 | November 1, 2025
+Reconciliation of Adjusted SG&A
+SG&A | $ | (248,200 | ) | $ | (233,138 | )
+Equity based compensation | 4,128 | 4,001
+Leadership succession2 | 583 | —
+Workforce model transition | 369 | —
+Shareholder matters4 | 215 | 146
+M&A evaluation costs6 | 130 | —
+Lease termination fee5 | — | 390
+Severance1 | — | 388
+Cyber incident expenses3 | — | (597 | )
+Adjusted SG&A | $ | (242,775 | ) | $ | (228,810 | )
+Thirty-Nine Weeks Ended
+October 31, 2026 | November 1, 2025
+Reconciliation of Adjusted Net income (loss)
+Net income | $ | 469 | $ | (2,205 | )
+Gain on sale of building | — | (10,960 | )
+Gain on insurance | (146 | ) | —
+Asset impairment | — | 327
+Equity based compensation | 4,128 | 4,001
+Leadership succession2 | 583 | —
+Workforce model transition | 369 | —
+Shareholder matters4 | 215 | 146
+M&A evaluation costs6 | 130 | —
+Lease termination fee5 | — | 390
+Severance1 | — | 388
+Cyber incident expenses3 | — | (597 | )
+Tax effect | — | —
+Adjusted net income (loss) | $ | 5,748 | $ | (8,510 | )
+Thirty-Nine Weeks Ended
+October 31, 2026 | November 1, 2025
+Reconciliation of Adjusted EBITDA
+Net income | $ | 469 | $ | (2,205 | )
+Interest income | (1,695 | ) | (1,388 | )
+Interest expense | 261 | 255
+Income tax expense | (142 | ) | —
+Depreciation | 16,193 | 13,545
+Gain on sale of building | — | (10,960 | )
+Gain on insurance | (146 | ) | —
+Asset impairment | — | 327
+Equity based compensation | 4,128 | 4,001
+Leadership succession2 | 583 | —
+Workforce model transition | 369 | —
+Shareholder matters4 | 215 | 146
+M&A evaluation costs6 | 130 | —
+Severance1 | — | 388
+Lease termination fee5 | — | 390
+Cyber incident expenses3 | — | (597 | )
+Adjusted EBITDA | $ | 20,365 | $ | 3,902
+1 Represents severance and related costs resulting from the CEO transition and subsequent implementation of CEO-led organizational changes.
+2 Represents executive search costs incurred related to succession planning for our key leadership roles.
+3 Represents costs associated with the cyber disruption of the Company's back office and distribution center IT systems in January 2023.
+4 Represents costs related to requests and inquiries from a significant shareholder.
+5 Represents a lease termination fee associated with the closure of a store.
+6 Represents incremental legal fees associated with evaluating and pursuing potential M&A opportunities, including opportunities that did not result in a completed transaction.

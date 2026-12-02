@@ -1872,5 +1872,143 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea031258801ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/0001213900-26-124660-index.htm",
     "saved_at": "2026-12-02T06:08:16+08:00"
+  },
+  {
+    "cik": "1569345",
+    "company": "Sprinklr, Inc.",
+    "accession": "0001569345-26-000046",
+    "release_date": "2026-12-02",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 215.544,
+        "unit": "USD millions",
+        "quote": "Total revenue | 215,544"
+      },
+      "operating_income": {
+        "value": 13.159,
+        "unit": "USD millions",
+        "quote": "Operating income | 13,159"
+      },
+      "net_income": {
+        "value": 6.065,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 6,065"
+      },
+      "diluted_eps": {
+        "value": 0.03,
+        "unit": "USD per share",
+        "quote": "Net income per share, diluted | $ | 0.03"
+      }
+    },
+    "guidance": {
+      "text": "Sprinklr expects total revenue of $214.0 million to $215.0 million for the fourth fiscal quarter ending 31 January 2027.",
+      "quote": "Total revenue between $214.0 million and $215.0 million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The release says total revenue for the third quarter was $215.5 million, down 2% year-over-year from $219.1 million.",
+        "quote": "Total revenue for the third quarter was $215.5 million, down from $219.1 million one year ago, down 2% year-over-year."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The release says subscription revenue was $196.2 million, up 3% year-over-year from $190.3 million.",
+        "quote": "Subscription revenue for the third quarter was $196.2 million, up from $190.3 million one year ago, an increase of 3% year-over-year."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The release says GAAP operating income was $13.2 million against $11.6 million a year ago, and GAAP operating margin was 6% against 5%.",
+        "quote": "Third quarter GAAP operating income was $13.2 million, compared to $11.6 million one year ago."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says four consecutive quarters of improved execution give confidence, while work remains ahead.",
+        "quote": "While we still have work ahead, four consecutive quarters of improved execution give us confidence that our Unified CXM-platform is resonating with customers."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO speaks of continued progress and confidence, but also says the company still has work ahead."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1569345-0001569345-26-000046.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1569345/000156934526000046/live10qearningsrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1569345/000156934526000046/0001569345-26-000046-index.htm",
+    "saved_at": "2026-12-03T06:08:04+08:00"
+  },
+  {
+    "cik": "1318484",
+    "company": "Citi Trends Inc",
+    "accession": "0001104659-26-133049",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 212.647,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 212,647"
+      },
+      "operating_income": {
+        "value": -6.775,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | (6,775"
+      },
+      "net_income": {
+        "value": -6.354,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | (6,354"
+      },
+      "diluted_eps": {
+        "value": -0.78,
+        "unit": "USD per share",
+        "quote": "Diluted net income (loss) per common share | $ | (0.78"
+      }
+    },
+    "guidance": {
+      "text": "Citi Trends expects fiscal 2026 comparable store sales growth of 9% to 10% and total sales growth of 10% to 11%.",
+      "quote": "Expecting full year comparable store sales growth in the range of 9% to 10%. Total sales growth is expected to be 10% to 11% for the year"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The release says total sales were $212.6 million, up $15.6 million or 7.9% on Q3 2025, with comparable store sales up 7.3%.",
+        "quote": "Total sales of $212.6 million increased $15.6 million, or 7.9% vs. Q3 2025; comparable store sales increased 7.3% compared to Q3 2025 driven by increases in average basket and transaction count"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The release says gross margin was 40.0%, up 110 basis points on Q3 2025.",
+        "quote": "Gross margin of 40.0% an increase of 110 basis points vs. Q3 2025 due to improved merchandise margin and investments to reduce shrink, slightly offset by higher freight due to increased fuel surcharges"
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The release says the net loss was $6.4 million, against a net loss of $6.9 million in Q3 2025.",
+        "quote": "Net loss of $6.4 million or adjusted net loss* of $4.3 million vs. net loss of $6.9 million in Q3 2025, or adjusted net loss* of $5.5 million"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the holiday season has started well after a strong Thanksgiving week and that the company remains confident.",
+        "quote": "Our holiday season is off to a good start following a strong Thanksgiving week and we remain confident in the season ahead."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls it another strong quarter, says the holiday season is off to a good start and remains confident in the season ahead."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1318484-0001104659-26-133049.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/tm2630856d1_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/0001104659-26-133049-index.htm",
+    "saved_at": "2026-12-03T06:08:04+08:00"
   }
 ]

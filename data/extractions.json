@@ -2010,5 +2010,136 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/tm2630856d1_ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/0001104659-26-133049-index.htm",
     "saved_at": "2026-12-03T06:08:04+08:00"
+  },
+  {
+    "cik": "1638826",
+    "company": "ServiceTitan, Inc.",
+    "accession": "0001638826-26-000122",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 295.982,
+        "unit": "USD millions",
+        "quote": "Total revenue | 295,982"
+      },
+      "operating_income": {
+        "value": -35.079,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (35,079)"
+      },
+      "net_income": {
+        "value": -33.681,
+        "unit": "USD millions",
+        "quote": "Net loss | (33,681)"
+      },
+      "diluted_eps": {
+        "value": -0.35,
+        "unit": "USD per share",
+        "quote": "Net loss per share, basic and diluted | $ | (0.35)"
+      }
+    },
+    "guidance": {
+      "text": "ServiceTitan expects total revenue of $294 million to $296 million for the fiscal fourth quarter 2027 and $1,152 million to $1,154 million for the full fiscal year 2027.",
+      "quote": "Total revenue | $294 - $296 | $1,152 - $1,154"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The highlights give year-over-year revenue growth of 19% for the quarter, against 25% in the same quarter a year earlier.",
+        "quote": "YOY revenue growth | 19 | % | 25 | %"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The highlights give a GAAP operating margin of -11.9% for the quarter, against -16.9% a year earlier.",
+        "quote": "GAAP operating margin | -11.9 | % | -16.9 | %"
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The CEO says the company delivered strong financial performance in the quarter.",
+        "quote": "This quarter, we delivered strong financial performance and were proud to host thousands of contractors at Pantheon."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The President says Max is ahead of expectations, with about 500 enrolled locations at quarter end and nearly 800 expected by the end of the fiscal year.",
+        "quote": "Max is ahead of our expectations; we exited the quarter with ~500 enrolled locations and now expect to exit the fiscal year with nearly 800 enrolled Max locations."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of strong financial performance and the President says Max is ahead of expectations; neither mentions a headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1638826-0001638826-26-000122.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1638826/000163882626000122/ttan-20261203xexx991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1638826/000163882626000122/0001638826-26-000122-index.htm",
+    "saved_at": "2026-12-04T06:07:44+08:00"
+  },
+  {
+    "cik": "1524566",
+    "company": "WEALTHFRONT CORP",
+    "accession": "0001628280-26-077077",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 93.956,
+        "unit": "USD millions",
+        "quote": "Total revenue | 93,956"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 27.753,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 27,753"
+      },
+      "diluted_eps": {
+        "value": 0.16,
+        "unit": "USD per share",
+        "quote": "Diluted earnings per common share | $ | 0.16"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The release says quarterly total revenue of $94.0 million rose 1% year-over-year, mainly because Total Platform Assets rose 8% to $100.7 billion.",
+        "quote": "Quarterly total revenue of $94.0 million increased 1% year-over-year, primarily due to an 8% year-over-year increase in Total Platform Assets to $100.7 billion."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The release says GAAP expenses rose to $75.7 million from $61.8 million, mainly on higher stock-based compensation and product development expense.",
+        "quote": "GAAP expenses of $75.7 million increased from $61.8 million in the prior year quarter, with the increase due primarily to higher stock-based compensation (SBC) expense and higher product development expense."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The release says the GAAP diluted net income margin was 30%, down from 33% in the prior year quarter.",
+        "quote": "GAAP diluted net income margin was 30%, a decrease from 33% in the prior year quarter driven primarily by the same SBC impact noted above."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CFO says the company generated another strong quarter of adjusted free cash flow, which let it invest and return capital to shareholders.",
+        "quote": "We generated another strong quarter of adjusted free cash flow, enabling us to invest in the business while returning capital to shareholders."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO and CFO speak of strong cash flow and faster product delivery, while the highlights report lower net income and margin and higher expenses."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1524566-0001628280-26-077077.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1524566/000162828026077077/q327earningsrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1524566/000162828026077077/0001628280-26-077077-index.htm",
+    "saved_at": "2026-12-04T06:07:44+08:00"
   }
 ]

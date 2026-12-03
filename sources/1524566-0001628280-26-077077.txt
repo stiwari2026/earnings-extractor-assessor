@@ -1,0 +1,266 @@
+Company: WEALTHFRONT CORP (CIK 1524566)
+Accession: 0001628280-26-077077
+Results released: 2026-12-03
+Press release: https://www.sec.gov/Archives/edgar/data/1524566/000162828026077077/q327earningsrelease.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1524566/000162828026077077/0001628280-26-077077-index.htm
+Saved: 2026-12-04T06:07:44+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 q327earningsrelease.htm EX-99.1
+Wealthfront Reports Fiscal Third Quarter 2027 Results
+Total Platform Assets up 8% year-over-year to $101 billion at the end of the quarter
+Funded clients up 12% year-over-year to 1.55 million at the end of the quarter
+Funded accounts up 13% year-over-year, surpassing 2 million funded accounts at the end of the quarter
+Palo Alto, CA - December 3, 2026 - Wealthfront Corporation (Nasdaq: WLTH), a tech-driven financial platform helping digital natives turn their savings into wealth, announced financial results for its fiscal third quarter ended October 31, 2026.
+***
+David Fortunato - CEO, President & Director: “Our commitment to technology and automation continues to accelerate our product delivery velocity, allowing us to own more of the underlying infrastructure and deliver superior value to our clients. In Cash Management, we substantially completed work to enhance our debit card offering to provide digital native high earners a more customized, global Cash Account experience. In Investing, we relaunched Stock Investing as the Wealthfront Brokerage Account under the broker-dealer, unlocking new order types and over 8,000 additional securities, and introduced a Model Context Protocol (MCP) server that provides clients with secure, permissioned access to personalized AI-driven financial insights. In November, we launched early access to our long/short direct indexing strategy that is designed to generate strong after-tax, after-fee, risk-adjusted returns. We remain focused on shipping products aligned with growing clients’ wealth, as we work to become the modern wealth manager for digital natives.”
+Alan Imberman - CFO & Treasurer: “We generated another strong quarter of adjusted free cash flow, enabling us to invest in the business while returning capital to shareholders. During the quarter, we repurchased 2.6 million shares in the open market for approximately $26 million, and our board approved a $150 million increase to our share repurchase authorization. We maintain a strong and flexible capital position with quarter-end corporate cash balances above $470 million, a robust adjusted free cash flow profile, and a clean balance sheet with zero long-term debt.”
+***
+Fiscal Third Quarter 2027 Results Summary
+Three Months Ended October 31, | Nine Months Ended October 31,
+($ in thousands, except per share amounts) | 2026 | 2025 | % change | 2026 | 2025 | % change
+GAAP
+Total revenue | $ | 93,956 | $ | 93,220 | 1 | % | $ | 276,314 | $ | 268,857 | 3 | %
+Net income - diluted | 27,753 | 30,573 | (9) | % | 58,327 | 91,572 | (36) | %
+Net income margin - diluted (%) | 30% | 33% | 21% | 34%
+Diluted earnings per common share | $ | 0.16 | $ | 0.21 | (25) | % | $ | 0.34 | $ | 0.64 | (48) | %
+Net cash provided by operating activities | 44,764 | 41,478 | 8 | % | 114,591 | 118,883 | (4) | %
+Operating cash flow conversion (%) | 161% | 134% | 196% | 130%
+Non-GAAP1
+Adjusted EBITDA | $ | 36,691 | $ | 43,813 | (16) | % | $ | 112,265 | $ | 126,476 | (11) | %
+Adjusted EBITDA margin (%) | 39% | 47% | 41% | 47%
+Adjusted free cash flow | 44,377 | 39,506 | 12 | % | 115,212 | 120,622 | (4) | %
+Adjusted free cash flow conversion (%) | 121% | 90% | 103% | 95%
+1 Non-GAAP measure. Wealthfront’s reasons for use of the non-GAAP measure and a detailed reconciliation between the non-GAAP measure and the comparable GAAP amount are included at the end of this document in the section labeled ‘Reconciliation of GAAP to Non-GAAP Measures’.
+F3Q27 Financial Highlights
+•Quarterly total revenue of $94.0 million increased 1% year-over-year, primarily due to an 8% year-over-year increase in Total Platform Assets to $100.7 billion. The difference between revenue growth and Total Platform Asset growth was primarily due to stronger growth in Investment Product Assets versus that of higher-fee Cash Management Assets. Investment Product Assets were $55.2 billion, up 20% year-over-year, and Cash Management Assets were $45.5 billion, down 3% year-over-year. Total Platform Asset growth included Total Net Deposits of $1.7 billion in the quarter.
+•Funded Clients of 1.55 million grew 12% year-over-year. Funded Accounts of 2.02 million grew 13% year-over-year.
+•GAAP expenses of $75.7 million increased from $61.8 million in the prior year quarter, with the increase due primarily to higher stock-based compensation (SBC) expense and higher product development expense. SBC expense was $13.4 million in the quarter versus $8.1 million in the prior year quarter, with this increase due primarily to the recognition of dual-trigger stock awards following the December 2025 IPO. Adjusted operating expenses1 of $62.2 million, which excludes SBC expense, increased 16% year-over-year, primarily driven by higher personnel-related expenses within adjusted product development expense due to increased headcount. The headcount growth was primarily to build infrastructure that will help Wealthfront improve and own more of the client experience as well as continue building the automated mortgage platform.
+•GAAP diluted net income of $27.8 million decreased from $30.6 million in the prior year quarter with the decline primarily due to higher GAAP expenses as a result of higher SBC expense from the recognition of dual-trigger stock awards following the IPO versus prior to the IPO. GAAP diluted net income margin was 30%, a decrease from 33% in the prior year quarter driven primarily by the same SBC impact noted above.
+•GAAP diluted EPS was $0.16 compared to $0.21 in the prior year quarter primarily due to higher SBC expense tied to the recognition of dual-trigger stock awards following the IPO versus prior to the IPO.
+•Adjusted EBITDA1 of $36.7 million declined 16% year-over-year. Adjusted EBITDA margin1 was 39%, compared to 47% for the prior year quarter.
+•Net cash provided by operating activities was $44.8 million and Adjusted free cash flow1 was $44.4 million. Adjusted free cash flow conversion ratio1 was 121% for the three months ended October 31, 2026.
+F3Q27 Business Highlights
+•Advanced our Cash Management mission to offer the best Cash Account experience for digital native high earners, by substantially completing work to bring the debit card program in-house. Becoming program manager allows Wealthfront to own more of the client experience, including by implementing dynamic spend limits and customized fraud controls. Launching in January 2027, the upgraded experience will also feature virtual cards
+1 Non-GAAP measure. Wealthfront’s reasons for use of the non-GAAP measure and a detailed reconciliation between the non-GAAP measure and the comparable GAAP amount are included at the end of this document in the section labeled ‘Reconciliation of GAAP to Non-GAAP Measures’.
+compatible with digital wallets like Apple Pay and Google Pay as well as physical cards, alongside unlimited free domestic and international ATM withdrawals with no foreign transaction fees.
+•Enhanced the Investment Product suite by relaunching the Stock Investing account as the Wealthfront Brokerage Account under the broker-dealer. In October, Wealthfront relaunched its Stock Investing account under its broker-dealer from under its investment adviser previously. The revamped and newly named Wealthfront Brokerage Account supports expanded order types and access to over 8,000 additional U.S.-listed securities, helping to drive strong new account openings since launch including a record month of newly funded brokerage accounts in November. Wealthfront also raised ACH (Automated Clearing House) deposit limits for investment accounts up to $1 million. The higher ACH deposit limits complement the personalized Cash Account withdrawal limits of up to $1 million introduced earlier this year, which collectively give clients faster access to their funds.
+•Launched a Model Context Protocol (MCP) server that allows clients to grant supported artificial intelligence (AI) applications secure, permissioned access to select Wealthfront account information. The MCP server gives clients a new channel to help review, evaluate, and propose changes to their accounts. Giving clients secure control over how they integrate AI into their financial lives aligns with Wealthfront’s core AI principle of delivering AI solutions that build client trust.
+Conference Call
+Wealthfront’s executive management team will host a live audio webcast beginning at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time) today to discuss the quarter’s financial results and business highlights. The live webcast as well as the earnings press release and earnings presentation can be found at https://ir.wealthfront.com. Following the call, a replay of the webcast will be available on the Wealthfront Investor Relations website.
+1 Non-GAAP measure. Wealthfront’s reasons for use of the non-GAAP measure and a detailed reconciliation between the non-GAAP measure and the comparable GAAP amount are included at the end of this document in the section labeled ‘Reconciliation of GAAP to Non-GAAP Measures’.
+About Wealthfront
+Wealthfront is a tech-driven financial platform helping digital natives turn their savings into wealth. Since pioneering the automated investing category in 2011, the company has grown into a leading consumer fintech that helps clients achieve their financial goals with innovative saving, investing, borrowing, and lending products. Wealthfront’s expanding suite of high-quality, low-cost offerings helps digital natives earn more on their savings, borrow at lower rates, and keep more of their returns. To learn more and get started, visit www.wealthfront.com or download the Wealthfront app.
+Contacts
+Investors: ir@wealthfront.com
+Press: press@wealthfront.com
+Cautionary Note Regarding Forward-Looking Statements
+This press release contains forward-looking statements that involve substantial risks and uncertainties. All statements contained in this press release other than statements of historical fact, including statements regarding Wealthfront’s future operating results and financial condition, its business strategy and plans, market growth, and its objectives for future operations, are forward-looking statements. The words “believe,” “may,” “will,” “potentially,” “estimate,” “continue,” “anticipate,” “intend,” “could,” “would,” “project,” “target,” “plan,” “expect,” and similar expressions are intended to identify forward-looking statements.
+These forward-looking statements are made as of the date they were first issued and are based on information available to Wealthfront together with Wealthfront’s expectations, estimates, forecasts, projections, beliefs, and assumptions as of such date. Forward-looking statements are subject to a number of risks and uncertainties, many of which involve factors or circumstances that are beyond Wealthfront’s control. Wealthfront’s actual results could differ materially from those stated or implied in forward-looking statements due to a number of factors. Further information on potential risks that could affect actual results is included in Wealthfront’s most recent filings with the Securities and Exchange Commission (the “SEC”), including in our Annual Report on Form 10-K for the fiscal year ended January 31, 2026 filed with the SEC on April 24, 2026 and our most recent Quarterly Report on Form 10-Q, copies of which may be obtained by visiting Wealthfront’s Investor Relations website at https://ir.wealthfront.com or the SEC's website at https://www.sec.gov. Past performance is not necessarily indicative of future results. Wealthfront undertakes no intention or obligation to update or revise any forward-looking statements, whether as a result of new information, future events or otherwise, except as required by law. Forward-looking statements should not be relied upon as representing Wealthfront’s views as of any date subsequent to the date of this press release.
+Additional Information
+We announce material information to the public through filings with the SEC, the investor relations page on our website (ir.wealthfront.com), press releases, public conference calls, public webcasts, and our social media accounts on X and LinkedIn in order to achieve broad, non-exclusionary distribution of information to the public and for complying with our disclosure obligations under Regulation FD.
+The content of our websites and information that we may post on or provide to online and social media channels, including those mentioned above, and information that can be accessed through our websites or these online and social media channels are not incorporated by reference into this press release or in any report or document we file with the SEC, and any references to our websites or these online and social media channels are intended to be inactive textual references only.
+Non-GAAP Financial Measures
+We collect and analyze operating and financial data to evaluate the health of our business, allocate our resources, and assess our performance. In addition to total revenue, net income (loss) and other results under GAAP, we utilize non-GAAP calculations of adjusted earnings before interest, taxes, depreciation, and amortization (“Adjusted EBITDA”). Adjusted EBITDA is defined as net income (loss), excluding: (i) interest expenses, (ii) provision for (benefit from) income taxes, (iii)
+depreciation and amortization, (iv) stock-based compensation expense, (v) change in fair value of the convertible note, warrant liabilities, and SAFEs, and (vi) nonrecurring expenses, if any. The above items are excluded from our Adjusted EBITDA measure because these items are non-cash in nature, or because the amount and timing of these items is unpredictable, are not driven by core results of operations and render comparisons with prior periods and competitors less meaningful. We define Adjusted EBITDA Margin as Adjusted EBITDA divided by revenue. We believe Adjusted EBITDA and Adjusted EBITDA Margin provide useful information to investors and others in understanding and evaluating our results of operations, as well as providing a useful measure for period-to-period comparisons of our business performance. Moreover, we have included Adjusted EBITDA and Adjusted EBITDA Margin in this press release because they are key measurements used by our management internally to make operating decisions, including those related to operating expenses, evaluate performance, identify trends affecting our business and perform strategic planning and annual budgeting. Adjusted Free Cash Flow reflects net cash provided from operating activities, less (i) purchases of property, software, and equipment and (ii) capitalized internally developed software, plus (i) the change in temporary client funding receivables, which include (a) the change in direct deposit receivables and (b) the change in instant withdrawal receivables. We believe Adjusted Free Cash Flow allows investors to evaluate the cash generated from our underlying operations in a manner similar to the method used by management. However, the utility of Adjusted Free Cash Flow as a measure of our liquidity is limited as it does not represent the total increase or decrease in our cash balance for a given period. Adjusted Free Cash Flow Conversion reflects 1) Adjusted Free Cash Flow divided by 2) Adjusted EBITDA. Adjusted Operating Expenses reflect GAAP operating expenses, less (i) stock-based compensation expense and (ii) nonrecurring expenses, if any. The above items are excluded from our Adjusted Operating Expenses because these items are non-cash in nature, or because the amount and timing of these items is unpredictable, are not driven by core results of operations and render comparisons with prior periods and competitors less meaningful. Please refer to the Appendix for a reconciliation of each non-GAAP financial measure presented herein to the most directly comparable financial measure stated in accordance with GAAP.
+Key Business Metrics
+Platform assets: We define “platform assets” as the total value of financial assets held by clients in their accounts as of a stated date on our platform. Net deposits and changes in value attributable to financial market performance are included in the change in platform assets in any given period. We further break down platform assets into two categories of products: cash management and investment products.
+Net deposits: We define “net deposits” as the value of all assets our clients and we have placed into products on our platform, net of withdrawals, over a defined period of time. Beginning with our fiscal second quarter 2027 earnings report, we include deposit matches from client promotions within the presented amounts starting with June 2026, which aligns with the launch of Wealthfront Custodial Accounts and its related promotion. We exclude changes in value attributable to financial market performance from this metric. We view net deposits as an important barometer of our ability to scale and grow organically and accumulate assets onto our platform. We view the relevant metric as net deposits on a platform-wide basis, not by individual product. Although net deposits can vary by
+product based on the economic environment, total net deposits provides a more comprehensive view of our growth because our platform offers diverse financial products that are designed to perform under a wide range of economic conditions, allowing the business to maintain resilience and increase total platform assets across market cycles and through extraordinary events.
+Funded clients: We define “funded clients” as clients with balances greater than zero or that have been greater than zero on at least one occasion during the 45 consecutive calendar days ending as of the measurement date. Funded clients include clients with a zero balance across all accounts as of the measurement date if they had greater than zero balances in at least one account within 45 calendar days prior to the measurement date. Individuals who shared funded joint accounts are each considered to be a separate funded client. The number of funded clients is as of a stated date and reflects our scale and monetization potential.
+Funded accounts: We define “funded accounts” as accounts with balances greater than zero or that have been greater than zero on at least one occasion during the 45 consecutive calendar days ending as of the measurement date. Funded accounts include accounts with a zero balance as of the measurement date if they had greater than zero balances within 45 calendar days prior to the measurement date. A shared funded joint account is considered a single funded account. The number of funded accounts is as of a stated date and reflects our scale and monetization potential.
+WEALTHFRONT CORPORATION
+CONDENSED CONSOLIDATED BALANCE SHEETS
+(UNAUDITED)
+($ in thousands) | October 31, 2026 | January 31, 2026
+Assets
+Current assets:
+Cash and cash equivalents | $ | 473,076 | $ | 440,805
+Cash segregated and on deposit for regulatory purposes | 15,000 | 10,375
+Due from clients | 331,593 | 227,413
+Accounts receivable | 33,077 | 33,127
+Client-held fractional shares | 903,484 | 514,877
+Other current assets | 48,740 | 49,187
+Total current assets | 1,804,970 | 1,275,784
+Deferred tax assets, net | 119,140 | 119,749
+Operating lease right-of-use asset | 6,244 | 8,696
+Property, software, and equipment, net | 5,401 | 7,755
+Other noncurrent assets | 3,497 | 3,745
+Total assets | $ | 1,939,252 | $ | 1,415,729
+Liabilities and stockholders’ equity
+Current liabilities:
+Accounts payable | 7,722 | 7,299
+Accrued liabilities | 15,289 | 8,649
+Short-term financing | 2,629 | 181
+Due to clients | 27,468 | 30,209
+Payable to clearing broker | 331,683 | 227,439
+Current portion of operating lease liabilities | 4,427 | 4,101
+Fractional shares repurchase obligation | 903,484 | 514,877
+Total current liabilities | 1,292,702 | 792,755
+Operating lease liabilities, net of current portion | 3,077 | 6,292
+Other noncurrent liabilities | 1,977 | 1,993
+Total liabilities | $ | 1,297,756 | $ | 801,040
+Commitments and contingencies
+Stockholders’ equity:
+Common stock, $0.0001 par value per share; 214,611,134 shares authorized as of October 31, 2026 and January 31, 2026; 166,638,909 and 151,782,411 shares issued as of October 31, 2026 and January 31, 2026, respectively; 156,030,463 and 150,305,463 shares outstanding as of October 31, 2026 and January 31, 2026, respectively | 13 | 12
+Treasury stock, at cost; 10,608,446 and 1,476,948 shares held as of October 31, 2026 and January 31, 2026, respectively | (105,548) | (13,052)
+Additional paid-in capital | 830,694 | 769,730
+Accumulated deficit | (83,663) | (142,001)
+Total stockholders’ equity | $ | 641,496 | $ | 614,689
+Total liabilities and stockholders’ equity | $ | 1,939,252 | $ | 1,415,729
+WEALTHFRONT CORPORATION
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS
+(UNAUDITED)
+Three Months Ended October 31, | Nine Months Ended October 31,
+($ in thousands) | 2026 | 2025 | 2026 | 2025
+Revenue:
+Cash management | $ | 62,792 | $ | 68,812 | $ | 187,931 | $ | 201,951
+Investment products1 | 30,504 | 24,182 | 85,552 | 66,096
+Other revenue | 660 | 226 | 2,831 | 810
+Total revenue | 93,956 | 93,220 | 276,314 | 268,857
+Costs and operating expenses:
+Cost of revenue | 10,885 | 10,178 | 31,613 | 28,433
+Product development | 33,607 | 20,922 | 101,331 | 62,381
+General and administrative | 15,436 | 15,404 | 48,042 | 34,144
+Marketing | 11,721 | 12,234 | 33,656 | 31,515
+Operations and support | 4,003 | 3,046 | 12,033 | 9,034
+Total costs and operating expenses | 75,652 | 61,784 | 226,675 | 165,507
+Interest expense | 291 | 217 | 798 | 383
+Other expense (income), net | (3,574) | (3,526) | (10,571) | (5,760)
+Income before income taxes | 21,587 | 34,745 | 59,412 | 108,727
+Provision for (benefit from) income taxes | (6,166) | 3,844 | 1,074 | 17,138
+Net income | $ | 27,753 | $ | 30,901 | $ | 58,338 | $ | 91,589
+Net income attributable to common shareholders:
+Net income attributable to common stockholders, basic | $ | 27,753 | $ | 30,901 | $ | 58,338 | $ | 91,589
+Net income attributable to common stockholders, dilutive | $ | 27,753 | $ | 30,573 | $ | 58,327 | $ | 91,572
+Earnings per share (EPS):
+Basic | $ | 0.18 | $ | 0.72 | $ | 0.38 | $ | 2.22
+Diluted | $ | 0.16 | $ | 0.21 | $ | 0.34 | $ | 0.64
+Weighted-average shares outstanding used in computing EPS:
+Basic | 154,559,636 | 42,872,653 | 151,709,221 | 41,224,226
+Diluted | 173,526,951 | 142,510,293 | 173,891,621 | 142,434,669
+Stock-Based Compensation by Type
+Three Months Ended October 31, | Nine Months Ended October 31,
+($ in thousands) | 2026 | 2025 | 2026 | 2025
+Product development | $ | 7,458 | $ | 851 | $ | 27,276 | $ | 3,148
+General and administrative | 4,844 | 7,045 | 16,153 | 7,685
+Marketing | 366 | 62 | 985 | 230
+Operations and support | 776 | 128 | 2,515 | 473
+Stock-based compensation expense | 13,444 | 8,086 | 46,929 | 11,536
+Capitalized stock-based compensation expense | — | — | — | —
+Total stock-based compensation expense, net of amounts capitalized | $ | 13,444 | $ | 8,086 | $ | 46,929 | $ | 11,536
+1 In October 2026, we relaunched the Stock Investing account, moving it from our investment adviser to our broker-dealer as a self-directed brokerage account. Accordingly, amounts previously reported under “Investment Advisory” are now reported under “Investment Products,” which covers products offered through both our broker-dealer and investment adviser. The change in name does not affect how amounts in this category are calculated, and prior-period amounts are presented under the new name without adjustment.
+WEALTHFRONT CORPORATION
+CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS
+(UNAUDITED)
+Three Months Ended October 31, | Nine Months Ended October 31,
+($ in thousands) | 2026 | 2025 | 2026 | 2025
+Operating activities
+Net income | $ | 27,753 | $ | 30,901 | $ | 58,338 | $ | 91,589
+Adjustments to reconcile net income to net cash provided by operating activities:
+Depreciation and amortization of property, software, and equipment, net | 1,192 | 1,862 | 3,863 | 5,568
+Non-cash lease expense | 837 | 813 | 2,452 | 2,421
+Deferred income taxes | (5,219) | 4,767 | 609 | 14,494
+Stock-based compensation expense | 13,444 | 8,086 | 46,929 | 11,536
+Impairment of internally developed software | — | — | — | 709
+Change in fair value of warrant liabilities | 177 | (437) | 334 | (23)
+Change in fair value of simple agreement for future equity | — | (660) | — | 285
+Changes in operating assets and liabilities:
+Due from clients | (29,031) | (33,291) | (104,180) | (72,552)
+Accounts receivable | (2,154) | (1,126) | 50 | (2,944)
+Other current and noncurrent assets | (14,999) | (2,291) | 3,231 | (13,373)
+Originations of mortgages held for sale | (33,058) | — | (88,587) | —
+Proceeds from sale of mortgages held for sale | 35,547 | — | 86,052 | —
+Accounts payable | 1,196 | 3,161 | 423 | 3,126
+Accrued liabilities | 4,533 | (4,173) | 6,365 | 4,860
+Due to clients | 16,470 | 1,498 | (2,741) | 2,961
+Payable to clearing broker | 29,025 | 33,293 | 104,244 | 72,952
+Lease liabilities | (982) | (924) | (2,888) | (2,725)
+Other noncurrent liabilities | 33 | (1) | 97 | (1)
+Net cash provided by operating activities | $ | 44,764 | $ | 41,478 | $ | 114,591 | $ | 118,883
+Investing activities
+Purchases of property, software, and equipment | (256) | (198) | (1,509) | (830)
+Net cash used in investing activities | $ | (256) | $ | (198) | $ | (1,509) | $ | (830)
+Financing activities
+Taxes paid related to net share settlement of equity awards | (5,327) | — | (15,681) | —
+Net borrowings (payments) on short-term financing | (2,653) | — | 2,448 | —
+Proceeds from exercise of stock options, including early exercises | 10,019 | 2,040 | 16,990 | 7,161
+Proceeds from exercise of common stock warrants | — | — | 960 | —
+Proceeds from issuance of common stock under ESPP | — | — | 3,176 | —
+Repurchase of common stock | (23,979) | (27) | (84,079) | (265)
+Net cash provided by (used in) financing activities | $ | (21,940) | $ | 2,013 | $ | (76,186) | $ | 6,896
+Net increase in cash and cash equivalents, cash segregated and on deposit for regulatory purposes, and restricted cash and cash equivalents | 22,568 | 43,293 | 36,896 | 124,949
+Cash and cash equivalents, cash segregated and on deposit for regulatory purposes, and restricted cash and cash equivalents at the beginning of the period | 468,118 | 236,209 | 453,790 | 154,553
+Cash and cash equivalents, cash segregated and on deposit for regulatory purposes, and restricted cash and cash equivalents at the end of the period | $ | 490,686 | $ | 279,502 | $ | 490,686 | $ | 279,502
+WEALTHFRONT CORPORATION
+KEY BUSINESS METRICS
+TOTAL | As of or for the Three Months Ended October 31,
+(in $ millions unless otherwise noted) | 2026 | 2025
+Platform assets | $ | 100,669 | $ | 92,821
+Cash management | 45,499 | 47,011
+Investment products | 55,170 | 45,810
+Net deposits | $ | 1,726 | $ | 1,568
+Cash management | 642 | 432
+Investment products | 1,084 | 1,136
+Funded clients (# in thousands) | 1,547 | 1,378
+Funded accounts (# in thousands) | 2,017 | 1,785
+CASH MANAGEMENT | As of or for the Three Months Ended October 31,
+(in $ millions unless otherwise noted) | 2026 | 2025
+Cash management assets (off-balance sheet), beginning of the period | $ | 44,857 | $ | 46,579
+Cash management assets (off-balance sheet), end of the period | 45,499 | 47,011
+Average1 | 45,178 | 46,795
+Cash management revenue | $ | 62.8 | $ | 68.8
+Annualized cash management fee rate (in %) 2 | 0.55 | % | 0.58 | %
+INVESTMENT PRODUCTS3 | As of or for the Three Months Ended October 31,
+(in $ millions unless otherwise noted) | 2026 | 2025
+Investment product assets (off-balance sheet), beginning of the period | $ | 54,133 | $ | 41,596
+Investment product assets (off-balance sheet), end of the period | 55,170 | 45,810
+Average1 | 54,652 | 43,703
+Investment products revenue | $ | 30.5 | $ | 24.2
+Annualized investment products fee rate (in %) 2 | 0.22 | % | 0.22 | %
+1 Average balance rows represent the average of the beginning of period and end of period balances.
+2 Annualized cash management fee rate and Annualized investment product fee rate is calculated by annualizing revenue for the given period using actual year and actual quarter day counts and dividing by the simple average asset balance presented.
+3 Formerly “Investment Advisory.” See footnote 1 to the Condensed Consolidated Statements of Operations (Unaudited) above.
+WEALTHFRONT CORPORATION
+RECONCILIATION OF GAAP TO NON-GAAP MEASURES
+(UNAUDITED)
+The following tables present reconciliations of GAAP to non-GAAP measures disclosed within this document.
+Adjusted Operating Expenses
+Three Months Ended October 31, | Nine Months Ended October 31,
+($ in thousands) | 2026 | 2025 | 2026 | 2025
+GAAP operating expenses | $ | 75,652 | $ | 61,784 | $ | 226,675 | $ | 165,507
+Less: Stock-based compensation expense | 13,444 | 8,086 | 46,929 | 11,536
+Less: IPO-related service provider expense | — | — | 929 | —
+Adjusted operating expenses | $ | 62,208 | $ | 53,698 | $ | 178,817 | $ | 153,971
+Adjusted EBITDA & Adjusted EBITDA Margin
+Three Months Ended October 31, | Nine Months Ended October 31,
+($ in thousands) | 2026 | 2025 | 2026 | 2025
+Net income | $ | 27,753 | $ | 30,901 | $ | 58,338 | $ | 91,589
+Net income margin | 30 | % | 33 | % | 21 | % | 34 | %
+Add:
+Interest expense | 291 | 217 | 798 | 383
+Provision for (benefit from) income taxes | (6,166) | 3,844 | 1,074 | 17,138
+Depreciation and amortization of property, software, and equipment, net | 1,192 | 1,862 | 3,863 | 5,568
+EBITDA (non-GAAP) | $ | 23,070 | $ | 36,824 | $ | 64,073 | $ | 114,678
+Stock-based compensation expense | 13,444 | 8,086 | 46,929 | 11,536
+Change in fair value of warrant liabilities and SAFEs | 177 | (1,097) | 334 | 262
+IPO-related service provider expense | — | — | 929 | —
+Adjusted EBITDA (non-GAAP) | $ | 36,691 | $ | 43,813 | $ | 112,265 | $ | 126,476
+Adjusted EBITDA Margin (non-GAAP) | 39 | % | 47 | % | 41 | % | 47 | %
+WEALTHFRONT CORPORATION
+RECONCILIATION OF GAAP TO NON-GAAP MEASURES
+(UNAUDITED)
+Adjusted Free Cash Flow & Adjusted Free Cash Flow Conversion
+Three Months Ended October 31, | Nine Months Ended October 31,
+(in thousands) | 2026 | 2025 | 2026 | 2025
+Net cash provided by operating activities | $ | 44,764 | $ | 41,478 | $ | 114,591 | $ | 118,883
+Divided by: Net income (loss) | 27,753 | 30,901 | 58,338 | 91,589
+Operating cash flow conversion | 161% | 134% | 196% | 130%
+Net cash provided by operating activities | $ | 44,764 | $ | 41,478 | $ | 114,591 | $ | 118,883
+Less: Capital expenditures | (256) | (198) | (1,509) | (830)
+Add: Change in temporary client funding receivables | (131) | (1,774) | 2,130 | 2,569
+Adjusted free cash flow | $ | 44,377 | $ | 39,506 | $115,212 | $120,622
+Divided by: Adjusted EBITDA (non-GAAP) | 36,691 | 43,813 | 112,265 | 126,476
+Adjusted free cash flow conversion | 121% | 90% | 103% | 95%
+Net cash provided by (used in) investing activities | $ | (256) | $ | (198) | $ | (1,509) | $ | (830)
+Net cash provided by (used in) financing activities | $ | (21,940) | $ | 2,013 | $ | (76,186) | $ | 6,896

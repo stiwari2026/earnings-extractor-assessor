@@ -1,112 +1,112 @@
 {
-  "fetched_at": "2026-12-04T05:10:24+08:00",
+  "fetched_at": "2026-12-04T18:38:18+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-02",
-    "end": "2026-12-03",
+    "start": "2026-12-03",
+    "end": "2026-12-04",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 23,
-  "answered": 22,
+  "requests": 24,
+  "answered": 23,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-03",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-03&enddt=2026-12-04",
       "ok": true,
-      "detail": "HTTP 200, 29 KB in 807 ms"
+      "detail": "HTTP 200, 25 KB in 196 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 97 ms"
+      "detail": "HTTP 200, 148 KB in 100 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 58 ms"
+      "detail": "HTTP 200, 156 KB in 40 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 56 ms"
+      "detail": "HTTP 200, 153 KB in 15 ms"
     },
     {
-      "name": "ServiceTitan, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1638826/000163882626000122/index.json",
+      "name": "Samsara Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 158 ms"
+      "detail": "HTTP 200, 1 KB in 80 ms"
     },
     {
-      "name": "ServiceTitan, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1638826/000163882626000122/0001638826-26-000122-index.htm",
+      "name": "Samsara Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/0001628280-26-077098-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 63 ms"
+      "detail": "HTTP 200, 10 KB in 70 ms"
     },
     {
-      "name": "ServiceTitan, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1638826/000163882626000122/ttan-20261203xexx991.htm",
+      "name": "Samsara Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/samsaraepr-q32027.htm",
       "ok": true,
-      "detail": "HTTP 200, 405 KB in 118 ms"
+      "detail": "HTTP 200, 370 KB in 89 ms"
     },
     {
-      "name": "WEALTHFRONT CORP filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1524566/000162828026077077/index.json",
+      "name": "COOPER COMPANIES, INC. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/index.json",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 110 ms"
+      "detail": "HTTP 200, 1 KB in 52 ms"
     },
     {
-      "name": "WEALTHFRONT CORP filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1524566/000162828026077077/0001628280-26-077077-index.htm",
+      "name": "COOPER COMPANIES, INC. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/0001628280-26-077124-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 17 KB in 232 ms"
+      "detail": "HTTP 200, 10 KB in 52 ms"
     },
     {
-      "name": "WEALTHFRONT CORP press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1524566/000162828026077077/q327earningsrelease.htm",
+      "name": "COOPER COMPANIES, INC. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/cooperq42026pressrelease.htm",
       "ok": true,
-      "detail": "HTTP 200, 358 KB in 81 ms"
+      "detail": "HTTP 200, 283 KB in 110 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 87 ms"
+      "detail": "HTTP 200, 3,175 KB in 50 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 80 ms"
+      "detail": "HTTP 200, 4,447 KB in 20 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 101 ms"
+      "detail": "HTTP 200, 2,745 KB in 44 ms"
     },
     {
-      "name": "ServiceTitan, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001638826.json",
+      "name": "Samsara Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001642896.json",
       "ok": true,
-      "detail": "HTTP 200, 506 KB in 74 ms"
+      "detail": "HTTP 200, 964 KB in 46 ms"
     },
     {
-      "name": "WEALTHFRONT CORP company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001524566.json",
+      "name": "COOPER COMPANIES, INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000711404.json",
       "ok": true,
-      "detail": "HTTP 200, 279 KB in 212 ms"
+      "detail": "HTTP 200, 3,727 KB in 44 ms"
     },
     {
       "name": "ROSS STORES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000745732.json",
       "ok": true,
-      "detail": "HTTP 200, 2,983 KB in 103 ms"
+      "detail": "HTTP 200, 2,983 KB in 44 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX company facts",
@@ -118,41 +118,48 @@
       "name": "Dell Technologies Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json",
       "ok": true,
-      "detail": "HTTP 200, 3,481 KB in 138 ms"
+      "detail": "HTTP 200, 3,481 KB in 63 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 93 ms"
-    },
-    {
-      "name": "Rubrik, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001943896.json",
-      "ok": true,
-      "detail": "HTTP 200, 606 KB in 116 ms"
+      "detail": "HTTP 200, 5,121 KB in 44 ms"
     },
     {
       "name": "Quantum Space, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 253 ms"
+      "detail": "HTTP 200, 1 KB in 13 ms"
     },
     {
       "name": "Sprinklr, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001569345.json",
       "ok": true,
-      "detail": "HTTP 200, 1,263 KB in 191 ms"
+      "detail": "HTTP 200, 1,314 KB in 44 ms"
     },
     {
       "name": "Citi Trends Inc company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318484.json",
       "ok": true,
-      "detail": "HTTP 200, 2,134 KB in 214 ms"
+      "detail": "HTTP 200, 2,134 KB in 180 ms"
+    },
+    {
+      "name": "ServiceTitan, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001638826.json",
+      "ok": true,
+      "detail": "HTTP 200, 506 KB in 46 ms"
+    },
+    {
+      "name": "WEALTHFRONT CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001524566.json",
+      "ok": true,
+      "detail": "HTTP 200, 279 KB in 57 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000711404.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000745732.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001318484.json",
@@ -161,18 +168,18 @@
     "data.sec.gov_api_xbrl_companyfacts_CIK0001569345.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001571996.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001638826.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001642896.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001943896.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0002145371.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1524566_000162828026077077_0001628280-26-077077-index.htm",
-    "www.sec.gov_Archives_edgar_data_1524566_000162828026077077_index.json",
-    "www.sec.gov_Archives_edgar_data_1524566_000162828026077077_q327earningsrelease.htm",
-    "www.sec.gov_Archives_edgar_data_1638826_000163882626000122_0001638826-26-000122-index.htm",
-    "www.sec.gov_Archives_edgar_data_1638826_000163882626000122_index.json",
-    "www.sec.gov_Archives_edgar_data_1638826_000163882626000122_ttan-20261203xexx991.htm"
+    "www.sec.gov_Archives_edgar_data_1642896_000162828026077098_0001628280-26-077098-index.htm",
+    "www.sec.gov_Archives_edgar_data_1642896_000162828026077098_index.json",
+    "www.sec.gov_Archives_edgar_data_1642896_000162828026077098_samsaraepr-q32027.htm",
+    "www.sec.gov_Archives_edgar_data_711404_000162828026077124_0001628280-26-077124-index.htm",
+    "www.sec.gov_Archives_edgar_data_711404_000162828026077124_cooperq42026pressrelease.htm",
+    "www.sec.gov_Archives_edgar_data_711404_000162828026077124_index.json"
   ]
 }

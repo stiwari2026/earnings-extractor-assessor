@@ -1,82 +1,64 @@
 {
-  "fetched_at": "2026-12-05T11:03:42+08:00",
+  "fetched_at": "2026-12-06T10:18:49+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
     "start": "2026-12-04",
-    "end": "2026-12-04",
+    "end": "2026-12-05",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 20,
-  "answered": 18,
+  "requests": 18,
+  "answered": 16,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-04",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-05",
       "ok": true,
-      "detail": "HTTP 200, 3 KB in 392 ms"
+      "detail": "HTTP 200, 3 KB in 360 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 55 ms"
+      "detail": "HTTP 200, 148 KB in 46 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 51 ms"
+      "detail": "HTTP 200, 156 KB in 14 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 52 ms"
-    },
-    {
-      "name": "SABINE ROYALTY TRUST filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/index.json",
-      "ok": true,
-      "detail": "HTTP 200, 1 KB in 41 ms"
-    },
-    {
-      "name": "SABINE ROYALTY TRUST press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/sbr-ex99_1.htm",
-      "ok": true,
-      "detail": "HTTP 200, 33 KB in 280 ms"
+      "detail": "HTTP 200, 153 KB in 18 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 100 ms"
+      "detail": "HTTP 200, 3,175 KB in 81 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 77 ms"
+      "detail": "HTTP 200, 4,447 KB in 53 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 92 ms"
-    },
-    {
-      "name": "SABINE ROYALTY TRUST company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000710752.json",
-      "ok": false,
-      "detail": "HTTP 404 from data.sec.gov: the address was not found"
+      "detail": "HTTP 200, 2,745 KB in 64 ms"
     },
     {
       "name": "ROSS STORES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000745732.json",
       "ok": true,
-      "detail": "HTTP 200, 2,983 KB in 99 ms"
+      "detail": "HTTP 200, 2,983 KB in 327 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX company facts",
@@ -88,49 +70,55 @@
       "name": "Dell Technologies Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json",
       "ok": true,
-      "detail": "HTTP 200, 3,481 KB in 83 ms"
+      "detail": "HTTP 200, 3,481 KB in 91 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 160 ms"
+      "detail": "HTTP 200, 5,121 KB in 55 ms"
     },
     {
       "name": "Quantum Space, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 275 ms"
+      "detail": "HTTP 200, 1 KB in 46 ms"
     },
     {
       "name": "Citi Trends Inc company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318484.json",
       "ok": true,
-      "detail": "HTTP 200, 2,134 KB in 389 ms"
+      "detail": "HTTP 200, 2,134 KB in 271 ms"
     },
     {
       "name": "ServiceTitan, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001638826.json",
       "ok": true,
-      "detail": "HTTP 200, 506 KB in 190 ms"
+      "detail": "HTTP 200, 506 KB in 229 ms"
     },
     {
       "name": "WEALTHFRONT CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001524566.json",
       "ok": true,
-      "detail": "HTTP 200, 279 KB in 91 ms"
+      "detail": "HTTP 200, 279 KB in 260 ms"
     },
     {
       "name": "Samsara Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001642896.json",
       "ok": true,
-      "detail": "HTTP 200, 964 KB in 212 ms"
+      "detail": "HTTP 200, 964 KB in 189 ms"
     },
     {
       "name": "COOPER COMPANIES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000711404.json",
       "ok": true,
-      "detail": "HTTP 200, 3,727 KB in 124 ms"
+      "detail": "HTTP 200, 3,727 KB in 46 ms"
+    },
+    {
+      "name": "SABINE ROYALTY TRUST company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000710752.json",
+      "ok": false,
+      "detail": "HTTP 404 from data.sec.gov: the address was not found"
     }
   ],
   "files": [
@@ -149,8 +137,6 @@
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
-    "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_710752_000119312526487939_index.json",
-    "www.sec.gov_Archives_edgar_data_710752_000119312526487939_sbr-ex99_1.htm"
+    "efts.sec.gov_search-index_from0.json"
   ]
 }

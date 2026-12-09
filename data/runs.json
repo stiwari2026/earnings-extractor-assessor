@@ -9114,5 +9114,299 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-12-10T06:37:38+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-12-10-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 13,
+      "total": 15,
+      "failures": [
+        {
+          "name": "MESA ROYALTY TRUST/TX company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403)"
+        },
+        {
+          "name": "SABINE ROYALTY TRUST company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run"
+        }
+      ]
+    },
+    "counts": {
+      "to_assess": 15,
+      "checked": 15,
+      "rechecks": 13,
+      "confirmed": 16,
+      "mismatch": 0,
+      "cannot_check": 44
+    },
+    "companies": [
+      {
+        "cik": "745732",
+        "company": "ROSS STORES, INC.",
+        "accession": "0000745732-26-000047",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "313364",
+        "company": "MESA ROYALTY TRUST/TX",
+        "accession": "0001104659-26-130124",
+        "period_label": "November 2026 distribution notice (no quarterly results given)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1571996",
+        "company": "Dell Technologies Inc.",
+        "accession": "0001571996-26-000050",
+        "period_label": "quarter ended 30 October 2026",
+        "recheck": true,
+        "confirmed": 4,
+        "mismatch": 0,
+        "cannot_check": 0,
+        "claims_match": 4,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "315189",
+        "company": "DEERE & CO",
+        "accession": "0001104659-26-131741",
+        "period_label": "quarter ended 1 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 2,
+        "claims_mismatch": 1,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "2145371",
+        "company": "Quantum Space, Inc.",
+        "accession": "0001213900-26-124660",
+        "period_label": "no quarterly results given (audited years ended 31 December 2025 and 2024)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1318484",
+        "company": "Citi Trends Inc",
+        "accession": "0001104659-26-133049",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 4,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1638826",
+        "company": "ServiceTitan, Inc.",
+        "accession": "0001638826-26-000122",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 4,
+        "mismatch": 0,
+        "cannot_check": 0,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "1524566",
+        "company": "WEALTHFRONT CORP",
+        "accession": "0001628280-26-077077",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 4,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1642896",
+        "company": "Samsara Inc.",
+        "accession": "0001628280-26-077098",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 4,
+        "mismatch": 0,
+        "cannot_check": 0,
+        "claims_match": 4,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "711404",
+        "company": "COOPER COMPANIES, INC.",
+        "accession": "0001628280-26-077124",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 1,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "710752",
+        "company": "SABINE ROYALTY TRUST",
+        "accession": "0001193125-26-487939",
+        "period_label": "December 2026 distribution notice (no quarterly results given)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 1,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "794170",
+        "company": "Toll Brothers, Inc.",
+        "accession": "0000794170-26-000118",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 4,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1838406",
+        "company": "BKV Corp",
+        "accession": "0001104659-26-135008",
+        "period_label": "acquisition announcement of 7 December 2026 (no quarterly results given)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1639300",
+        "company": "Ollie's Bargain Outlet Holdings, Inc.",
+        "accession": "0001140361-26-047283",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": false,
+        "confirmed": 4,
+        "mismatch": 0,
+        "cannot_check": 0,
+        "claims_match": 4,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "1383312",
+        "company": "BROADRIDGE FINANCIAL SOLUTIONS, INC.",
+        "accession": "0001140361-26-047409",
+        "period_label": "Investor Day announcement of 8 December 2026 (no quarterly results given)",
+        "recheck": false,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 1,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      }
+    ],
+    "headline": "Checked 15 extractions: 16 figures confirmed, 0 mismatches, 44 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-12-10T06:07:26+08:00",
+      "watch_brief": "briefs/2026-12-10-watch.md",
+      "brief_says": 28,
+      "saved_for_run": 28,
+      "match": true
+    },
+    "offline": false
   }
 ]

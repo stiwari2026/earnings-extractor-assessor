@@ -2555,5 +2555,143 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/ef20087354_ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/0001140361-26-047409-index.htm",
     "saved_at": "2026-12-10T06:07:26+08:00"
+  },
+  {
+    "cik": "720500",
+    "company": "AMTECH SYSTEMS INC",
+    "accession": "0000720500-26-000014",
+    "release_date": "2026-12-09",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 23.884,
+        "unit": "USD millions",
+        "quote": "Revenue, net | $ | 23,884"
+      },
+      "operating_income": {
+        "value": 1.341,
+        "unit": "USD millions",
+        "quote": "Operating income (loss) | 1,341"
+      },
+      "net_income": {
+        "value": 1.126,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 1,126"
+      },
+      "diluted_eps": {
+        "value": 0.06,
+        "unit": "USD per share",
+        "quote": "Net income (loss) per diluted share | $ | 0.06"
+      }
+    },
+    "guidance": {
+      "text": "For the fiscal 2027 first quarter ending 31 December 2026, the company expects revenues of $25.0 million to $26.5 million.",
+      "quote": "For the fiscal 2027 first quarter ending December 31, 2026, the Company expects revenues in the range of $25.0 million to $26.5 million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says fourth-quarter revenue was about $23.9 million, near the high end of guidance, and bookings rose nearly 50% on the previous quarter to over $42 million.",
+        "quote": "Fourth-quarter revenue was approximately $23.9 million, near the high end of our guidance range, while bookings increased by nearly 50% sequentially to over $42 million."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says fourth-quarter profitability was below expectations because of about $1.1 million of charges, mainly non-cash inventory adjustments and reserves.",
+        "quote": "Fourth-quarter profitability, however, was below our expectations, reflecting approximately $1.1 million of charges recorded in the quarter primarily related to non-cash inventory adjustments and reserves included in cost of sales."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The company says gross profit rose by $1.3 million on the same quarter last year but gross margin fell to 42.2%.",
+        "quote": "Gross profit for the fourth quarter of fiscal 2026 increased by $1.3 million compared to the fourth quarter of the prior year but gross margin for the period fell to 42.2%."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the company enters fiscal 2027 with a strong foundation for growth and increased profitability.",
+        "quote": "we believe Amtech enters fiscal 2027 with a strong foundation for growth and increased profitability."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of strong commercial momentum and accelerating demand, while saying fourth-quarter profitability was below expectations."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/720500-0000720500-26-000014.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/720500/000072050026000014/asys-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/720500/000072050026000014/0000720500-26-000014-index.htm",
+    "saved_at": "2026-12-11T06:12:05+08:00"
+  },
+  {
+    "cik": "75288",
+    "company": "OXFORD INDUSTRIES INC",
+    "accession": "0000075288-26-000106",
+    "release_date": "2026-12-09",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 293.79,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 293,790"
+      },
+      "operating_income": {
+        "value": -31.063,
+        "unit": "USD millions",
+        "quote": "Operating income (loss) | $ | (31,063)"
+      },
+      "net_income": {
+        "value": -24.192,
+        "unit": "USD millions",
+        "quote": "Net earnings (loss) | $ | (24,192)"
+      },
+      "diluted_eps": {
+        "value": -1.61,
+        "unit": "USD per share",
+        "quote": "Net earnings per diluted share | $ | (1.61)"
+      }
+    },
+    "guidance": {
+      "text": "For fiscal 2026, ending 30 January 2027, the company now expects net sales of $1.420 billion to $1.440 billion, compared to $1.478 billion in fiscal 2025.",
+      "quote": "The Company now expects net sales in a range of $1.420 billion to $1.440 billion as compared to net sales of $1.478 billion in fiscal 2025."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says comparable sales were weaker than anticipated as consumers stayed highly selective, although Tommy Bahama continued to outperform the other brands.",
+        "quote": "For the third quarter, comparable sales overall were weaker than anticipated as consumers remained highly selective in a competitive and promotional environment, although Tommy Bahama continued to outperform our other brands."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CEO says the shift in sales mix towards wholesale and greater markdown pressure weighed on gross margin and left the adjusted loss per share slightly below guidance.",
+        "quote": "the resulting shift in sales mix, together with greater-than-anticipated markdown pressure, weighed on gross margin and resulted in an adjusted loss per share slightly below our guidance range."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the remaining selling periods will not fully offset the shortfall, and the company is lowering its full-year net sales and adjusted EPS guidance.",
+        "quote": "we do not expect the remaining selling periods to fully offset the shortfall experienced to date, and we are lowering our full-year net sales and adjusted earnings per share guidance."
+      },
+      {
+        "id": "M4",
+        "topic": "profit",
+        "claim": "The company says the GAAP operating loss was $31 million, or (10.6%) of net sales, compared to $85 million in the third quarter of fiscal 2025.",
+        "quote": "Operating loss on a GAAP basis was $31 million, or (10.6%) of net sales, compared to $85 million, or (27.7%) of net sales, in the third quarter of fiscal 2025."
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The CEO says performance reinforces the need for broader action on profitability, calls sales weaker than anticipated and lowers full-year guidance."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/75288-0000075288-26-000106.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/oxm-12092026xexx991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/0000075288-26-000106-index.htm",
+    "saved_at": "2026-12-11T06:12:05+08:00"
   }
 ]

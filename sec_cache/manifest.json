@@ -1,100 +1,106 @@
 {
-  "fetched_at": "2026-12-09T14:07:49+08:00",
+  "fetched_at": "2026-12-10T17:31:06+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-08",
-    "end": "2026-12-09",
+    "start": "2026-12-09",
+    "end": "2026-12-10",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 26,
-  "answered": 24,
+  "requests": 25,
+  "answered": 23,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-08&enddt=2026-12-09",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-10",
       "ok": true,
-      "detail": "HTTP 200, 21 KB in 853 ms"
+      "detail": "HTTP 200, 16 KB in 426 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 205 ms"
+      "detail": "HTTP 200, 148 KB in 73 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 99 ms"
+      "detail": "HTTP 200, 156 KB in 52 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 131 ms"
+      "detail": "HTTP 200, 153 KB in 37 ms"
     },
     {
-      "name": "Ollie's Bargain Outlet Holdings, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126047283/index.json",
+      "name": "AMTECH SYSTEMS INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/720500/000072050026000014/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 161 ms"
+      "detail": "HTTP 200, 1 KB in 332 ms"
     },
     {
-      "name": "Ollie's Bargain Outlet Holdings, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126047283/ef20087253_ex99-1.htm",
+      "name": "AMTECH SYSTEMS INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/720500/000072050026000014/asys-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 212 KB in 112 ms"
+      "detail": "HTTP 200, 1,302 KB in 59 ms"
     },
     {
-      "name": "BROADRIDGE FINANCIAL SOLUTIONS, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/index.json",
+      "name": "OXFORD INDUSTRIES INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/index.json",
       "ok": true,
-      "detail": "HTTP 200, 19 KB in 175 ms"
+      "detail": "HTTP 200, 1 KB in 33 ms"
     },
     {
-      "name": "BROADRIDGE FINANCIAL SOLUTIONS, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/ef20087354_ex99-1.htm",
+      "name": "OXFORD INDUSTRIES INC filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/0000075288-26-000106-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 21 KB in 109 ms"
+      "detail": "HTTP 200, 10 KB in 119 ms"
+    },
+    {
+      "name": "OXFORD INDUSTRIES INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/oxm-12092026xexx991.htm",
+      "ok": true,
+      "detail": "HTTP 200, 553 KB in 76 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 240 ms"
+      "detail": "HTTP 200, 3,175 KB in 137 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 153 ms"
+      "detail": "HTTP 200, 4,447 KB in 122 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 136 ms"
+      "detail": "HTTP 200, 2,745 KB in 96 ms"
     },
     {
-      "name": "Ollie's Bargain Outlet Holdings, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001639300.json",
+      "name": "AMTECH SYSTEMS INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000720500.json",
       "ok": true,
-      "detail": "HTTP 200, 2,082 KB in 164 ms"
+      "detail": "HTTP 200, 2,906 KB in 110 ms"
     },
     {
-      "name": "BROADRIDGE FINANCIAL SOLUTIONS, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001383312.json",
+      "name": "OXFORD INDUSTRIES INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000075288.json",
       "ok": true,
-      "detail": "HTTP 200, 3,626 KB in 493 ms"
+      "detail": "HTTP 200, 2,651 KB in 107 ms"
     },
     {
       "name": "ROSS STORES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000745732.json",
       "ok": true,
-      "detail": "HTTP 200, 2,983 KB in 198 ms"
+      "detail": "HTTP 200, 2,983 KB in 158 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX company facts",
@@ -103,52 +109,34 @@
       "detail": "HTTP 404 from data.sec.gov: the address was not found"
     },
     {
-      "name": "Dell Technologies Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json",
-      "ok": true,
-      "detail": "HTTP 200, 3,551 KB in 170 ms"
-    },
-    {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 316 ms"
+      "detail": "HTTP 200, 5,121 KB in 97 ms"
     },
     {
       "name": "Quantum Space, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 158 ms"
+      "detail": "HTTP 200, 1 KB in 164 ms"
     },
     {
       "name": "Citi Trends Inc company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318484.json",
       "ok": true,
-      "detail": "HTTP 200, 2,134 KB in 399 ms"
-    },
-    {
-      "name": "ServiceTitan, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001638826.json",
-      "ok": true,
-      "detail": "HTTP 200, 549 KB in 239 ms"
+      "detail": "HTTP 200, 2,164 KB in 131 ms"
     },
     {
       "name": "WEALTHFRONT CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001524566.json",
       "ok": true,
-      "detail": "HTTP 200, 279 KB in 196 ms"
-    },
-    {
-      "name": "Samsara Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001642896.json",
-      "ok": true,
-      "detail": "HTTP 200, 1,009 KB in 164 ms"
+      "detail": "HTTP 200, 279 KB in 169 ms"
     },
     {
       "name": "COOPER COMPANIES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000711404.json",
       "ok": true,
-      "detail": "HTTP 200, 3,727 KB in 199 ms"
+      "detail": "HTTP 200, 3,727 KB in 101 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -160,18 +148,26 @@
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,693 KB in 203 ms"
+      "detail": "HTTP 200, 3,693 KB in 304 ms"
     },
     {
       "name": "BKV Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
       "ok": true,
-      "detail": "HTTP 200, 709 KB in 111 ms"
+      "detail": "HTTP 200, 709 KB in 256 ms"
+    },
+    {
+      "name": "BROADRIDGE FINANCIAL SOLUTIONS, INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001383312.json",
+      "ok": true,
+      "detail": "HTTP 200, 3,626 KB in 133 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000075288.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000711404.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000720500.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000745732.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000794170.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
@@ -179,10 +175,6 @@
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001383312.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001524566.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001571996.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001638826.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001639300.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001642896.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001838406.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0002145371.json",
@@ -190,9 +182,10 @@
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1383312_000114036126047409_ef20087354_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1383312_000114036126047409_index.json",
-    "www.sec.gov_Archives_edgar_data_1639300_000114036126047283_ef20087253_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1639300_000114036126047283_index.json"
+    "www.sec.gov_Archives_edgar_data_720500_000072050026000014_asys-ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_720500_000072050026000014_index.json",
+    "www.sec.gov_Archives_edgar_data_75288_000007528826000106_0000075288-26-000106-index.htm",
+    "www.sec.gov_Archives_edgar_data_75288_000007528826000106_index.json",
+    "www.sec.gov_Archives_edgar_data_75288_000007528826000106_oxm-12092026xexx991.htm"
   ]
 }

@@ -1,0 +1,102 @@
+Company: Aspen Neuroscience, Inc. (CIK 2124080)
+Accession: 0002124080-26-000003
+Results released: 2026-12-10
+Press release: https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/na-ex99_1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/0002124080-26-000003-index.htm
+Saved: 2026-12-12T06:12:01+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 na-ex99_1.htm EX-99.1
+Aspen Neuroscience Reports Third Quarter 2026 Financial Results and Provides Business Update
+Successfully completed initial public offering, raising approximately $146.7 million in gross proceeds to support advancement of clinical programs
+Advancing preparations for the Phase 3 registrational trial of sasineprocel in Parkinson’s disease, with initial patient dosing expected in the second half of 2027
+Cash, cash equivalents and marketable securities, together with net proceeds from the IPO, are expected to fund operations into the second half of 2028
+SAN DIEGO, December 10, 2026 /GlobeNewswire/ – Aspen Neuroscience, Inc. (Nasdaq: ASPE), a clinical-stage regenerative medicine biotechnology company developing autologous cell therapies for Parkinson’s disease (PD), today reported financial results for the third quarter ended September 30, 2026, and provided a business update.
+“The third quarter marked an important period of progress for Aspen as we continued advancing sasineprocel toward Phase 3 development and prepared for our transition to a publicly traded company,” said Damien McDevitt, Ph.D., President and Chief Executive Officer of Aspen. “With continued encouraging clinical observations from our ongoing Phase 1/2a ASPIRO trial, initiation of Phase 3 start-up activity, and the successful completion of our initial public offering following quarter-end, we believe Aspen is well-positioned to execute on our next stage of growth. We remain focused on advancing sasineprocel as a potentially disease-modifying treatment for Parkinson’s disease.”
+Third Quarter Business Highlights and Recent Developments
+Pipeline Updates
+Sasineprocel for Parkinson’s Disease (PD)
+•
+Advancing preparations for Phase 3 registrational trial. Aspen is developing sasineprocel, an investigational single-dose, autologous induced-pluripotent stem cell (iPSC)-based cell therapy designed to replace a patient’s lost dopaminergic neurons. Aspen is preparing to initiate its planned Phase 3 registrational trial of sasineprocel in patients with PD. The Company currently expects initial patient dosing in the second half of 2027.
+•
+Encouraging clinical observations from ongoing Phase 1/2a ASPIRO trial. As of the August 18, 2026 data cutoff, 15 patients with mid-stage to moderately advanced sporadic PD have received sasineprocel in the ongoing open-label Phase 1/2a ASPIRO trial, including seven patients in the low-dose cohort and eight patients in the high-dose cohort. Improvements were observed across several secondary and exploratory endpoints, with mean improvements in Good On Time and Movement Disorder Society-Sponsored Revision of the Unified Parkinson’s Disease Rating Scale (MDS-UPDRS) Part III OFF exceeding what Aspen believes to be clinically meaningful change benchmarks at 18 months in both dose cohorts and at 24 months in the low-dose cohort. These benchmarks reflect management's belief based on a review of published literature, regulatory agency guidelines and precedent in PD clinical research, and have not been discussed with the FDA or independently validated. Sasineprocel was generally well-tolerated, with the majority of
+reported treatment-emergent adverse events being mild to moderate. No evidence of graft-induced dyskinesias or graft rejection was observed, and, as an autologous therapy, sasineprocel does not require immunosuppression. Aspen expects to report further long-term data in the first half of 2028.
+•
+Expanding clinical evaluation into genetic PD. Aspen has begun enrolling patients and is preparing to dose an additional cohort of up to five patients with genetic PD in the ASPIRO trial.
+•
+Received FDA expedited development designations. Sasineprocel has received Regenerative Medicine Advanced Therapy (RMAT) designation from the FDA for the treatment of levodopa-responsive PD, in addition to prior Fast Track designation for the treatment of PD to improve motor function, which provide opportunities for enhanced regulatory engagement as Aspen advances clinical development.
+Corporate Updates
+•
+Completion of initial public offering. On November 2, 2026, the Company closed its initial public offering (IPO) of 9,375,000 shares of its common stock at the initial public offering price of $15.00 per share. On November 30, 2026, the Company issued and sold an additional 406,576 shares of its common stock at the same price upon the partial exercise of the underwriters’ option to purchase additional shares. Aggregate gross proceeds from the offering, including from the partial exercise of the underwriters’ option, before deducting underwriting discounts and commissions and other offering expenses, were approximately $146.7 million. Aspen began trading on the Nasdaq Global Select Market on October 30, 2026, under the ticker symbol “ASPE.”
+Third Quarter 2026 Financial Results
+•
+Cash Position: Cash, cash equivalents, and marketable securities totaled $48.1 million as of September 30, 2026. Subsequent to quarter-end, the Company completed its IPO, generating approximately $132.2 million in net proceeds, including from the partial exercise of the underwriters’ option, after deducting underwriting discounts and commissions and offering expenses payable by the Company. Based on its current operating plans, Aspen expects its existing cash, cash equivalents, and marketable securities, together with net IPO proceeds, to fund operations into the second half of 2028.
+•
+Research & Development Expenses: Research and development expenses were $18.4 million for the three months ended September 30, 2026, compared to $9.7 million for the same period in 2025, primarily driven by increased development costs and higher personnel costs.
+•
+General & Administrative Expenses: General and administrative expenses were $6.3 million for the three months ended September 30, 2026, compared to $3.4 million for the same period in 2025, primarily due to increased personnel and stock-based compensation costs.
+•
+Net Loss: Net loss was $24.2 million, or $18.50 per share, for the three months ended September 30, 2026, compared to a net loss of $14.9 million, or $14.23 per share, for the three months ended September 30, 2025.
+About Aspen Neuroscience
+Aspen Neuroscience, Inc. is a clinical-stage regenerative medicine biotechnology company focused on developing autologous induced-pluripotent stem cell (iPSC)-derived therapies to address neurodegenerative diseases with high unmet medical need. Aspen’s lead product candidate, sasineprocel, is an investigational single-dose, autologous iPSC-based cell therapy being evaluated for the treatment of PD.
+For more information, visit www.aspenneuroscience.com.
+Forward-Looking Statements
+Aspen cautions you that statements contained in this press release regarding matters that are not historical facts are forward-looking statements. These statements are based on the Company’s current beliefs and expectations. Such forward-looking statements include, but are not limited to, statements regarding: the development potential of sasineprocel in PD; the anticipated timing of commencing initial patient dosing for, and the planned patient population of, the planned Phase 3 registrational trial of sasineprocel; the anticipated timing of further long-term data from the ongoing Phase 1/2a study of sasineprocel as well as dosing and results of the genetic PD cohort in the Phase 1/2a study; the expected use of the net proceeds from the IPO; and the expected timeframe for funding the Company’s operating plan with current cash, cash equivalents and marketable securities and net IPO proceeds. The inclusion of forward-looking statements should not be regarded as a representation by Aspen that any of its plans will be achieved. Actual results may differ from those set forth in this press release due to the risks and uncertainties inherent in Aspen’s business, including, without limitation: Aspen’s limited operating history; Aspen’s significant net losses incurred since inception and the likelihood of incurring additional losses for the foreseeable future; Aspen’s need for substantial additional funding and Aspen’s potential use of its capital resources sooner than it expects; the early stage of development of sasineprocel; Aspen’s dependence on the success of sasineprocel; clinical and preclinical development of therapeutics involving a lengthy and expensive process with inherently uncertain timelines and outcomes; results from preclinical studies or early clinical trials are not necessarily predictive of future results; the timing or likelihood of regulatory filings and approvals; unexpected adverse side effects or inadequate efficacy related to sasineprocel; the ability to obtain, maintain, or protect intellectual property rights related to sasineprocel; Aspen’s ability to retain key personnel; Aspen’s dependence on third parties in connection with clinical trials, preclinical studies, and manufacturing; the potential for Aspen’s programs and prospects to be negatively impacted by developments relating to its competitors; regulatory and healthcare reform developments in the United States and foreign countries; macroeconomic and geopolitical events and conditions; and other risks described in the Company’s prior press releases and the Company’s filings with the Securities and Exchange Commission (SEC), including under the heading “Risk Factors” in the Company’s final prospectus, filed with the SEC on October 30, 2026, pursuant to Rule 424(b)(4) under the Securities Act of 1933, as amended, and any subsequent filings with the SEC. You are cautioned not to place undue reliance on these forward-looking statements, which speak only as of the date hereof, and Aspen undertakes no obligation to update such statements to reflect events that occur or circumstances that exist after the date hereof. All
+forward-looking statements are qualified in their entirety by this cautionary statement, which is made under the safe harbor provisions of the Private Securities Litigation Reform Act of 1995.
+CONTACT:
+Sam Murphy
+Corporate Development
+smurphy@aspenneuro.com
+Kerry Beth Daly
+Corporate Communications
+kbdaly@aspenneuro.com
+Aspen Neuroscience, Inc.
+Statements of Operations
+(in thousands, except share and per share data)
+(Unaudited)
+Three Months Ended Sept 30, 2026 | Three Months Ended Sept 30, 2025 | Nine Months Ended Sept 30, 2026 | Nine Months Ended Sept 30, 2025
+Operating expenses:
+Research and development | $ 18,434 | $ 9,665 | $ 46,889 | $ 30,476
+General and administrative | 6,296 | 3,352 | 16,059 | 13,426
+Total operating expenses | 24,730 | 13,017 | 62,948 | 43,902
+Loss from operations | (24,730) | (13,017) | (62,948) | (43,902)
+Other income (loss):
+Interest income | 508 | 190 | 2,178 | 1,047
+Other loss, net | (24) | (2,100) | (22) | (3,831)
+Total other income (loss), net | 484 | (1,910) | 2,156 | (2,784)
+Net loss | $ (24,246) | $ (14,927) | $ (60,792) | $ (46,686)
+Net loss per common share:
+Net loss per common share, basic and diluted | $ (18.50) | $ (14.23) | $ (52.08) | $ (44.94)
+Weighted-average shares used to calculate net loss per common share, basic and diluted | 1,310,491 | 1,049,300 | 1,167,325 | 1,038,924
+Aspen Neuroscience, Inc.
+Condensed Balance Sheets
+(in thousands, except share data)
+September 30, 2026 (Unaudited) | December 31, 2025
+Assets
+Current assets:
+Cash and cash equivalents | $ 22,535 | $ 82,097
+Marketable securities | 25,558 | 28,602
+Prepaid expenses and other current assets | 3,191 | 1,687
+Total current assets | 51,284 | 112,386
+Operating lease right-of-use assets | 15,567 | 8,532
+Property and equipment, net | 25,520 | 18,900
+Restricted cash | 1,039 | 622
+Other noncurrent assets | 6,152 | 3,223
+Total assets | $ 99,562 | $ 143,663
+Liabilities, Convertible Preferred Stock and Stockholders’ Deficit
+Current liabilities:
+Accounts payable | $ 4,308 | $ 2,640
+Accrued expenses | 10,739 | 7,605
+Operating lease liabilities, current | 3,515 | 3,532
+Other current liabilities | 186 | 486
+Total current liabilities | 18,748 | 14,263
+Operating lease liabilities, noncurrent | 14,379 | 7,669
+Commitments and contingencies
+Convertible preferred stock, $0.0001 par value | 338,808 | 338,808
+Stockholders’ deficit:
+Common stock, $0.0001 par value | — | —
+Additional paid-in capital | 16,786 | 11,250
+Accumulated other comprehensive (loss) income | (27) | 13
+Accumulated deficit | (289,132) | (228,340)
+Total stockholders’ deficit | (272,373) | (217,077)
+Total liabilities, convertible preferred stock and stockholders’ deficit | $ 99,562 | $ 143,663

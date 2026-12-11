@@ -1,0 +1,254 @@
+Company: Rent the Runway, Inc. (CIK 1468327)
+Accession: 0001468327-26-000107
+Results released: 2026-12-10
+Press release: https://www.sec.gov/Archives/edgar/data/1468327/000146832726000107/q32026earningsrelease.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1468327/000146832726000107/0001468327-26-000107-index.htm
+Saved: 2026-12-12T06:12:01+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 q32026earningsrelease.htm EX-99.1
+Exhibit 99.1
+Rent the Runway, Inc. Announces Third Quarter 2026 Results
+Revenue of $94.1 Million, Up 7.4% Year-Over-Year and Above the High End of Guidance
+Reaffirms Fiscal Year 2026 Guidance for Revenue and Increases for Adjusted EBITDA Margin
+Launches Luxury Handbag Collection; Appoints Chris Teufel as Chief Technology Officer
+NEW YORK, December 10, 2026 - Rent the Runway, Inc. (“Rent the Runway,” "RTR" or the "Company") (NASDAQ: RENT), the company transforming the way women get dressed, today reported financial results for the fiscal quarter ended October 31, 2026.
+Third- quarter results reflect continued momentum, with total revenue of $94.1 million, up 7.4% year-over-year and above the high end of the Company's outlook. Growth was primarily driven by higher revenue per subscriber, primarily due to add-ons, and resale. Add-on bookings increased 74% year-over-year, with 34% of subscribers using an add-on during the quarter, up from 24% a year ago, and resale revenue grew approximately 25% year-over-year. Ending Active Subscribers grew 2.7% from the second quarter of fiscal year 2026 to 144,574. Net loss was $(13.1) million, or (13.9)% of revenue, compared to net income of $76.5 million, or 87.3% of revenue, in the third quarter of fiscal year 2025, which included a one-time $96.3 million gain on debt restructuring. Adjusted EBITDA was $5.8 million, or 6.2% of revenue, compared to $4.3 million, or 4.9% of revenue, in the third quarter of fiscal year 2025.
+Rent the Runway also announced today that Chris Teufel will join the Company as Chief Technology Officer, effective December 14, 2026. Mr. Teufel brings more than 25 years of retail and e-commerce technology leadership, including at Nordstrom, Neiman Marcus and The North Face, as well as senior technology roles at Duluth Trading Company and 7-Eleven. He joins Rent the Runway from Thorne, where he has served as Chief Information Officer.
+"Our customer is telling us what she wants, and this quarter we acted on it," said Paige Thomas, Chief Executive Officer and President of Rent the Runway. "Whether she subscribes, reserves or buys, we aim to grow every part of her relationship with us. She asked for luxury handbags, and the response has been well ahead of our expectations. Our third quarter came in ahead of our outlook, and with Chris joining our leadership team, we are building the capabilities to accelerate from here."
+Recent Business Highlights
+•Launched Luxury Handbags: In November 2026, Rent the Runway launched its luxury handbag collection, available first to Icon members, its most loyal customers. The collection spans new, pre-loved and vintage pieces from the most coveted and emerging brands, and customer response has exceeded initial expectations, with average order values above $200. Based on the positive response, in December the Company plans to expand its luxury handbags offering by opening the current waitlist beyond Icon members.
+•Growing Engagement with AI-Powered Discovery: Engagement with outfits in the Company's app is running at approximately 42%, up from approximately 35% last quarter, and avatars, which show recommended looks on a range of figures, have lifted hearting within outfits by approximately 19% in the app. In August 2026, the Company also began piloting virtual try-on in Google Chrome, an experimental feature, on our desktop site through a partnership with Google.
+•Meeting the Growing Demand to Buy from Rent the Runway: Resale revenue grew approximately 25% year-over-year in the third quarter, as customers kept more of what they rented and purchased additional pieces from the Company's assortment.
+•Completed Financing Transactions: During the third quarter, the Company received $25 million gross proceeds from financing transactions, consisting of a $15 million rights offering to holders of Class A common stock completed on October 20, 2026, backstopped by the investors that led its 2025 refinancing (the “Investor Group”), and a $10 million term loan under the third amendment to its credit agreement.
+"Third quarter revenue came in above the high end of our guidance, and our discipline on operating expenses helped drive Adjusted EBITDA well ahead of our outlook," said Dave Loretta, Interim Chief Financial Officer and Treasurer of Rent the Runway. “With new capital backed by the Investor Group, we strengthened our liquidity position in the quarter, and expect a strong finish to the year."
+Third Quarter 2026 Key Metrics and Financial Highlights
+•Revenue was $94.1 million, a 7.4% increase year-over-year from $87.6 million in the third quarter of fiscal year 2025.
+•144,574 ending Active Subscribers, representing a change of (2.9)% from 148,916 at the end of the third quarter of fiscal year 2025.
+•142,700 Average Active Subscribers, representing a change of (3.3)% from 147,645 in the third quarter of fiscal year 2025.
+•186,956 ending Total Subscribers, representing an increase of 1.0% from 185,166 at the end of the third quarter of fiscal year 2025.
+•Gross Profit was $27.4 million, representing an increase of 5.8% from $25.9 million in the third quarter of fiscal year 2025. Gross Margin was 29.1%, as compared to 29.6% in the third quarter of fiscal year 2025.
+•Net Income (Loss) was $(13.1) million, as compared to $76.5 million in the third quarter of fiscal year 2025. Net Income (Loss) as a percentage of revenue was (13.9)%, as compared to 87.3% in the third quarter of fiscal year 2025.
+•Adjusted EBITDA was $5.8 million, as compared to $4.3 million in the third quarter of fiscal year 2025. Adjusted EBITDA Margin was 6.2%, as compared to 4.9% in the third quarter of fiscal year 2025.
+•Net cash (used in) provided by operating activities was $(1.4) million in the nine months ended October 31, 2026, as compared to $(3.6) million in the nine months ended October 31, 2025.
+•Net cash used in investing activities was $(26.4) million in the nine months ended October 31, 2026, as compared to $(42.9) million in the nine months ended October 31, 2025.
+•Cash and Cash Equivalents was $46.9 million, as compared to $50.7 million in the third quarter of fiscal year 2025.
+Outlook
+For the fiscal fourth quarter of 2026, Rent the Runway expects:
+•Revenue of between $94 million and $96 million
+•Adjusted EBITDA Margin1 of between 12% and 15%
+For fiscal year 2026, Rent the Runway is:
+•Reaffirming Double-Digit Revenue Growth expectations, within a range of $375.7 million and $377.7 million
+•Increasing Adjusted EBITDA Margin2 expectations to at least 7%, the top of the previous range of 4% to 7%.
+•Rental Product Acquired3 expected to be roughly $55 million, the top of the previous range of $53 to $55 million, versus $74.9 million in fiscal year 2025.
+There are unknowns around the economy, such as fuel surcharges, tariffs, and other macroeconomic developments, which are not incorporated into our expectations and that can materially affect actual results for fiscal year 2026 versus our current expectations. Our outlook is based on current conditions and assumptions and does not contemplate material deterioration, including volatility in these factors; accordingly, actual results may differ materially if such conditions change.
+1 Represents a forward-looking non-GAAP financial measure. As more fully described in the Non-GAAP Financial Measures section of this release, a reconciliation of Adjusted EBITDA Margin for the fourth quarter of fiscal year 2026 is not available without unreasonable efforts.
+2 Represents a forward-looking non-GAAP financial measure. As more fully described in the Non-GAAP Financial Measures section of this release, a reconciliation of Adjusted EBITDA Margin for fiscal year 2026 is not available without unreasonable efforts.
+3 Purchases of Rental Product as presented on the Consolidated Statement of Cash Flows may vary from Rental Product Acquired due to timing of payments for rental product. Rental Product Acquired reflects the cost of owned rental product received in the period.
+Earnings Presentation, Conference Call and Webcast
+Rent the Runway will host a conference call and webcast to discuss its third quarter 2026 financial results and provide a business update today, December 10, 2026 at 8:30 am ET.
+The financial results and webcast will be accessible through the Investor Relations section of Rent the Runway’s website at https://investors.renttherunway.com under the “Events” section. To access the call through a conference line, dial 1-877-407-3982 (in the U.S.) or 1-201-493-6780 (international callers).
+A replay of the conference call will be posted shortly after the call and will be available for at least fourteen days. To access the replay, dial 1-844-512-2921 (in the U.S.) or 1-412-317-6671 (international callers). The access code for the replay is 13763815.
+About Rent the Runway, Inc.
+Founded in 2009, Rent the Runway is disrupting the trillion-dollar fashion industry and changing the way women get dressed through the Closet in the Cloud. RTR’s mission has remained the same since its founding: powering women to feel their best every day. Through RTR, customers can subscribe, rent items a-la-carte and shop resale from hundreds of designer brands. The Closet in the Cloud offers a wide assortment of millions of items for every occasion, from evening wear and accessories to ready-to-wear, workwear, denim, casual, maternity, outerwear, blouses, knitwear, loungewear, jewelry, handbags, activewear and ski wear. RTR has built a two-sided discovery engine, which connects deeply engaged customers and differentiated brand partners on a powerful platform built around its brand, data, logistics and technology. RTR has been named to CNBC’s “Disruptor 50” five times in ten years, and has been placed on Fast Company’s Most Innovative Companies list four times.
+Forward-Looking Statements: This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. All statements contained in this press release that do not relate to matters of historical fact should be considered forward-looking statements. These statements include, but are not limited to, guidance and underlying assumptions for the fourth fiscal quarter of 2026 and the fiscal year 2026, and statements regarding the anticipated success of our leadership transitions, our sharpened business strategies and priorities, the impact of potential product and customer experience improvements, the impact and volume of our new inventory, the success of our AI investments and initiatives, and our position for sustained growth. Forward-looking statements are inherently subject to risks and uncertainties, some of which cannot be predicted or quantified. In some cases, you can identify forward-looking statements because they contain words such as “aim,” “anticipate,” “believe,” “contemplate,” “continue,” “could,” “estimate,” “expect,” “intend,” “may,” “plan,” “potential,” “predict,” “project,” “should,” “target,” “toward,” “will,” or “would,” or the negative of these words or other similar terms or expressions. You should not put undue reliance on any forward-looking statements. Forward-looking statements should not be read as a guarantee of future performance or results and will not necessarily be accurate indications of the times at, or by, which such performance or results will be achieved, if at all. Forward-looking statements are based on information available at the time those statements are made and were based on current expectations, estimates, forecasts, and projections as well as the beliefs and assumptions of management as of that time with respect to future events. These statements are subject to risks and uncertainties, many of which involve factors or circumstances that are beyond our control, that could cause actual performance or results to differ materially from those expressed in or suggested by the forward-looking statements. In light of these risks and uncertainties, the forward-looking events and circumstances discussed in this press release may not occur and actual results could differ materially from those anticipated or implied in the forward-looking statements. These risks and uncertainties include our ability to drive future growth or manage our growth effectively; the highly competitive and rapidly changing nature of the global fashion industry; risks related to the macroeconomic environment, including war in the Middle East and fuel surcharges; changes in global trade policies, tariffs, and other measures that could restrict international trade; our ability to cost-effectively grow our customer base; any failure to attract or retain customers; our ability to accurately forecast customer demand, acquire and manage our offerings effectively and plan for future expenses; risks related to new offerings, including our luxury handbag launch; risks arising from the restructuring of our operations; our reliance on the effective operation of proprietary technology systems and software as well as those of third-party vendors and service providers; risks related to shipping, logistics and our supply chain; risks related to AI technology; our failure to comply with the covenants under our credit agreement; our ability to remediate our material weaknesses in our internal control over financial reporting; our ability to comply with laws and regulations applicable to our business; our reliance on the experience and expertise of our senior management and other key personnel; our ability to adequately obtain, maintain, protect and enforce our intellectual property and proprietary rights; compliance with data privacy, data security, data protection and consumer protection laws and industry standards; risks associated with our brand, manufacturing partners and third-party sellers; our reliance on third parties to provide payment processing infrastructure underlying our business, including risks related to our transition to a new payment processor and the timing and amount of the release of the related reserve; our dependence on online sources to attract consumers and promote our business which may be affected by third-party interference or cause our customer acquisition costs to rise; failure by us, our brand partners, or third party manufacturers to comply with our vendor code of conduct or other laws; risks related to our debt; our ability to regain compliance with Nasdaq’s minimum market value of publicly held shares requirement and maintain the listing of our Class A common stock; and risks related to our Class A capital stock and ownership structure.
+Additional information regarding these and other risks and uncertainties that could cause actual results to differ materially from the expectations is included in our Quarterly Report on Form 10-Q for the quarter ended July 31, 2026, as will be updated in our Quarterly Report on Form 10-Q for the quarter ended October 31, 2026. Except as required by law, we do not undertake any obligation to publicly update or revise any forward-looking statement, whether as a result of new information, future developments, or otherwise.
+Key Business and Financial Metrics
+Active Subscribers is defined as the number of subscribers with an active membership as of the last day of any given period and excludes paused subscribers. Total Subscribers represents the number of subscribers with an active or paused membership as of the last day of the period and excludes subscribers who had an active or paused subscription during the period, but ended their subscription prior to the last day of the fiscal period.
+Average Active Subscribers is defined as the mean of the beginning of quarter and end of quarter Active Subscribers for a quarterly period; and for other periods, represents the mean of the Average Active Subscribers of every quarter within that period.
+Gross Profit is defined as total revenue less costs related to activities to fulfill customer orders and rental product acquisition costs, presented as fulfillment and rental product depreciation and revenue share, respectively, on the consolidated statement of operations. We depreciate owned apparel assets over three years and owned accessory assets over two years, net of 20% and 30% salvage values, respectively, and recognize the depreciation on a straight-line basis and remaining cost of items when sold or retired on our consolidated statement of operations. Rental product depreciation expense is time-based and reflects all rental product items we own. We use Gross Profit and Gross Profit as a percentage of revenue, or Gross Margin, to measure the continued efficiency of our business after the cost of our products and fulfillment costs are included.
+Non-GAAP Financial Measures
+This press release and the accompanying tables contain the non-GAAP financial measures of Adjusted EBITDA, Adjusted EBITDA margin, free cash flow, and free cash flow margin. In addition to our results determined in accordance with GAAP, we believe that Adjusted EBITDA and Adjusted EBITDA margin are useful in evaluating our performance and free cash flow and free cash flow margin are useful in evaluating our performance and liquidity. Adjusted EBITDA is a key performance measure used by management to assess our operating performance and the operating leverage of our business prior to capital expenditures. These non-GAAP financial metrics are not meant to be considered as indicators of our financial performance in isolation from or as a substitute for our financial information prepared in accordance with GAAP and should be read only in conjunction with financial information presented on a GAAP basis. There are limitations to the use of the non-GAAP financial metrics presented in this press release. For example, our non-GAAP financial metrics may not be comparable to similarly titled measures of other companies. Other companies, including companies in our industry, may calculate non-GAAP financial metrics differently than we do, limiting the usefulness of those measures for comparative purposes.
+We define Adjusted EBITDA as net income (loss), adjusted to exclude interest expense, rental product depreciation, other depreciation and amortization, share-based compensation expense, write-off of liquidated assets, non-recurring adjustments, non-ordinary course legal fees, non-ordinary course executive transition costs, gain on debt restructuring, income tax (benefit) expense, other income and expense, securities litigation expense, and other gains / losses. Adjusted EBITDA margin is defined as Adjusted EBITDA calculated as a percentage of total revenue, net for a period.
+We define free cash flow as net cash used in operating activities and net cash used in investing activities on a combined basis. Free cash flow margin is defined as free cash flow as a percentage of revenue.
+The reconciliation of presented non-GAAP financial metrics to the most directly comparable GAAP financial measure is presented below. We encourage reviewing the reconciliation in conjunction with the presentation of the non-GAAP financial metrics for each of the periods presented. In future periods, we may exclude similar items, may incur income and expenses similar to these excluded items, and may include other expenses, costs and non-recurring items. Reconciliations of Adjusted EBITDA margin expectations for fiscal year 2026 and Q4 2026 to the most directly comparable GAAP measures are not available without unreasonable efforts on a forward-looking basis due to the high variability, complexity, and low visibility with respect to the charges excluded from these non-GAAP measures, in particular, share-based compensation expense, and non-recurring expenses, which can have unpredictable fluctuations based on unforeseen activity that is out of our control and/or cannot reasonably be predicted, and which could be material to our results computed in accordance with GAAP.
+Investor Contact
+Investor Relations
+investors@renttherunway.com
+Media Contact
+Press
+press@renttherunway.com
+Rent the Runway, Inc.
+Condensed Consolidated Balance Sheets
+(in millions)
+(unaudited)
+October 31, | January 31,
+2026 | 2026
+Assets
+Current assets:
+Cash and cash equivalents | $ | 46.9 | $ | 50.4
+Restricted cash, current | 4.0 | 4.5
+Prepaid expenses and other current assets | 14.7 | 11.8
+Total current assets | 65.6 | 66.7
+Restricted cash | 4.2 | 4.2
+Rental product, net | 91.0 | 86.0
+Fixed assets, net | 22.6 | 24.0
+Intangible assets, net | 2.0 | 2.0
+Operating lease right-of-use assets | 26.6 | 29.3
+Other assets | 7.0 | 8.8
+Total assets | $ | 219.0 | $ | 221.0
+Liabilities and Stockholders’ Equity (Deficit)
+Current liabilities:
+Accounts payable | $ | 15.4 | $ | 9.9
+Accrued expenses and other current liabilities | 40.7 | 29.1
+Deferred revenue | 13.3 | 12.0
+Customer credit and gift card liabilities | 6.4 | 6.6
+Operating lease liabilities | 5.9 | 5.6
+Total current liabilities | 81.7 | 63.2
+Long-term debt, net | 168.0 | 156.6
+Operating lease liabilities | 31.3 | 35.7
+Other liabilities | 1.8 | 1.6
+Total liabilities | 282.8 | 257.1
+Stockholders’ equity (deficit)
+Class A common stock | — | —
+Class B common stock | — | —
+Preferred stock | — | —
+Additional paid-in capital | 1,081.5 | 1,064.3
+Accumulated deficit | (1,145.3) | (1,100.4)
+Total stockholders’ equity (deficit) | (63.8) | (36.1)
+Total liabilities and stockholders’ equity (deficit) | $ | 219.0 | $ | 221.0
+Rent the Runway, Inc.
+Condensed Consolidated Statements of Operations
+(in millions, except share and per share amounts)
+(unaudited)
+Three Months Ended October 31, | Nine Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+Revenue:
+Subscription and Reserve rental revenue | $ | 81.0 | $ | 77.0 | $ | 242.5 | $ | 208.2
+Other revenue | 13.1 | 10.6 | 39.2 | 29.9
+Total revenue, net | 94.1 | 87.6 | 281.7 | 238.1
+Costs and expenses:
+Fulfillment | 23.0 | 24.0 | 70.1 | 66.9
+Technology | 9.1 | 10.5 | 28.3 | 29.9
+Marketing | 7.1 | 6.4 | 22.5 | 22.4
+General and administrative | 22.1 | 22.7 | 69.3 | 68.0
+Rental product depreciation and revenue share | 43.7 | 37.7 | 125.6 | 99.1
+Other depreciation and amortization | 2.0 | 2.5 | 6.3 | 7.8
+Total costs and expenses | 107.0 | 103.8 | 322.1 | 294.1
+Operating loss | (12.9) | (16.2) | (40.4) | (56.0)
+Gain on Debt Restructuring | — | 96.3 | — | 96.3
+Interest income / (expense), net | (0.4) | (7.0) | (0.9) | (20.2)
+Other income / (expense), net | 0.3 | 3.4 | 2.7 | 4.1
+Securities litigation expense | — | — | (6.1) | —
+Net income (loss) before income tax benefit / (expense) | (13.0) | 76.5 | (44.7) | 24.2
+Income tax benefit / (expense) | (0.1) | — | (0.2) | (0.2)
+Net income (loss) | $ | (13.1) | $ | 76.5 | $ | (44.9) | $ | 24.0
+Net income (loss) per share attributable to common stockholders, basic | $ | (0.38) | $ | 13.69 | $ | (1.33) | $ | 5.14
+Net income (loss) per share attributable to common stockholders, diluted | $ | (0.38) | $ | 13.65 | $ | (1.33) | $ | 5.10
+Weighted-average shares used in computing net income (loss) per share attributable to common stockholders, basic | 34,305,943 | 5,586,257 | 33,772,443 | 4,669,517
+Weighted-average shares used in computing net income (loss) per share attributable to common stockholders, diluted | 34,305,943 | 5,602,571 | 33,772,443 | 4,702,107
+Rent the Runway, Inc.
+Condensed Consolidated Statements of Cash Flows
+(in millions)
+(unaudited)
+Nine Months Ended October 31,
+2026 | 2025
+OPERATING ACTIVITIES
+Net income (loss) | $ | (44.9) | $ | 24.0
+Adjustments to reconcile net income (loss) to net cash (used in) provided by operating activities:
+Rental product depreciation and write-offs | 31.4 | 32.9
+Write-off of rental product sold | 11.9 | 11.7
+Other depreciation and amortization | 6.3 | 7.8
+Proceeds from rental product sold | (19.7) | (19.7)
+(Gain) / loss from liquidation of rental product | — | (0.4)
+Gain on Debt Restructuring | — | (96.3)
+Accrual of paid-in-kind interest | 8.2 | 22.2
+Amortization of debt (premium) discount | (6.8) | (0.8)
+Share-based compensation expense | 3.0 | 3.8
+Changes in operating assets and liabilities:
+Prepaid expenses and other current assets | (2.9) | 0.3
+Operating lease right-of-use assets | 2.7 | 2.1
+Other assets | 1.8 | (3.3)
+Accounts payable, accrued expenses and other current liabilities | 10.7 | 12.0
+Deferred revenue and customer credit liabilities | 1.1 | 2.7
+Operating lease liabilities | (4.1) | (3.3)
+Other liabilities | (0.1) | 0.7
+Net cash (used in) provided by operating activities | (1.4) | (3.6)
+INVESTING ACTIVITIES
+Purchases of rental product | (42.8) | (61.9)
+Proceeds from liquidation of rental product | 1.2 | 2.2
+Proceeds from sale of rental product | 19.7 | 19.7
+Purchases of fixed and intangible assets | (4.5) | (2.9)
+Net cash (used in) provided by investing activities | (26.4) | (42.9)
+FINANCING ACTIVITIES
+Proceeds from issuance of common stock | 15.2 | 12.5
+Proceeds from long-term debt | 10.0 | 20.0
+Debt restructuring costs paid | — | (11.6)
+Deferred financing costs paid | — | (0.4)
+Deferred equity issuance costs paid | (0.8) | (0.2)
+Proceeds from short-term financing agreements | — | 1.1
+Other financing payments | (0.6) | (2.0)
+Net cash (used in) provided by financing activities | 23.8 | 19.4
+Net (decrease) increase in cash and cash equivalents and restricted cash | (4.0) | (27.1)
+Cash and cash equivalents and restricted cash at beginning of period | 59.1 | 86.5
+Cash and cash equivalents and restricted cash at end of period | $ | 55.1 | $ | 59.4
+Rent the Runway, Inc.
+Condensed Consolidated Statements of Cash Flows
+(in millions)
+(unaudited)
+Nine Months Ended October 31,
+2026 | 2025
+Supplemental Cash Flow Information:
+Cash payments (receipts) for:
+Interest paid on loans | $ | 2.8 | $ | —
+Fixed operating lease payments, net | 8.7 | 8.6
+Fixed assets and intangibles received in the prior period | 0.2 | —
+Rental product received in the prior period | 1.6 | 2.7
+Non-cash financing and investing activities:
+Purchases of fixed assets and intangibles not yet settled | $ | 0.2 | $ | 0.1
+Purchases of rental product not yet settled | 8.3 | 8.8
+Debt and rights offering costs not yet settled | — | 0.4
+Change in common stock related to debt restructuring | — | 107.6
+Reconciliation of share-based compensation expense:
+Share-based compensation expense related to liability classified awards | $ | 0.2 | $ | —
+Rent the Runway, Inc.
+Reconciliation of GAAP to Non-GAAP Financial Measures
+(in millions)
+(unaudited)
+The following table presents a reconciliation of net income (loss) and net income (loss) as a percentage of revenue, the most comparable GAAP financial measures, to Adjusted EBITDA and Adjusted EBITDA Margin, respectively, for the periods presented:
+Three Months Ended October 31, | Nine Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+(in millions) | (in millions)
+Net income (loss) | $ | (13.1) | $ | 76.5 | $ | (44.9) | $ | 24.0
+Interest (income) / expense, net (1) | 0.4 | 7.0 | 0.9 | 20.2
+Rental product depreciation | 14.8 | 15.5 | 43.3 | 44.6
+Other depreciation and amortization (2) | 2.0 | 2.5 | 6.3 | 7.8
+Share-based compensation (3) | 0.8 | 0.9 | 3.0 | 3.8
+Write-off of liquidated assets (4) | 0.3 | 0.6 | 1.2 | 1.8
+Non-recurring adjustments (5) | 0.2 | (1.8) | 0.3 | 0.2
+Non-ordinary course legal fees (6) | 0.5 | 2.8 | 1.8 | 4.8
+Executive transition (7) | — | — | 1.8 | —
+Gain on Debt Restructuring (8) | — | (96.3) | — | (96.3)
+Income tax (benefit) / expense | 0.1 | — | 0.2 | 0.2
+Other (income) / expense, net (9) | (0.3) | (3.4) | (2.7) | (4.1)
+Securities litigation expense | — | — | 6.1 | —
+Other (gains) / losses (10) | 0.1 | — | 0.3 | (0.4)
+Adjusted EBITDA | $ | 5.8 | $ | 4.3 | $ | 17.6 | $ | 6.6
+Net Income (Loss) as a percentage of revenue | (13.9) | % | 87.3 | % | (15.9) | % | 10.1 | %
+Adjusted EBITDA Margin (11) | 6.2 | % | 4.9 | % | 6.2 | % | 2.8 | %
+(1)Includes debt (premium) discount amortization of $(2.3) million in the three months ended October 31, 2026, $(3.8) million in the three months ended October 31, 2025, $(6.8) million in the nine months ended October 31, 2026 and $(0.8) million in the nine months ended October 31, 2025.
+(2)Reflects non-rental product depreciation and capitalized software amortization.
+(3)Reflects the non-cash expense for share-based compensation.
+(4)Reflects the write-off of the remaining book value of liquidated rental product that had previously been held for sale.
+(5)Non-recurring adjustments for the three and nine months ended October 31, 2026 includes $0.2 million and $0.3 million of costs related to public company SOX readiness. Non-recurring adjustments for the three and nine months ended October 31, 2025 includes $(1.8) million and $0.2 million of transaction related costs.
+(6)Non-ordinary course legal fees for the three and nine months ended October 31, 2026 includes $0.5 million and $1.8 million of costs related to securities lawsuits and non-recurring legal fees. Non-ordinary course legal fees for the three and nine months ended October 31, 2025 includes $2.8 million and $4.8 million of costs related to securities lawsuits and non-recurring legal fees including transaction related costs.
+(7)Executive transition for the nine months ended October 31, 2026 includes $1.8 million of costs related to the transitions of the Chief Executive Officer and Executive Chair roles.
+(8)Reflects the gain recognized from the troubled debt restructuring from the Recapitalization Transactions completed in October 2025 (see “Note 6 - Long-Term Debt” in the Notes to the Condensed Consolidated Financial Statements).
+(9)Includes other (income) / expense recognized in the period.
+(10)Includes gains / losses recognized in relation to foreign exchange, operating lease terminations and the related surrender of fixed assets.
+(11)Adjusted EBITDA Margin calculated as Adjusted EBITDA as a percentage of revenue.
+Rent the Runway, Inc.
+Reconciliation of GAAP to Non-GAAP Financial Measures
+(in millions)
+The following table presents a reconciliation of net cash (used in) provided by operating activities, the most comparable GAAP financial measure, to Free Cash Flow and Free Cash Flow Margin for the periods presented:
+Three Months Ended October 31, | Nine Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+(in millions) | (in millions)
+Net cash (used in) provided by operating activities | $ | 3.6 | $ | (1.4) | $ | (1.4) | $ | (3.6)
+Purchases of rental product | (15.1) | (19.9) | (42.8) | (61.9)
+Proceeds from liquidation of rental product | 0.4 | 0.6 | 1.2 | 2.2
+Proceeds from sale of rental product | 6.4 | 7.9 | 19.7 | 19.7
+Purchases of fixed and intangible assets | (1.5) | (0.8) | (4.5) | (2.9)
+Free Cash Flow | $ | (6.2) | $ | (13.6) | $ | (27.8) | $ | (46.5)
+Net cash (used in) provided by operating activities as a percentage of revenue | 3.8 | % | (1.6) | % | (0.5) | % | (1.5) | %
+Free Cash Flow Margin | (6.6) | % | (15.5) | % | (9.9) | % | (19.5) | %

@@ -2693,5 +2693,136 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/oxm-12092026xexx991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/0000075288-26-000106-index.htm",
     "saved_at": "2026-12-11T06:12:05+08:00"
+  },
+  {
+    "cik": "2124080",
+    "company": "Aspen Neuroscience, Inc.",
+    "accession": "0002124080-26-000003",
+    "release_date": "2026-12-10",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": {
+        "value": -24.73,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (24,730)"
+      },
+      "net_income": {
+        "value": -24.246,
+        "unit": "USD millions",
+        "quote": "Net loss | $ (24,246)"
+      },
+      "diluted_eps": {
+        "value": -18.5,
+        "unit": "USD per share",
+        "quote": "Net loss per common share, basic and diluted | $ (18.50)"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The company says its net loss for the quarter was $24.2 million, or $18.50 per share, against a net loss of $14.9 million a year earlier.",
+        "quote": "Net loss was $24.2 million, or $18.50 per share, for the three months ended September 30, 2026, compared to a net loss of $14.9 million, or $14.23 per share, for the three months ended September 30, 2025."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The company says research and development expenses rose to $18.4 million from $9.7 million, driven by development and personnel costs.",
+        "quote": "Research and development expenses were $18.4 million for the three months ended September 30, 2026, compared to $9.7 million for the same period in 2025, primarily driven by increased development costs and higher personnel costs."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The company expects its cash and securities, with the net IPO proceeds, to fund operations into the second half of 2028.",
+        "quote": "Based on its current operating plans, Aspen expects its existing cash, cash equivalents, and marketable securities, together with net IPO proceeds, to fund operations into the second half of 2028."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO says the company is well-positioned for its next stage of growth after trial progress and its initial public offering.",
+        "quote": "we believe Aspen is well-positioned to execute on our next stage of growth."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the quarter an important period of progress and says the company is well-positioned for its next stage of growth."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/2124080-0002124080-26-000003.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/na-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/0002124080-26-000003-index.htm",
+    "saved_at": "2026-12-12T06:12:01+08:00"
+  },
+  {
+    "cik": "1468327",
+    "company": "Rent the Runway, Inc.",
+    "accession": "0001468327-26-000107",
+    "release_date": "2026-12-10",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 94.1,
+        "unit": "USD millions",
+        "quote": "Total revenue, net | 94.1"
+      },
+      "operating_income": {
+        "value": -12.9,
+        "unit": "USD millions",
+        "quote": "Operating loss | (12.9)"
+      },
+      "net_income": {
+        "value": -13.1,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | (13.1)"
+      },
+      "diluted_eps": {
+        "value": -0.38,
+        "unit": "USD per share",
+        "quote": "Net income (loss) per share attributable to common stockholders, diluted | $ | (0.38)"
+      }
+    },
+    "guidance": {
+      "text": "For the fiscal fourth quarter of 2026, the company expects revenue of between $94 million and $96 million.",
+      "quote": "Revenue of between $94 million and $96 million"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The company says revenue was $94.1 million, up 7.4% on the year and above the high end of its outlook.",
+        "quote": "total revenue of $94.1 million, up 7.4% year-over-year and above the high end of the Company's outlook."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The interim CFO says discipline on operating expenses helped drive Adjusted EBITDA well ahead of the outlook.",
+        "quote": "Third quarter revenue came in above the high end of our guidance, and our discipline on operating expenses helped drive Adjusted EBITDA well ahead of our outlook"
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The company says gross profit rose 5.8% to $27.4 million while gross margin was 29.1%, against 29.6% a year earlier.",
+        "quote": "Gross Profit was $27.4 million, representing an increase of 5.8% from $25.9 million in the third quarter of fiscal year 2025. Gross Margin was 29.1%, as compared to 29.6% in the third quarter of fiscal year 2025."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The interim CFO says the company strengthened its liquidity in the quarter and expects a strong finish to the year.",
+        "quote": "we strengthened our liquidity position in the quarter, and expect a strong finish to the year."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the quarter came in ahead of the outlook and the interim CFO expects a strong finish to the year."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1468327-0001468327-26-000107.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1468327/000146832726000107/q32026earningsrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1468327/000146832726000107/0001468327-26-000107-index.htm",
+    "saved_at": "2026-12-12T06:12:01+08:00"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T19:01:38+08:00",
+  "fetched_at": "2026-12-12T19:29:28+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,91 +16,91 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-11&enddt=2026-12-12",
       "ok": true,
-      "detail": "HTTP 200, 6 KB in 152 ms"
+      "detail": "HTTP 200, 6 KB in 209 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 160 ms"
+      "detail": "HTTP 200, 148 KB in 86 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 68 ms"
+      "detail": "HTTP 200, 156 KB in 42 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 69 ms"
+      "detail": "HTTP 200, 153 KB in 39 ms"
     },
     {
       "name": "BUTLER NATIONAL CORP filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 126 ms"
+      "detail": "HTTP 200, 1 KB in 100 ms"
     },
     {
       "name": "BUTLER NATIONAL CORP filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/0000015847-26-000056-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 72 ms"
+      "detail": "HTTP 200, 10 KB in 82 ms"
     },
     {
       "name": "BUTLER NATIONAL CORP press release",
       "url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/a103126pressrelease-filing.htm",
       "ok": true,
-      "detail": "HTTP 200, 51 KB in 72 ms"
+      "detail": "HTTP 200, 51 KB in 55 ms"
     },
     {
       "name": "FERRELLGAS PARTNERS L P filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/922358/000110465926136383/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 68 ms"
+      "detail": "HTTP 200, 1 KB in 57 ms"
     },
     {
       "name": "FERRELLGAS PARTNERS L P press release",
       "url": "https://www.sec.gov/Archives/edgar/data/922358/000110465926136383/fgp-ex99d1.htm",
       "ok": true,
-      "detail": "HTTP 200, 377 KB in 89 ms"
+      "detail": "HTTP 200, 377 KB in 107 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 163 ms"
+      "detail": "HTTP 200, 3,175 KB in 63 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 133 ms"
+      "detail": "HTTP 200, 4,447 KB in 64 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 136 ms"
+      "detail": "HTTP 200, 2,745 KB in 60 ms"
     },
     {
       "name": "BUTLER NATIONAL CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000015847.json",
       "ok": true,
-      "detail": "HTTP 200, 2,405 KB in 139 ms"
+      "detail": "HTTP 200, 2,405 KB in 51 ms"
     },
     {
       "name": "FERRELLGAS PARTNERS L P company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000922358.json",
       "ok": true,
-      "detail": "HTTP 200, 3,298 KB in 126 ms"
+      "detail": "HTTP 200, 3,298 KB in 312 ms"
     },
     {
       "name": "ROSS STORES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000745732.json",
       "ok": true,
-      "detail": "HTTP 200, 2,983 KB in 137 ms"
+      "detail": "HTTP 200, 2,983 KB in 72 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX company facts",
@@ -112,19 +112,19 @@
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 156 ms"
+      "detail": "HTTP 200, 5,121 KB in 435 ms"
     },
     {
       "name": "Quantum Space, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 85 ms"
+      "detail": "HTTP 200, 1 KB in 115 ms"
     },
     {
       "name": "WEALTHFRONT CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001524566.json",
       "ok": true,
-      "detail": "HTTP 200, 323 KB in 75 ms"
+      "detail": "HTTP 200, 323 KB in 130 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -136,19 +136,19 @@
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,693 KB in 98 ms"
+      "detail": "HTTP 200, 3,693 KB in 264 ms"
     },
     {
       "name": "BKV Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
       "ok": true,
-      "detail": "HTTP 200, 709 KB in 348 ms"
+      "detail": "HTTP 200, 709 KB in 156 ms"
     },
     {
       "name": "BROADRIDGE FINANCIAL SOLUTIONS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001383312.json",
       "ok": true,
-      "detail": "HTTP 200, 3,626 KB in 257 ms"
+      "detail": "HTTP 200, 3,626 KB in 74 ms"
     }
   ],
   "files": [

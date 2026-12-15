@@ -2959,5 +2959,118 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/922358/000110465926136383/fgp-ex99d1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/922358/000110465926136383/0001104659-26-136383-index.htm",
     "saved_at": "2026-12-13T06:12:04+08:00"
+  },
+  {
+    "cik": "1525769",
+    "company": "Dave & Buster's Entertainment, Inc.",
+    "accession": "0001525769-26-000052",
+    "release_date": "2026-12-14",
+    "period_end": "2026-11-03",
+    "period_label": "quarter ended 3 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 449.4,
+        "unit": "USD millions",
+        "quote": "Total revenues | 449.4"
+      },
+      "operating_income": {
+        "value": -41.3,
+        "unit": "USD millions",
+        "quote": "Operating income (loss) | (41.3)"
+      },
+      "net_income": {
+        "value": -57.3,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (57.3)"
+      },
+      "diluted_eps": {
+        "value": -1.64,
+        "unit": "USD per share",
+        "quote": "Net loss totaled $57.3 million, or a $1.64 net loss per diluted share"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Revenue was $449.4 million, 0.4% higher than in the third quarter of fiscal 2025.",
+        "quote": "Revenue of $449.4 million increased 0.4% from the third quarter of fiscal 2025."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says same-store sales fell 2.9%, or 2.0% adjusted for the Halloween calendar shift, a second quarter of sequential improvement on that basis.",
+        "quote": "Our same-store sales declined 2.9%, or 2.0% when adjusted for the significant negative impact of the Halloween calendar shift, which would be our second quarter in a row of sequential improvement in same-store sales performance."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CEO says the company identified and carried out about $45 million of cost savings, three times the prior quarter's total.",
+        "quote": "We have also continued to remain laser focused on our expense base, identifying and executing approximately $45 million in cost savings, tripling our prior quarter's total."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO has high conviction that the Back-to-Basics strategy will bring growth in same-store sales, EBITDA and free cash flow.",
+        "quote": "have high conviction that our Back-to-Basics strategy will result in same-store sales, EBITDA, and free cash flow growth and meaningful value creation for our shareholders."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says he is encouraged by progress and sees enormous opportunity ahead, while reporting a 2.9% fall in same-store sales."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1525769-0001525769-26-000052.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1525769/000152576926000052/play-2026q3er8kxexx991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1525769/000152576926000052/0001525769-26-000052-index.htm",
+    "saved_at": "2026-12-16T06:11:57+08:00"
+  },
+  {
+    "cik": "819793",
+    "company": "ALBANY INTERNATIONAL CORP /DE/",
+    "accession": "0001628280-26-078896",
+    "release_date": "2026-12-14",
+    "period_end": "2026-12-14",
+    "period_label": "Investor Day announcement of 14 December 2026 (no quarterly results given)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": {
+      "text": "For the fourth quarter of 2026, the company reaffirms its outlook for consolidated net revenue of between $325 million and $335 million.",
+      "quote": "Consolidated net revenue between $325 million and $335 million"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The company reaffirms its 2026 financial guidance, last updated on 28 October 2026.",
+        "quote": "In conjunction with its Investor Day, the Company is reaffirming its 2026 financial guidance, which was last updated on October 28, 2026."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The preliminary outlook for 2027 is consolidated net revenue of $1,325 million to $1,425 million.",
+        "quote": "Consolidated net revenue between $1,325 million to $1,425 million"
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says innovation and execution are the foundation for the company's next chapter of growth and its ambitions for 2030 and beyond.",
+        "quote": "Together, they are the foundation for our next chapter of growth and the ambitions for 2030 and beyond."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of a next chapter of growth and the company reaffirms its 2026 guidance."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/819793-0001628280-26-078896.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026078896/ain-20261214xex991pm.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026078896/0001628280-26-078896-index.htm",
+    "saved_at": "2026-12-16T06:11:57+08:00"
   }
 ]

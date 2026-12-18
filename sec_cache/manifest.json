@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T08:29:50+08:00",
+  "fetched_at": "2026-12-18T08:59:20+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,85 +16,85 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-17",
       "ok": true,
-      "detail": "HTTP 200, 25 KB in 334 ms"
+      "detail": "HTTP 200, 25 KB in 132 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 89 ms"
+      "detail": "HTTP 200, 148 KB in 230 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 51 ms"
+      "detail": "HTTP 200, 156 KB in 171 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 49 ms"
+      "detail": "HTTP 200, 153 KB in 169 ms"
     },
     {
       "name": "MILLERKNOLL, INC. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 138 ms"
+      "detail": "HTTP 200, 1 KB in 162 ms"
     },
     {
       "name": "MILLERKNOLL, INC. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn8k_11282026ex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 595 KB in 67 ms"
+      "detail": "HTTP 200, 595 KB in 260 ms"
     },
     {
       "name": "PROGRESS SOFTWARE CORP /MA filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 67 ms"
+      "detail": "HTTP 200, 1 KB in 157 ms"
     },
     {
       "name": "PROGRESS SOFTWARE CORP /MA press release",
       "url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/exhibit991-q42026earningsp.htm",
       "ok": true,
-      "detail": "HTTP 200, 87 KB in 155 ms"
+      "detail": "HTTP 200, 87 KB in 138 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 190 ms"
+      "detail": "HTTP 200, 3,175 KB in 256 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 71 ms"
+      "detail": "HTTP 200, 4,447 KB in 344 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 66 ms"
+      "detail": "HTTP 200, 2,745 KB in 267 ms"
     },
     {
       "name": "MILLERKNOLL, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000066382.json",
       "ok": true,
-      "detail": "HTTP 200, 3,840 KB in 333 ms"
+      "detail": "HTTP 200, 3,840 KB in 340 ms"
     },
     {
       "name": "PROGRESS SOFTWARE CORP /MA company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000876167.json",
       "ok": true,
-      "detail": "HTTP 200, 3,751 KB in 385 ms"
+      "detail": "HTTP 200, 3,751 KB in 544 ms"
     },
     {
       "name": "ROSS STORES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000745732.json",
       "ok": true,
-      "detail": "HTTP 200, 2,983 KB in 68 ms"
+      "detail": "HTTP 200, 2,983 KB in 369 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX company facts",
@@ -106,13 +106,13 @@
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,218 KB in 100 ms"
+      "detail": "HTTP 200, 5,218 KB in 322 ms"
     },
     {
       "name": "Quantum Space, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 124 ms"
+      "detail": "HTTP 200, 1 KB in 308 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -124,31 +124,31 @@
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,693 KB in 101 ms"
+      "detail": "HTTP 200, 3,693 KB in 287 ms"
     },
     {
       "name": "BKV Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
       "ok": true,
-      "detail": "HTTP 200, 709 KB in 268 ms"
+      "detail": "HTTP 200, 709 KB in 199 ms"
     },
     {
       "name": "BROADRIDGE FINANCIAL SOLUTIONS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001383312.json",
       "ok": true,
-      "detail": "HTTP 200, 3,626 KB in 346 ms"
+      "detail": "HTTP 200, 3,626 KB in 310 ms"
     },
     {
       "name": "ALBANY INTERNATIONAL CORP /DE/ company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000819793.json",
       "ok": true,
-      "detail": "HTTP 200, 3,838 KB in 328 ms"
+      "detail": "HTTP 200, 3,838 KB in 289 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 114 ms"
+      "detail": "HTTP 200, 3,975 KB in 426 ms"
     }
   ],
   "files": [

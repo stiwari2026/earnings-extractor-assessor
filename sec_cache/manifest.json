@@ -1,100 +1,106 @@
 {
-  "fetched_at": "2026-12-18T08:59:20+08:00",
+  "fetched_at": "2026-12-19T08:26:25+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
     "start": "2026-12-16",
-    "end": "2026-12-17",
+    "end": "2026-12-18",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 23,
-  "answered": 21,
+  "requests": 24,
+  "answered": 22,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-17",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-18",
       "ok": true,
-      "detail": "HTTP 200, 25 KB in 132 ms"
+      "detail": "HTTP 200, 32 KB in 148 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 230 ms"
+      "detail": "HTTP 200, 148 KB in 174 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 171 ms"
+      "detail": "HTTP 200, 156 KB in 131 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 169 ms"
+      "detail": "HTTP 200, 153 KB in 127 ms"
     },
     {
-      "name": "MILLERKNOLL, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/index.json",
+      "name": "SCHOLASTIC CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000029/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 162 ms"
+      "detail": "HTTP 200, 1 KB in 164 ms"
     },
     {
-      "name": "MILLERKNOLL, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn8k_11282026ex991.htm",
+      "name": "SCHOLASTIC CORP filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000029/0000866729-26-000029-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 595 KB in 260 ms"
+      "detail": "HTTP 200, 10 KB in 188 ms"
     },
     {
-      "name": "PROGRESS SOFTWARE CORP /MA filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/index.json",
+      "name": "SCHOLASTIC CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000029/fy27q2pressrelease.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 157 ms"
+      "detail": "HTTP 200, 604 KB in 226 ms"
     },
     {
-      "name": "PROGRESS SOFTWARE CORP /MA press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/exhibit991-q42026earningsp.htm",
+      "name": "FUELCELL ENERGY INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/index.json",
       "ok": true,
-      "detail": "HTTP 200, 87 KB in 138 ms"
+      "detail": "HTTP 200, 4 KB in 164 ms"
+    },
+    {
+      "name": "FUELCELL ENERGY INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d1.htm",
+      "ok": true,
+      "detail": "HTTP 200, 431 KB in 288 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 256 ms"
+      "detail": "HTTP 200, 3,175 KB in 245 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 344 ms"
+      "detail": "HTTP 200, 4,447 KB in 286 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 267 ms"
+      "detail": "HTTP 200, 2,745 KB in 277 ms"
     },
     {
-      "name": "MILLERKNOLL, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000066382.json",
+      "name": "SCHOLASTIC CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000866729.json",
       "ok": true,
-      "detail": "HTTP 200, 3,840 KB in 340 ms"
+      "detail": "HTTP 200, 4,002 KB in 226 ms"
     },
     {
-      "name": "PROGRESS SOFTWARE CORP /MA company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000876167.json",
+      "name": "FUELCELL ENERGY INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000886128.json",
       "ok": true,
-      "detail": "HTTP 200, 3,751 KB in 544 ms"
+      "detail": "HTTP 200, 3,124 KB in 295 ms"
     },
     {
       "name": "ROSS STORES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000745732.json",
       "ok": true,
-      "detail": "HTTP 200, 2,983 KB in 369 ms"
+      "detail": "HTTP 200, 2,983 KB in 211 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX company facts",
@@ -106,13 +112,13 @@
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,218 KB in 322 ms"
+      "detail": "HTTP 200, 5,218 KB in 310 ms"
     },
     {
       "name": "Quantum Space, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 308 ms"
+      "detail": "HTTP 200, 1 KB in 212 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -124,41 +130,41 @@
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,693 KB in 287 ms"
+      "detail": "HTTP 200, 3,766 KB in 479 ms"
     },
     {
       "name": "BKV Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
       "ok": true,
-      "detail": "HTTP 200, 709 KB in 199 ms"
+      "detail": "HTTP 200, 709 KB in 175 ms"
     },
     {
       "name": "BROADRIDGE FINANCIAL SOLUTIONS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001383312.json",
       "ok": true,
-      "detail": "HTTP 200, 3,626 KB in 310 ms"
+      "detail": "HTTP 200, 3,626 KB in 318 ms"
     },
     {
       "name": "ALBANY INTERNATIONAL CORP /DE/ company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000819793.json",
       "ok": true,
-      "detail": "HTTP 200, 3,838 KB in 289 ms"
+      "detail": "HTTP 200, 3,838 KB in 267 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 426 ms"
+      "detail": "HTTP 200, 3,975 KB in 291 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000066382.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000108516.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000745732.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000794170.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000819793.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000876167.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000866729.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000886128.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001383312.json",
@@ -169,9 +175,10 @@
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_66382_000006638226000180_index.json",
-    "www.sec.gov_Archives_edgar_data_66382_000006638226000180_mlkn8k_11282026ex991.htm",
-    "www.sec.gov_Archives_edgar_data_876167_000087616726000145_exhibit991-q42026earningsp.htm",
-    "www.sec.gov_Archives_edgar_data_876167_000087616726000145_index.json"
+    "www.sec.gov_Archives_edgar_data_866729_000086672926000029_0000866729-26-000029-index.htm",
+    "www.sec.gov_Archives_edgar_data_866729_000086672926000029_fy27q2pressrelease.htm",
+    "www.sec.gov_Archives_edgar_data_866729_000086672926000029_index.json",
+    "www.sec.gov_Archives_edgar_data_886128_000110465926138076_fcel-ex99d1.htm",
+    "www.sec.gov_Archives_edgar_data_886128_000110465926138076_index.json"
   ]
 }

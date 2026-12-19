@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T07:51:29+08:00",
+  "fetched_at": "2026-12-20T07:59:44+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,91 +16,91 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-19",
       "ok": true,
-      "detail": "HTTP 200, 32 KB in 72 ms"
+      "detail": "HTTP 200, 32 KB in 183 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 69 ms"
+      "detail": "HTTP 200, 148 KB in 141 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 54 ms"
+      "detail": "HTTP 200, 156 KB in 127 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 49 ms"
+      "detail": "HTTP 200, 153 KB in 128 ms"
     },
     {
       "name": "NIKE, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 141 ms"
+      "detail": "HTTP 200, 2 KB in 66 ms"
     },
     {
       "name": "NIKE, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
       "ok": true,
-      "detail": "HTTP 200, 412 KB in 178 ms"
+      "detail": "HTTP 200, 412 KB in 75 ms"
     },
     {
       "name": "Carnival Corp Ltd. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 70 ms"
+      "detail": "HTTP 200, 1 KB in 82 ms"
     },
     {
       "name": "Carnival Corp Ltd. filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/0000815097-26-000121-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 72 ms"
+      "detail": "HTTP 200, 10 KB in 66 ms"
     },
     {
       "name": "Carnival Corp Ltd. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm",
       "ok": true,
-      "detail": "HTTP 200, 415 KB in 167 ms"
+      "detail": "HTTP 200, 415 KB in 125 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 115 ms"
+      "detail": "HTTP 200, 3,175 KB in 240 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 77 ms"
+      "detail": "HTTP 200, 4,447 KB in 215 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 73 ms"
+      "detail": "HTTP 200, 2,745 KB in 192 ms"
     },
     {
       "name": "NIKE, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320187.json",
       "ok": true,
-      "detail": "HTTP 200, 2,979 KB in 195 ms"
+      "detail": "HTTP 200, 2,979 KB in 210 ms"
     },
     {
       "name": "Carnival Corp Ltd. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000815097.json",
       "ok": true,
-      "detail": "HTTP 200, 2,706 KB in 107 ms"
+      "detail": "HTTP 200, 2,706 KB in 282 ms"
     },
     {
       "name": "ROSS STORES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000745732.json",
       "ok": true,
-      "detail": "HTTP 200, 2,983 KB in 83 ms"
+      "detail": "HTTP 200, 2,983 KB in 246 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX company facts",
@@ -112,13 +112,13 @@
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,218 KB in 132 ms"
+      "detail": "HTTP 200, 5,218 KB in 252 ms"
     },
     {
       "name": "Quantum Space, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 102 ms"
+      "detail": "HTTP 200, 1 KB in 252 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -130,31 +130,31 @@
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,766 KB in 99 ms"
+      "detail": "HTTP 200, 3,766 KB in 378 ms"
     },
     {
       "name": "BKV Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
       "ok": true,
-      "detail": "HTTP 200, 709 KB in 242 ms"
+      "detail": "HTTP 200, 709 KB in 204 ms"
     },
     {
       "name": "BROADRIDGE FINANCIAL SOLUTIONS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001383312.json",
       "ok": true,
-      "detail": "HTTP 200, 3,626 KB in 116 ms"
+      "detail": "HTTP 200, 3,626 KB in 252 ms"
     },
     {
       "name": "ALBANY INTERNATIONAL CORP /DE/ company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000819793.json",
       "ok": true,
-      "detail": "HTTP 200, 3,838 KB in 284 ms"
+      "detail": "HTTP 200, 3,838 KB in 237 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 863 ms"
+      "detail": "HTTP 200, 3,975 KB in 248 ms"
     }
   ],
   "files": [

@@ -1,0 +1,159 @@
+Company: NEUROONE MEDICAL TECHNOLOGIES Corp (CIK 1500198)
+Accession: 0001213900-26-130282
+Results released: 2026-12-17
+Press release: https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/ea031562301ex99-1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/0001213900-26-130282-index.htm
+Saved: 2026-12-23T06:12:02+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 ea031562301ex99-1.htm PRESS RELEASE, DATED DECEMBER 17, 2026
+Exhibit 99.1
+NeuroOne® Reports 39% Product Revenue Surge to $3.8 Million for Fourth Quarter Fiscal Year 2026
+Zimmer Biomet and Company Extend Partnership Agreement Providing Revenue Predictability in 2027
+Increasing Capacity to Fulfill Open Product Orders of $9.6 Million
+Fiscal Year 2027 Revenue Expected to Be at Least $12 Million, with Calendar Year 2027 Revenue Target of $14 Million
+Future Growth Drivers Include International Expansion, StereoCEDTM Drug Delivery and BVNA Ablation System
+Management to Host Conference Call Today at 8:30 a.m. Eastern Time
+EDEN PRAIRIE, Minn., December 17, 2026 — NeuroOne Medical Technologies Corporation (Nasdaq: NMTC) (“NeuroOne” or the “Company”), a medical technology company dedicated to transforming the surgical diagnosis and treatment of neurological disorders, today reported its financial results and provided a business update for the fourth quarter and fiscal year ended September 30, 2026.
+Financial Highlights
+· | Product revenue increased 38.6% in the fourth quarter of fiscal 2026 to $3.8 million compared to $2.7 million in the same year-ago period. Product revenue increased 15.7% to $10.5 million for fiscal year 2026 versus $9.1 million for fiscal year 2025.
+· | As of today, open purchase orders total $9.6 million. We expect capacity to ramp up through calendar year 2027.
+· | Product gross profit increased 17.6% in the fourth quarter of fiscal 2026 to $1.8 million compared to $1.5 million in the same year-ago period. Product gross profit increased 7.7% to $5.5 million for fiscal year 2026 versus $5.1 million for fiscal year 2025.
+· | Product gross margin decreased to 47.3% in the fourth quarter of fiscal 2026 compared to 55.8% in the same year-ago period. Product gross margin decreased to 52.6% for fiscal year 2026 versus 56.5% for fiscal year 2025.
+· | Operating expenses increased 22.7% in the fourth quarter of fiscal 2026 to $3.6 million compared to $2.9 million in the same year-ago period. Operating expenses increased 11.8% to $13.8 million for fiscal year 2026 versus $12.4 million for fiscal year 2025.
+· | The Company expects an increase in product revenue to at least $12.0 million in fiscal year 2027, representing an increase of at least 14% when compared to product revenue of $10.5 million in fiscal year 2026.
+· | The Company is targeting calendar year 2027 revenue of $14 million.
+· | The Company remained debt free as of September 30, 2026.
+Recent Operational Highlights
+· | The Company and Zimmer Biomet mutually agreed to extend their existing distribution agreement to distribute the OneRF® Brain Ablation System and Evo® sEEG and cortical electrodes in the US and select international territories. The agreement provides certain minimum purchases for calendar 2027 and each subsequent period, which help to provide a higher level of revenue predictability.
+· | Since the Company received ISO 13485:2016 Certification during the quarter, discussions have been held with interested distributors to commercialize our products in select international geographies. The Company expects to enter countries that accept FDA 510(k) clearance, currently perform these procedures and have economic feasibility.
+· | The commercial launch of the OneRF Trigeminal Nerve Ablation system has been expanded with approximately 30 cases performed to date. The Company has signed contracts with four distribution companies that provide coverage across 17 states.
+· | Progress was made with the StereoCED™ Drug Delivery platform as the University of Minnesota and The Mayo Clinic continued pre-clinical studies utilizing the platform. In addition, the Company expects to fulfill by December 31, 2026 an initial order for evaluation purposes that we received from a Tier 1 pharmaceutical company engaged in developing gene therapies for epilepsy patients.
+· | The Company has also held extensive discussions with multiple potential partners to supply access tools required to perform basivertebral nerve ablations to treat back pain. NeuroOne expects to choose a partner in early 2027 for this opportunity.
+· | Public and clinical awareness of the Company’s therapies continue to expand with the following recent publications and media features:*
+· | Washington Post Article regarding patient that was treated with One RF for Trigeminal Neuralgia
+· | Mayo Clinic Article highlighting patient suffering with epilepsy for many years that was treated with OneRF
+· | New York Post Article on patient suffering with trigeminal neuralgia for years that was treated with our OneRF Trigeminal Nerve Ablation System
+· | Pain Management Journal Publication highlighting multicenter experience with the OneRF Trigeminal Nerve Ablation System
+· | BioMedWire news break regarding animal experience using the StereoCED Drug Delivery System
+Management Commentary
+“We were excited with the results of our fourth quarter and fiscal year 2026 revenue as quarterly growth year-over-year was 38.6% and annual growth was 15.7%,” said Dave Rosa, President and Chief Executive Officer of NeuroOne. “With $9.6 million in orders already received, we are off to an exciting start for our next fiscal year. We are also working to procure additional manufacturing equipment and resources to facilitate the shipment of product orders in 2027 and fulfill the existing backlog. Zimmer continues to invest in physician education as well by sponsoring multiple educational webinars in this quarter alone. This is critical in continuing to drive physician enthusiasm with the OneRF ablation system.”
+2
+“Looking ahead to the next fiscal year, we remain encouraged by our revenue opportunities with the Zimmer Biomet agreement, international expansion opportunities, OneRF Trigeminal Nerve Ablation System launch, and the progress of our StereoCED Drug Delivery platform for human investigational and animal studies. We are also targeting to complete the submission of the basivertebral 510(k) by end of calendar 2027. This market is currently one of the fastest growing back pain procedures in the United States. We expect another exciting year of growth in revenue and progress with our product pipeline. We are confident that all our devices offer physicians and patients advantages over our competition and will continue to make a meaningful difference to our patients.”
+Summary of NeuroOne Therapies Progress
+OneRF® Brain Ablation System:
+· | The Company reached agreement with Zimmer Biomet on an extension of their distribution agreement in the US and select international geographies.
+· | Enrolled the first two patients for the brain ablation post-market registry.
+· | Exhibited at the American Epilepsy (AES) Meeting: Zimmer Biomet hosted webinar titled “Advancing RF Ablation in Epilepsy: Cross Specialty Insights on Patient Selection and Clinical Integration.”
+· | Zimmer Biomet hosted two additional webinars for OneRF titled “A Surgeon’s Perspective” by Dr. Bob Gross, Rutgers University and “Advancing RF Ablation for Drug-Resistant Epilepsy” by Dr. Panov and Dr. Marcuse at Mount Sinai.
+OneRF® Trigeminal Nerve Ablation System:
+· | Completed approximately 30 cases with pending trials at new accounts.
+· | Executed agreements with four US-based distributors across 17 states.
+· | Signed educational agreement with the Facial Pain Association to enhance patient awareness of our therapy.
+· | Presented at Congress of Neurosurgical Surgeons (CNS) in October 2026.
+StereoCED™ Drug Delivery System:
+· | University of Minnesota successfully completed four robotic-assisted large-animal studies, including the demonstration of targeted drug delivery for epilepsy and high-quality intracranial electrophysiological recording using the same electrode, which NeuroOne believes represents an industry first in convection-enhanced delivery (CED).
+· | Mayo Clinic successfully completed the first large-animal study, further demonstrating the replicability of the StereoCED™ Drug Delivery platform across independent research institutions.
+· | Secured the first purchase order from a Tier 1 pharmaceutical company as well as additional orders from academic research institutions for animal research.
+· | Launched an expanded MRI compatibility study to potentially support additional multi-trajectory intracranial electrode configurations, broadening the platform’s potential clinical utility.
+3
+Basivertebral Nerve Ablation:
+· | Demonstrated in preclinical studies the ability to create comparable ablations when compared to FDA cleared competitive systems.
+· | Recently conducted KOL advisory board meeting confirming potential competitive advantages of NeuroOne’s BVNA system.
+· | Targeting selection of partner in the first calendar quarter of 2027 to develop access tools for the system.
+· | Exhibited at the Business of Pain and Congress of Neurosurgical Surgeons (CNS) meetings.
+Fourth Quarter and Full Year Fiscal 2026 Financial Results
+Product revenue increased to $3.8 million in the fourth quarter of fiscal 2026, a 38.6% increase compared to $2.7 million in the same year-ago quarter. The increase was driven by higher sales of OneRF products. For the full fiscal year 2026, product revenue increased 15.7% to $10.5 million, compared to $9.1 million for the same period in fiscal 2025. The Company also had no license revenue in fiscal 2026 compared to license revenue of $3.0 million in the full fiscal year 2025, which is not included in product revenue.
+Product gross profit increased 17.6% to $1.8 million while product gross margin declined to 47.3% in the fourth quarter of fiscal 2026, compared to $1.5 million, or 55.8% of revenue, in the same year-ago quarter. For the full fiscal year 2026, product gross profit increased to $5.5 million, or 52.6% of revenue, compared to product gross profit of $5.1 million, or 56.5% of revenue, in the full fiscal year 2025. The decrease in gross profit percentage was due to the sales mix with sales of higher margin products in the prior year period along with increased manufacturing costs.
+Total operating expenses were $3.6 million in the fourth quarter of fiscal 2026, compared to $2.9 million in the same year-ago quarter. Selling, General & Administrative expenses were $2.4 million, compared to $1.8 million. Research & Development expenses were $1.1 million, compared to $1.1 million in the same year-ago quarter. For the full fiscal year 2026, total operating expenses increased 11.8% to $13.8 million, compared to $12.4 million in the full fiscal year 2025. SG&A expense in the full fiscal year 2026 increased 14.2% to $8.4 million, compared to $7.4 million in fiscal year 2025. R&D expense in the full fiscal year 2026 increased to $5.4 million, compared to $5.0 million in fiscal year 2025. The period over period increases were primarily due to an increase in payroll related costs and product development activities associated with our OneRF Ablation System, drug delivery, BVNA and SCS technologies.
+Net loss in the fourth quarter of fiscal 2026 was $1.5 million, or ($0.17) per basic and ($0.19) per diluted share, compared to net loss of $1.6 million, or ($0.19) per basic share and per diluted share, in the prior-year quarter. Net loss for the full fiscal year 2026 increased to $7.4 million, or ($0.85) per basic share and ($0.92) per diluted share, compared with a net loss of $3.6 million, or ($0.54) per basic and diluted share, in the same period of fiscal 2025.
+As of September 30, 2026, cash and cash equivalents totaled $3.0 million, compared to $6.6 million as of September 30, 2025. Accounts receivable were $2.6 million as of September 30, 2026, compared to $1.3 million as of September 30, 2025, and inventory was $1.7 million as of September 30, 2026, compared to $2.2 million as of September 30, 2025. During the fourth quarter of fiscal 2026, the Company raised $2.3 million through its at-the-market (“ATM”) offering program. Subsequent to quarter end on October 5, 2026, the Company raised an additional $24,000 through the ATM program.
+4
+The Company had working capital of $4.6 million as of September 30, 2026, compared to working capital of $7.9 million as of September 30, 2025. The Company had no debt outstanding as of September 30, 2026.
+As of September 30, 2026, the Company had outstanding warrants to purchase an aggregate of 361,111 shares of common stock, with a weighted average term of 1.02 years. 330,029 of the warrants will expire by August 2027.
+All share and per share amounts in this release have been retroactively adjusted to reflect the one-for-six reverse stock split of the Company’s issued and outstanding common stock, which began trading on a split-adjusted basis on The Nasdaq Capital Market on April 16, 2026.
+Conference Call and Webcast
+Management will host an investor conference call and webcast at 8:30 a.m. Eastern time on Thursday, December 17, 2026, to discuss the Company’s fiscal fourth quarter and full fiscal year 2026 financial results, provide a corporate update, and conclude with Q&A from telephone participants. To participate, please use the following information:
+Date: Thursday, December 17, 2026
+Time: 8:30 a.m. Eastern time
+U.S. Dial-In (Toll Free): 877-545-0320
+International Dial-In: 973-528-0002
+Participant Access Code: 693718
+Webcast: NMTC FY Q4 2026 Earnings Call Webcast
+Please join at least five minutes before the start of the call to ensure timely participation.
+A playback of the call will be available through Thursday, December 31, 2026. To listen to the replay, please call 877-481-4010 within the United States or 973-528-0002 when calling internationally, using replay passcode 54791. A webcast replay will also be available using the webcast link above through December 17, 2027.
+About NeuroOne
+NeuroOne Medical Technologies Corporation is a medical technology company focused on improving surgical care options and outcomes for patients suffering from neurological disorders. NeuroOne markets a minimally invasive and high-definition/high-precision electrode technology platform with four FDA-cleared product families: OneRF® Ablation System (for brain), OneRF® Trigeminal Nerve Ablation System, Evo® sEEG Electrodes, and Evo® Cortical Electrodes.
+NeuroOne has also developed the StereoCED™ platform for targeted intracranial drug delivery, which is currently available for animal research and approved investigational clinical studies. StereoCED™ has not been cleared or approved by the FDA or any other regulatory agency. These solutions offer the potential to reduce the number of hospitalizations and surgical procedures, lower costs, and improve patient outcomes by offering diagnostic and therapeutic functions. The Company is engaged in research and development for basivertebral nerve ablation and spinal cord stimulation programs. For more information, visit nmtc1.com.
+5
+Forward Looking Statements
+This press release may include forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. Except for statements of historical fact, any information contained in this press release may be a forward looking statement that reflects NeuroOne’s current views about future events and are subject to known and unknown risks, uncertainties and other factors that may cause our actual results, levels of activity, performance or achievements to be materially different from the information expressed or implied by these forward-looking statements. In some cases, you can identify forward looking statements by the words or phrases “may,” “might,” “will,” “could,” “would,” “should,” “expect,” “intend,” “plan,” “forecasts,” “objective,” “anticipate,” “believe,” “estimate,” “predict,” “project,” “potential,” “target,” “seek,” “contemplate,” “continue, “focused on,” “committed to” and “ongoing,” or the negative of these terms, or other comparable terminology intended to identify statements about the future. Forward looking statements may include statements regarding 2027 guidance, our ability to expand internationally, our ability to ship back-ordered product, our ability to expand the sales of our OneRF® Trigeminal Nerve Ablation System, our expected timing for selecting a basivertebral nerve ablation development partner and submitting a related 510(k), the development and commercialization of our StereoCED platform, minimum purchases under our distribution agreement with Zimmer Biomet, and the Company’s ability to expand revenue. Although NeuroOne believes that we have a reasonable basis for each forward-looking statement, we caution you that these statements are based on a combination of facts and factors currently known by us and our expectations of the future, about which we cannot be certain. Our actual future results may be materially different from what we expect due to factors largely outside our control, including risks related to whether the Company will continue to maintain compliance with all Nasdaq continued listing requirements, risks that our strategic partnerships may not facilitate the commercialization or market acceptance of our technology whether due to supply chain disruptions, labor shortages or otherwise; risks that our technology will not perform as expected based on results of our pre-clinical and clinical trials; risks related to uncertainties associated with the Company’s capital requirements to achieve its business objectives and ability to raise additional funds; the risk that we may not be able to secure or retain coverage or adequate reimbursement for our technology; uncertainties inherent in the development process of our technology; risks related to changes in regulatory requirements or decisions of regulatory authorities; the risk that we may not have accurately estimated the size and growth potential of the markets for our technology; risks related to clinical trial patient enrollment and the results of clinical trials; the risk that we may be unable to protect our intellectual property rights; and other risks, uncertainties and assumptions, including those described under the heading “Risk Factors” in our filings with the Securities and Exchange Commission. These forward looking statements speak only as of the date of this press release and NeuroOne undertakes no obligation to revise or update any forward looking statements for any reason, even if new information becomes available in the future.
+Caution: Federal law restricts this device to sale by or on the order of a physician.
+* | Disclaimer: This recounts several patients’ experiences and may not be representative of all patient outcomes.
+Company Contact:
+800-631-4030
+ir@nmtc1.com
+IR Contact
+MZ Group – MZ North America
+NMTC@mzgroup.us
+6
+NeuroOne Medical Technologies Corporation
+Balance Sheets
+As of September 30,
+2026 | 2025
+Assets
+Current assets:
+Cash and cash equivalents | $ | 2,990,453 | $ | 6,570,382
+Accounts receivable | 2,601,916 | 1,264,805
+Inventory | 1,720,847 | 2,226,805
+Deferred offering costs | 27,097 | 22,920
+Prepaid expenses and other current assets | 249,814 | 141,372
+Total current assets | 7,590,127 | 10,226,284
+Intangible assets, net | 22,631 | 44,946
+Right-of-use assets | 136,159 | 255,195
+Property and equipment, net | 166,956 | 259,222
+Total assets | $ | 7,915,873 | $ | 10,785,647
+Liabilities and Stockholders’ Equity
+Current liabilities:
+Accounts payable | $ | 1,421,139 | $ | 1,010,369
+Accrued expenses and other liabilities | 1,444,822 | 1,292,714
+Warrant liability | 88,079 | —
+Total current liabilities | 2,954,040 | 2,303,083
+Warrant liability | — | 1,266,894
+Operating lease liabilities, long term | 53,931 | 143,148
+Total liabilities | 3,007,971 | 3,713,125
+Commitments and contingencies (Note 4)
+Stockholders’ equity:
+Preferred stock, $0.001 par value; 10,000,000 shares authorized; no shares issued or outstanding. | — | —
+Common stock, $0.001 par value; 100,000,000 shares authorized; 9,661,305 and 8,334,336 shares issued and outstanding as of September 30, 2026 and 2025, respectively. | 9,661 | 8,334
+Additional paid-in capital | 90,865,229 | 85,673,975
+Accumulated deficit | (85,966,988 | ) | (78,609,787 | )
+Total stockholders’ equity | 4,907,902 | 7,072,522
+Total liabilities and stockholders’ equity | $ | 7,915,873 | $ | 10,785,647
+7
+NeuroOne Medical Technologies Corporation
+Statements of Operations
+Years ended September 30,
+2026 | 2025
+Product revenue | $ | 10,526,532 | $ | 9,097,692
+Cost of product revenue | 4,988,130 | 3,956,286
+Product gross profit | 5,538,402 | 5,141,406
+Collaborations revenue | — | 3,000,000
+Operating expenses:
+Selling, general and administrative | 8,435,443 | 7,384,517
+Research and development | 5,392,033 | 4,983,362
+Total operating expenses | 13,827,476 | 12,367,879
+Loss from operations | (8,289,074 | ) | (4,226,473 | )
+Fair value change in warrant liability | 835,897 | 784,670
+Financing costs | — | (334,063 | )
+Other income, net | 95,976 | 170,492
+Loss before income taxes | (7,357,201 | ) | (3,605,374 | )
+Provision for income taxes | — | —
+Net loss | $ | (7,357,201 | ) | $ | (3,605,374 | )
+Net loss per share:
+Basic | $ | (0.85 | ) | $ | (0.54 | )
+Diluted | $ | (0.92 | ) | $ | (0.54 | )
+Number of shares used in per share calculations:
+Basic | 8,698,420 | 6,692,078
+Diluted | 8,886,817 | 6,692,078
+8

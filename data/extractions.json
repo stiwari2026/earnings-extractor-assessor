@@ -3196,5 +3196,139 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/0001193125-26-497549-index.htm",
     "saved_at": "2026-12-17T06:12:07+08:00"
+  },
+  {
+    "cik": "898293",
+    "company": "JABIL INC",
+    "accession": "0001628280-26-079456",
+    "release_date": "2026-12-16",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 12546,
+        "unit": "USD millions",
+        "quote": "Net revenue | $ | 12,546"
+      },
+      "operating_income": {
+        "value": 598,
+        "unit": "USD millions",
+        "quote": "Operating income | 598"
+      },
+      "net_income": {
+        "value": 405,
+        "unit": "USD millions",
+        "quote": "Net income attributable to Jabil Inc. | $ | 405"
+      },
+      "diluted_eps": {
+        "value": 3.88,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 3.88"
+      }
+    },
+    "guidance": {
+      "text": "For the second quarter of fiscal year 2027, Jabil expects net revenue of $11.5 billion to $12.5 billion.",
+      "quote": "Net revenue | $11.5 billion to $12.5 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says first quarter results were well ahead of the company's expectations for revenue, core operating margin and core EPS.",
+        "quote": "Fiscal 2027 is off to an exceptional start, with first quarter results well ahead of our expectations across revenue, core operating margin and core EPS"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says the strength was broad, with seven of eight end markets growing year over year.",
+        "quote": "Importantly, the strength was broad, with seven of our eight end markets growing year over year."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says Jabil is raising its fiscal 2027 outlook to $50.4 billion in revenue, a 6.5% core operating margin and $22.25 in core EPS.",
+        "quote": "we are raising our fiscal 2027 outlook to $50.4 billion in revenue, 6.5% core operating margin, $22.25 in core EPS and more than $1.8 billion in adjusted free cash flow"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO now expects AI-related revenue of approximately $27.6 billion, up 92%.",
+        "quote": "We now expect AI-related revenue of approximately $27.6 billion, up an impressive 92%, across a broader set of customers, capabilities and markets."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the start to fiscal 2027 exceptional, says results were well ahead of expectations and raises the full-year outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/898293-0001628280-26-079456.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/0001628280-26-079456-index.htm",
+    "saved_at": "2026-12-23T06:12:02+08:00"
+  },
+  {
+    "cik": "1500198",
+    "company": "NEUROONE MEDICAL TECHNOLOGIES Corp",
+    "accession": "0001213900-26-130282",
+    "release_date": "2026-12-17",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 3.8,
+        "unit": "USD millions",
+        "quote": "Product revenue increased to $3.8 million in the fourth quarter of fiscal 2026, a 38.6% increase compared to $2.7 million in the same year-ago quarter."
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": -1.5,
+        "unit": "USD millions",
+        "quote": "Net loss in the fourth quarter of fiscal 2026 was $1.5 million, or ($0.17) per basic and ($0.19) per diluted share"
+      },
+      "diluted_eps": {
+        "value": -0.19,
+        "unit": "USD per share",
+        "quote": "Net loss in the fourth quarter of fiscal 2026 was $1.5 million, or ($0.17) per basic and ($0.19) per diluted share"
+      }
+    },
+    "guidance": {
+      "text": "The company expects product revenue of at least $12.0 million in fiscal year 2027, an increase of at least 14% on fiscal year 2026.",
+      "quote": "The Company expects an increase in product revenue to at least $12.0 million in fiscal year 2027, representing an increase of at least 14% when compared to product revenue of $10.5 million in fiscal year 2026."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says revenue grew 38.6% year over year in the quarter and 15.7% in the fiscal year.",
+        "quote": "We were excited with the results of our fourth quarter and fiscal year 2026 revenue as quarterly growth year-over-year was 38.6% and annual growth was 15.7%"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The company says the gross profit percentage fell because of the sales mix and higher manufacturing costs.",
+        "quote": "The decrease in gross profit percentage was due to the sales mix with sales of higher margin products in the prior year period along with increased manufacturing costs."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says $9.6 million in orders have already been received for the next fiscal year.",
+        "quote": "With $9.6 million in orders already received, we are off to an exciting start for our next fiscal year."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO expects another year of growth in revenue and progress with the product pipeline.",
+        "quote": "We expect another exciting year of growth in revenue and progress with our product pipeline."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says he is excited by the revenue growth and the orders received, and expects another exciting year of growth."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1500198-0001213900-26-130282.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/ea031562301ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/0001213900-26-130282-index.htm",
+    "saved_at": "2026-12-23T06:12:02+08:00"
   }
 ]

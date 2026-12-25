@@ -79780,5 +79780,1609 @@
     "filing_found": false,
     "recheck": true,
     "assessed_at": "2026-12-25T06:37:41+08:00"
+  },
+  {
+    "accession": "0001104659-26-130124",
+    "cik": "313364",
+    "company": "MESA ROYALTY TRUST/TX",
+    "period_end": "2026-11-19",
+    "period_label": "November 2026 distribution notice (no quarterly results given)",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The watcher left revenue empty. The release is a notice of no November 2026 distribution and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left operating income empty. The release is a notice of no November 2026 distribution and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left net income empty. The release is a notice of no November 2026 distribution and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The watcher left diluted EPS empty. The release is a notice of no November 2026 distribution and gives no quarterly figures. The filed figures could not be read today either."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "No figure was extracted, so none is wrong. The release is a monthly distribution notice (no distribution for November 2026) with no quarterly results."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are empty, but the release gives none of them, so no point is lost. It gives no guidance."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The heading tells the analyst at once that this is a distribution notice with no results, so there is no need to open the release; there is simply nothing to act on."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {},
+    "tone": null,
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [],
+    "watcher_tone": null,
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-26T06:37:33+08:00"
+  },
+  {
+    "accession": "0001213900-26-124660",
+    "cik": "2145371",
+    "company": "Quantum Space, Inc.",
+    "period_end": "2026-11-30",
+    "period_label": "no quarterly results given (audited years ended 31 December 2025 and 2024)",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The watcher left revenue empty. The saved text holds audited annual statements for 2025 and 2024 and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left operating income empty. The saved text holds audited annual statements for 2025 and 2024 and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left net income empty. The saved text holds audited annual statements for 2025 and 2024 and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The watcher left diluted EPS empty. The saved text holds audited annual statements for 2025 and 2024 and gives no quarterly figures. The filed figures could not be read today either."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "No figure was extracted, so none is wrong. The saved text is a set of audited annual statements (years ended 31 December 2025 and 2024), not quarterly results."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are empty, but the text gives no quarterly figure, only annual ones (revenue 13,563 and net loss 24,911 for 2025), so no point is lost. It gives no guidance."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The heading tells the analyst at once that this exhibit holds audited annual statements and no quarterly results, so there is no need to open it; there is nothing to act on."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {},
+    "tone": null,
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [],
+    "watcher_tone": null,
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-26T06:37:33+08:00"
+  },
+  {
+    "accession": "0001193125-26-487939",
+    "cik": "710752",
+    "company": "SABINE ROYALTY TRUST",
+    "period_end": "2026-12-04",
+    "period_label": "December 2026 distribution notice (no quarterly results given)",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The watcher left revenue empty. The release is a notice of the December 2026 distribution and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left operating income empty. The release is a notice of the December 2026 distribution and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left net income empty. The release is a notice of the December 2026 distribution and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The watcher left diluted EPS empty. The release is a notice of the December 2026 distribution and gives no quarterly figures. The filed figures could not be read today either."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "No figure was extracted, so none is wrong. The release is a monthly distribution notice ($0.423940 per unit for December 2026) with no quarterly results. All three management quotes are in the release."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are empty, but the release gives none of them, so no point is lost. It gives no guidance."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The heading tells the analyst at once that this is a distribution notice with no results, and the three claims carry the distribution, its drivers and the tax deduction, so there is no need to open the release."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release, but the filed figures could not be read today and the release's table gives volumes and prices, not the distribution of $0.423940 per unit."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "On the release's table, gas volumes rose to 1,163,835 Mcf from 1,030,611, the oil price to $84.82 from $82.57 and the gas price to $3.22 from $2.59, while oil volumes fell to 46,815 barrels from 49,139. The previous month's distribution is not given."
+      },
+      "M3": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release, but the filed figures could not be read today and the release's table gives no tax figures. The $548,000 and $457,000 are the release's own statements."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "The filed figures could not be read, but the release's table fits balanced: gas volumes rose to 1,163,835 Mcf from 1,030,611 and prices rose ($84.82 vs $82.57 oil, $3.22 vs $2.59 gas), while oil volumes fell to 46,815 barrels from 49,139."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The Trustee declared a cash distribution of $0.423940 per unit, payable on December 29, 2026.",
+        "quote": "today declared a cash distribution to the holders of its units of beneficial interest of $0.423940 per unit, payable on December 29, 2026",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The release says this month's distribution is higher than the previous month's, mainly on more gas production and higher oil and gas prices, partly offset by lower oil volumes.",
+        "quote": "This month’s distribution is higher than the previous month’s primarily due to an increase in natural gas production along with higher oil and natural gas pricing, slightly offset by lower oil volumes.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The release says about $548,000 of 2026 Ad Valorem taxes were deducted from this month's distribution, against $457,000 at this time last year.",
+        "quote": "Approximately $548,000 for 2026 Ad Valorem taxes were deducted from this month’s distribution as compared to $457,000 this time last year.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The release states a higher distribution on gas volumes and prices, and also notes lower oil volumes and Ad Valorem tax deductions, in plain factual words."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-26T06:37:33+08:00"
+  },
+  {
+    "accession": "0001104659-26-135008",
+    "cik": "1838406",
+    "company": "BKV Corp",
+    "period_end": "2026-12-07",
+    "period_label": "acquisition announcement of 7 December 2026 (no quarterly results given)",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The watcher left revenue empty. The release is an acquisition announcement and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left operating income empty. The release is an acquisition announcement and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left net income empty. The release is an acquisition announcement and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The watcher left diluted EPS empty. The release is an acquisition announcement and gives no quarterly figures. The filed figures could not be read today either."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "No figure was extracted, so none is wrong. The release is an acquisition announcement (Eagle Ford assets from SM Energy for $2 billion) with no quarterly results. All three management quotes are in the release."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are empty, but the release gives none of them, so no point is lost. The pro forma 2027 outlook (about 1.3 Bcfe/d, maintenance capital of $475-500 million) is captured with its exact quote."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The heading tells the analyst at once that this is an acquisition announcement with no results, and the claims carry the price, the Adjusted EBITDAX and the outlook, so there is no need to open the release."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release, but the filed figures could not be read today and the release has no results tables. The $2 billion price and the closing in the first quarter of 2027 are the release's own statements."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release, but Adjusted EBITDAX is not a filed fundamental and the release has no results tables. The $555 million and the combined ~$1.1 billion are the release's own statements."
+      },
+      "M3": {
+        "verdict": "cannot check",
+        "reason": "An outlook claim about a purchase not yet closed. The filed figures could not be read today, so there is no trend to set it against, and the release gives no cash flow figure, only $555 million of annualised Adjusted EBITDAX from the assets."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "The filed figures could not be read today, but the release's own words fit positive: the assets add about 278 MMcfe/d of net production and about $555 million of annualised Adjusted EBITDAX, for a combined figure of roughly $1.1 billion. These are the company's statements."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The company says a subsidiary has agreed to buy Eagle Ford assets from SM Energy for $2 billion, with closing expected in the first quarter of 2027.",
+        "quote": "has signed a definitive purchase and sale agreement to acquire certain Eagle Ford assets from SM Energy Company (NYSE: SM) for $2 billion, subject to customary purchase price adjustments",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The company says the assets generated about $555 million of Adjusted EBITDAX on an annualised last quarter basis, bringing the combined figure to roughly $1.1 billion.",
+        "quote": "The assets generated approximately $555 million of Adjusted EBITDAX on an annualized last quarter basis, which brings combined annualized last quarter Adjusted EBITDAX to roughly ~$1.1 billion.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the acquisition is expected to increase cash flow and give more capacity to fund growth in the power business.",
+        "quote": "The acquisition gives us a strong position in the basin and is expected to increase cash flow, providing additional capacity to fund growth in our power business.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO calls the acquisition a significant step in scaling the strategy and says it is expected to increase cash flow."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-26T06:37:33+08:00"
+  },
+  {
+    "accession": "0001140361-26-047409",
+    "cik": "1383312",
+    "company": "BROADRIDGE FINANCIAL SOLUTIONS, INC.",
+    "period_end": "2026-12-08",
+    "period_label": "Investor Day announcement of 8 December 2026 (no quarterly results given)",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The watcher left revenue empty. The release is an Investor Day announcement and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left operating income empty. The release is an Investor Day announcement and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left net income empty. The release is an Investor Day announcement and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The watcher left diluted EPS empty. The release is an Investor Day announcement and gives no quarterly figures. The filed figures could not be read today either."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "No figure was extracted, so none is wrong. The release is an Investor Day announcement with growth objectives and raised guidance, and no quarterly results. All three management quotes are in the release."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are empty, but the release gives none of them, so no point is lost. The raised fiscal 2027 guidance for Recurring revenue growth (7 - 9%, from 6 - 8%) is captured with its exact quote."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The heading tells the analyst at once that this is an Investor Day announcement with no results, and the claims carry the raised guidance and the 9 – 13% Adjusted EPS objective, so there is no need to open the release."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "On the release's guidance table, fiscal 2027 Recurring revenue growth is 7 - 9%, raised from 6 - 8%, and Adjusted EPS growth is 9 - 13%, raised from 8 - 12%. The filed figures could not be read today, so the trend behind the raise is not tested."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "An outlook claim. The quote is in the release's objectives table (9 – 13%), but the filed figures could not be read today and the release gives no past Adjusted EPS, so there is no trend to set the target against."
+      },
+      "M3": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release, but the filed figures could not be read today and the release gives no past objectives or results, so the record of five three-year cycles since 2011 cannot be tested."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "The filed figures could not be read today, but the release's own table fits positive: fiscal 2027 guidance is raised for Recurring revenue growth (7 - 9% from 6 - 8%) and Adjusted EPS growth (9 - 13% from 8 - 12%)."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The CEO says the company is raising its Recurring revenue and Adjusted EPS growth guidance for fiscal year 2027 and setting out a three-year path for growth.",
+        "quote": "We are raising our Recurring revenue and Adjusted EPS growth guidance for fiscal year 2027 and laying out a three-year path for continued growth",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The company targets Adjusted Earnings per share growth of 9 to 13% a year over fiscal years 2027 to 2029.",
+        "quote": "Adjusted Earnings per share growth (Non-GAAP) | 9 – 13%",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The company says it has met its multi-year Recurring revenue and Adjusted EPS growth objectives for the last five three-year cycles.",
+        "quote": "Broadridge has achieved its multi-year Recurring revenue and Adjusted EPS growth objectives for the last five three-year cycles, a record that extends back to 2011.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of strong financial performance, raises fiscal year 2027 guidance and describes a path for continued growth."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-26T06:37:33+08:00"
+  },
+  {
+    "accession": "0001628280-26-078896",
+    "cik": "819793",
+    "company": "ALBANY INTERNATIONAL CORP /DE/",
+    "period_end": "2026-12-14",
+    "period_label": "Investor Day announcement of 14 December 2026 (no quarterly results given)",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The watcher left revenue empty. The release is an Investor Day announcement and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left operating income empty. The release is an Investor Day announcement and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left net income empty. The release is an Investor Day announcement and gives no quarterly figures. The filed figures could not be read today either."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The watcher left diluted EPS empty. The release is an Investor Day announcement and gives no quarterly figures. The filed figures could not be read today either."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "No figure was extracted, so none is wrong. The release is an Investor Day announcement with reaffirmed 2026 guidance and a preliminary 2027 outlook, and no quarterly results. All three management quotes are in the release."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are empty, but the release gives none of them, so no point is lost. The reaffirmed fourth-quarter outlook (net revenue of $325 million to $335 million) is captured with its exact quote."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The heading tells the analyst at once that this is an Investor Day announcement with no results, and the claims carry the reaffirmed guidance and the 2027 revenue outlook, so there is no need to open the release."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release, which lists the reaffirmed fourth-quarter outlook (net revenue of $325 million to $335 million), but it does not give the guidance of 28 October 2026 and the filed figures could not be read today, so the claim cannot be tested."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "An outlook claim. The quote is in the release ($1,325 million to $1,425 million), but the filed figures could not be read today and the release gives no past revenue, only the fourth-quarter outlook of $325 million to $335 million, so there is no trend to test it."
+      },
+      "M3": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release, but it is a statement about strategy and ambitions for 2030 and beyond. Neither the fundamentals nor the release's outlook lists can test it."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "The filed figures could not be read today, but the release's own words fit positive: it reaffirms the fourth-quarter 2026 outlook (net revenue of $325 million to $335 million) and gives a 2027 outlook of $1,325 million to $1,425 million. These are the company's statements."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The company reaffirms its 2026 financial guidance, last updated on 28 October 2026.",
+        "quote": "In conjunction with its Investor Day, the Company is reaffirming its 2026 financial guidance, which was last updated on October 28, 2026.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The preliminary outlook for 2027 is consolidated net revenue of $1,325 million to $1,425 million.",
+        "quote": "Consolidated net revenue between $1,325 million to $1,425 million",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says innovation and execution are the foundation for the company's next chapter of growth and its ambitions for 2030 and beyond.",
+        "quote": "Together, they are the foundation for our next chapter of growth and the ambitions for 2030 and beyond.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of a next chapter of growth and the company reaffirms its 2026 guidance."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-26T06:37:33+08:00"
+  },
+  {
+    "accession": "0001193125-26-497549",
+    "cik": "108516",
+    "company": "WORTHINGTON ENTERPRISES, INC.",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The quote (Net sales 381,061 in $000) is in the release and holds the number. The filed figures could not be read today (the SEC request was blocked), so the check against the 10-Q waits."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The quote (Operating income 20,380 in $000) is in the release and holds the number. The filed figures could not be read today (the SEC request was blocked), so the check against the 10-Q waits."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The quote (Net earnings attributable to controlling interest 42,563 in $000) is in the release and holds the number. The filed figures could not be read today (the SEC request was blocked), so the check against the 10-Q waits."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The quote (EPS – diluted 0.87) is in the release and holds the number. The filed figures could not be read today (the SEC request was blocked), so the check against the 10-Q waits."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "Scored on the quotes: all four are in the release and hold their numbers (381,061; 20,380; 42,563 in $000; and 0.87). The 10-Q check is still to come, as the filed figures could not be read today."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there with exact quotes. The release gives no numerical guidance, only a general outlook statement, which the watcher saved as claim M4."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The extract can be used before 8:30 AM without opening the release: four figures, organic growth of 10% and adjusted EBITDA up 33%. It is not yet checked against a 10-Q, as the filed figures could not be read today."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "381.061 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "operating_income": {
+        "extracted": "20.38 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "net_income": {
+        "extracted": "42.563 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "diluted_eps": {
+        "extracted": "0.87 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Tested on the release's own table, as the filed figures could not be read today: net sales were 381,061 against 327,452 in $000, up 16.4%. The release's text gives $20.3 million from acquisitions and a rise of $33.3 million, or 10.2%, without them."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Tested on the release's own tables, as the filed figures could not be read today: operating income was 20,380 against 12,264 in $000, EPS – diluted 0.87 against 0.55, and adjusted EBITDA 80,325 against 60,478, up 33%. Organic growth was 10.2%."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Tested on the release's own table, as the filed figures could not be read today: net earnings were 42,563 against 27,029 in $000, up 57%. Net earnings attributable to controlling interest were 42,563 against 27,328, a slightly smaller rise."
+      },
+      "M4": {
+        "verdict": "matches",
+        "reason": "An outlook claim, consistent with the latest trend on the release's own table (the filed figures could not be read today): net sales rose 16.4% on a year ago (381,061 vs 327,452 in $000) and operating income rose to 20,380 from 12,264."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Positive is borne out on the release's own table, as the filed figures could not be read today: net sales rose 16.4% on a year ago (381,061 vs 327,452 in $000), operating income rose to 20,380 from 12,264 and EPS – diluted to 0.87 from 0.55."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 381.061,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 20.38,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 42.563,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 0.87,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 5.348225087321977,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 11.169602767011057,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Net sales were $381.1 million, up 16%, including $20.3 million from recent acquisitions and 10% organic growth.",
+        "quote": "Net sales were $381.1 million, an increase of 16%, including $20.3 million from recent acquisitions and 10% organic growth.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says the quarter brought double-digit organic growth and meaningful earnings improvement, with adjusted EBITDA up 33%.",
+        "quote": "We generated double-digit organic growth and meaningful earnings improvement, with adjusted EBITDA increasing by 33%.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "Net earnings rose 57% to $42.6 million.",
+        "quote": "Net earnings increased 57% to $42.6 million, while adjusted net earnings increased 36% to $44.2 million and adjusted EBITDA grew 33% to $80.3 million.",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO believes there are attractive growth opportunities across the company's end markets.",
+        "quote": "We believe there are attractive growth opportunities across our end markets",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO says the company delivered once again and that its teams position it very well for the year ahead."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-26T06:37:33+08:00"
+  },
+  {
+    "accession": "0001628280-26-079456",
+    "cik": "898293",
+    "company": "JABIL INC",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The quote (Net revenue 12,546, in millions) is in the release and holds the number. The filed figures could not be read today (the SEC request was blocked), so the check against the 10-Q waits."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The quote (Operating income 598, in millions) is in the release and holds the number. The filed figures could not be read today (the SEC request was blocked), so the check against the 10-Q waits."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The quote (Net income attributable to Jabil Inc. 405, in millions) is in the release and holds the number. The filed figures could not be read today (the SEC request was blocked), so the check against the 10-Q waits."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The quote (Diluted 3.88) is in the release and holds the number. The filed figures could not be read today (the SEC request was blocked), so the check against the 10-Q waits."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "Scored on the quotes: all four are in the release and hold their numbers (12,546; 598; 405 in millions; and 3.88). The 10-Q check is still to come, as the filed figures could not be read today."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there with exact quotes, and the second-quarter guidance for net revenue ($11.5 billion to $12.5 billion) is captured with its quote."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "The extract can be used before 8:30 AM without opening the release: four GAAP figures, the raised fiscal 2027 outlook and the second-quarter revenue guidance. It is not yet checked against a 10-Q, as the filed figures could not be read today."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "12,546 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "operating_income": {
+        "extracted": "598 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "net_income": {
+        "extracted": "405 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "diluted_eps": {
+        "extracted": "3.88 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "cannot check",
+        "reason": "The release does not give the earlier expectations, so 'well ahead' cannot be tested. On the release's own table, net revenue was 12,546 against 8,305 a year ago, core operating margin 5.9% against 5.5% and core EPS 4.96 against 2.85."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release, but neither the fundamentals nor the release's tables split revenue by end market. On the release's table, total net revenue was 12,546 against 8,305 a year ago."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "An outlook claim, consistent with the trend on the release's own table (the filed figures could not be read today): net revenue was 12,546 against 8,305 a year ago, and the outlook list gives $50.4 billion, 6.5% and $22.25. The earlier outlook is not given."
+      },
+      "M4": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release, but AI-related revenue is not a filed fundamental and the release's tables do not give it. The $27.6 billion and the 92% are the company's own statements."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "Positive is borne out on the release's own table, as the filed figures could not be read today: net revenue was 12,546 against 8,305 a year ago, operating income 598 against 283 and diluted EPS 3.88 against 1.35. The change on the previous quarter could not be tested."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 12546,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": 598,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": 405,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": 3.88,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": 4.766459429300175,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": 3.2281205164992826,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says first quarter results were well ahead of the company's expectations for revenue, core operating margin and core EPS.",
+        "quote": "Fiscal 2027 is off to an exceptional start, with first quarter results well ahead of our expectations across revenue, core operating margin and core EPS",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says the strength was broad, with seven of eight end markets growing year over year.",
+        "quote": "Importantly, the strength was broad, with seven of our eight end markets growing year over year.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says Jabil is raising its fiscal 2027 outlook to $50.4 billion in revenue, a 6.5% core operating margin and $22.25 in core EPS.",
+        "quote": "we are raising our fiscal 2027 outlook to $50.4 billion in revenue, 6.5% core operating margin, $22.25 in core EPS and more than $1.8 billion in adjusted free cash flow",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO now expects AI-related revenue of approximately $27.6 billion, up 92%.",
+        "quote": "We now expect AI-related revenue of approximately $27.6 billion, up an impressive 92%, across a broader set of customers, capabilities and markets.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO calls the start to fiscal 2027 exceptional, says results were well ahead of expectations and raises the full-year outlook."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2026-12-26T06:37:33+08:00"
   }
 ]

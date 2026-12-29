@@ -1,0 +1,185 @@
+Company: CITIUS ONCOLOGY, INC. (CIK 1851484)
+Accession: 0001213900-26-132617
+Results released: 2026-12-23
+Press release: https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/ea031640401ex99-1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/0001213900-26-132617-index.htm
+Saved: 2026-12-30T06:12:06+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 ea031640401ex99-1.htm PRESS RELEASE, DATED DECEMBER 23, 2026
+Exhibit 99.1
+Citius Oncology, Inc. Reports Fiscal Year 2026 Financial Results and Provides Business Update
+$9.2 million in fiscal 2026 revenue following the December 2025 U.S. launch of LYMPHIR®
+Wholesaler purchases of LYMPHIR in October and November 2026 exceeded the entire fiscal fourth quarter ended September 30; average monthly institutional vial orders rose 22% in the same period
+$7.0 million in gross proceeds raised in December 2026 through a registered direct offering and additional term loan funding
+CRANFORD, N.J., December 23, 2026 -- Citius Oncology, Inc. (“Citius Oncology” or the “Company”) (Nasdaq: CTOR), an oncology-focused biopharmaceutical company and majority-owned subsidiary of Citius Pharmaceuticals, Inc. (“Citius Pharma”) (Nasdaq: CTXR), today reported financial results for the fiscal year ended September 30, 2026, and provided a business update.
+“Fiscal 2026 established Citius Oncology as a commercial company and brought a new treatment option to patients with cutaneous T-cell lymphoma (CTCL). Available beginning December 2025, LYMPHIR generated $9.2 million in revenue in less than one full year on the market. As of mid-December 2026, 57 institutions had ordered LYMPHIR, approximately 30 more are able to order it when a patient need arises, and an additional 20 institutions are in the formulary review process,” said Leonard Mazur, Chairman and Chief Executive Officer of Citius Oncology.
+“In October, we entered fiscal 2027 with a full field team working nationwide, an advantage we did not have for most of fiscal 2026. Orders have increased since the team was deployed in August, and wholesalers purchased more LYMPHIR in October and November than in the entire fiscal fourth quarter of 2026. That momentum continues as we prepare to close out calendar 2026,” added Mazur.
+“Our priorities for fiscal 2027 are to broaden adoption of LYMPHIR at major medical institutions and community infusion centers , supported by the $7.0 million in gross proceeds we raised in December and continued growth in LYMPHIR sales,” concluded Mazur.
+1/8
+Fiscal Year 2026 Business Highlights and Subsequent Developments
+● | LYMPHIR (denileukin diftitox-cxdl) was made commercially available in the U.S. in December 2025 for adult patients with relapsed or refractory Stage I–III CTCL after at least one prior systemic therapy;
+● | Reached 57 ordering institutions as of December 15, 2026, including academic oncology centers, leading National Comprehensive Cancer Network (NCCN) institutions and community infusion centers. Approximately 30 additional institutions either have LYMPHIR on formulary or are able to order it, and 20 more are in the formulary review process, which reflects progress on the Company’s target of formulary inclusion at 100 priority institutions by calendar year-end 2026;
+● | Expanded the commercial organization by 21 field-based professionals and eight medical science liaisons through EVERSANA, the Company’s exclusive commercialization partner, with the full team operational since August 2026;
+● | Reported continued ordering growth after fiscal year end (preliminary and unaudited):
+o | U.S. wholesalers purchased 384 units in October 2026 and 576 units in November 2026, a total of 960 units, compared to 792 units in the fiscal fourth quarter and 360 units in the fiscal third quarter;
+o | Institutions ordered 355 vials from wholesalers in October 2026 and 421 vials in November 2026, compared to a monthly average of approximately 317 vials in the fiscal fourth quarter;
+● | Submitted a Federal Supply Schedule application in August 2026 to make LYMPHIR available to Veterans Affairs institutions. The Company expects approval by March 2027;
+● | Presented health-related quality of life results from pivotal Study 302 in an oral session at the EORTC-CLTG 2026 Annual Meeting in Berlin in October 2026:
+o | Among 25 responders, mean Skindex-29 total scores improved by 5.38 to 13.69 points from baseline across assessments;
+o | Of 41 patients with significant itch at baseline, 13 (32%) had a clinically meaningful and sustained reduction;
+o | These analyses were exploratory and descriptive. The study was not designed or powered to evaluate these outcomes, and the results are not included in the LYMPHIR Prescribing Information; and,
+● | Continued to evaluate strategic alternatives with Jefferies LLC as exclusive financial advisor. There can be no assurance that this process will result in a transaction.
+Fiscal Year 2026 Financial Highlights and Subsequent Developments
+● | Secured $7.0 million in gross proceeds from a $4.0 million registered direct offering in December 2026 and $3.0 million under an amended term loan agreement;
+● | Cash and cash equivalents of $6.5 million as of September 30, 2026, compared to $3.9 million as of September 30, 2025. This does not include the $7.0 million in gross proceeds from the December 2026 equity offering and term loan funding;
+● | Available funds, together with funding from Citius Pharma and after giving effect to the December 2026 financings, are expected to be sufficient to fund operations through March 2027;
+● | Financing activity during fiscal 2026 included approximately $18.0 million in gross proceeds from a December 2025 equity offering, approximately $11.5 million in gross proceeds from a warrant inducement transaction in May 2026, and $10.0 million funded in May 2026 under a term loan agreement;
+2/8
+● | Revenue of $9.2 million for the year ended September 30, 2026, reflecting LYMPHIR sales since the December 2025 launch. The Company had no revenue in the comparable prior-year period;
+● | Gross profit of $6.7 million for the year ended September 30, 2026;
+● | R&D expenses of $4.5 million for the year ended September 30, 2026, compared to $6.4 million for the year ended September 30, 2025;
+● | G&A expenses of $37.3 million for the year ended September 30, 2026, compared to $8.8 million for the year ended September 30, 2025;
+● | Stock-based compensation expense of $13.1 million for the year ended September 30, 2026, compared to $8.3 million for the year ended September 30, 2025; and
+● | Net loss of $52.8 million, or $(0.52) per share, for the year ended September 30, 2026, compared to a net loss of $24.8 million, or $(0.34) per share, for the year ended September 30, 2025.
+The Company recognizes revenue when wholesaler orders for LYMPHIR are fulfilled, net of estimated gross-to-net adjustments. Institutional vial orders are placed with wholesalers and are not a direct measure of Company revenue. Unit and vial data for periods after September 30, 2026 are preliminary, unaudited and subject to quarter-end closing procedures.
+About LYMPHIR® (denileukin diftitox-cxdl)
+LYMPHIR is a targeted immunotherapy for relapsed or refractory cutaneous T-cell lymphoma (CTCL) indicated for use in Stage I–III disease after at least one prior systemic therapy. It is a recombinant fusion protein that combines the IL-2 receptor binding domain with diphtheria toxin (DT) fragments. The agent specifically binds to IL-2 receptors on the cell surface, causing DT fragments that have entered cells to inhibit protein synthesis, resulting in cell death. Denileukin diftitox-cxdl has demonstrated the ability to deplete immunosuppressive regulatory T lymphocytes (Tregs) and antitumor activity through a direct cytocidal action on IL-2R-expressing tumors. LYMPHIR was approved by the FDA and subsequently launched in the U.S. in December 2025.
+INDICATION
+LYMPHIR is an IL2-receptor-directed cytotoxin indicated for the treatment of adult patients with relapsed or refractory Stage I–III cutaneous T-cell lymphoma (CTCL) after at least one prior systemic therapy.
+IMPORTANT SAFETY INFORMATION
+BOXED WARNING: CAPILLARY LEAK SYNDROME
+Capillary leak syndrome (CLS), including life-threatening or fatal cases, can occur in patients receiving LYMPHIR. Monitor patients for signs and symptoms of CLS during treatment. Withhold LYMPHIR until CLS resolves, or permanently discontinue based on severity.
+WARNINGS AND PRECAUTIONS
+Capillary Leak Syndrome: CLS occurred in 27% of patients in the pooled safety population, including one fatal case. Monitor weight, new onset or worsening edema, dyspnea and blood pressure, and check serum albumin before each treatment cycle. Withhold, reduce the dose of, or permanently discontinue LYMPHIR based on severity.
+3/8
+Visual Impairment: Visual impairment, most commonly blurred vision, occurred in 9% of patients. Perform an ophthalmic examination at baseline and as clinically indicated. Refer patients with new visual symptoms for ophthalmologic evaluation.
+Infusion-Related Reactions: Infusion-related reactions occurred in 69% of patients, most often in Cycles 1 and 2. Premedicate patients before each infusion in the first three cycles. Monitor patients during infusion and interrupt or discontinue LYMPHIR based on severity.
+Hepatotoxicity: Elevations of ALT and AST were common. Monitor liver enzymes and bilirubin at baseline and during treatment. Withhold, reduce the dose of, or permanently discontinue LYMPHIR based on severity.
+Embryo-Fetal Toxicity: LYMPHIR can cause fetal harm. Verify pregnancy status before starting treatment. Advise females of reproductive potential to use effective contraception during treatment and for 7 days after the last dose.
+ADVERSE REACTIONS
+The most common adverse reactions (≥20%), including laboratory abnormalities, were increased transaminases, decreased albumin, nausea, edema, decreased hemoglobin, fatigue, musculoskeletal pain, rash, chills, constipation, pyrexia and capillary leak syndrome.
+USE IN SPECIFIC POPULATIONS
+Pregnancy: Advise pregnant women of the potential risk to a fetus.
+Lactation: Advise women not to breastfeed during treatment and for 7 days after the last dose.
+Females and Males of Reproductive Potential: Based on findings in rats, LYMPHIR may impair male fertility.
+Pediatric Use: Safety and effectiveness in pediatric patients have not been established.
+Geriatric Use: Clinical studies of LYMPHIR did not include sufficient numbers of patients aged 65 and older to determine whether they respond differently from younger patients.
+To report suspected adverse reactions, contact Citius Oncology at 1-844-459-6744 or the FDA at 1-800-FDA-1088 or www.fda.gov/medwatch.
+Please see the full Prescribing Information, including the Boxed Warning, at www.lymphirhcp.com.
+About Citius Oncology, Inc.
+Citius Oncology, Inc. (Nasdaq: CTOR) is a platform to develop and commercialize novel targeted oncology therapies. In December 2025, Citius Oncology launched LYMPHIR, approved by the FDA for the treatment of adults with relapsed or refractory Stage I–III CTCL after at least one prior systemic therapy. Management estimates the initial CTCL market for LYMPHIR currently exceeds $400 million, is growing, and is underserved by existing therapies. Robust intellectual property protections that span orphan drug designation, complex technology, trade secrets, and pending patents for immuno-oncology use as a combination therapy with checkpoint inhibitors would further support Citius Oncology’s competitive positioning. For more information, please visit www.citiusonc.com.
+4/8
+About Citius Pharmaceuticals, Inc.
+Citius Pharmaceuticals, Inc. (Nasdaq: CTXR) is a biopharmaceutical company dedicated to the development and commercialization of first-in-class critical care products. Citius Pharma is the majority owner of Citius Oncology. In December 2025, Citius Oncology launched LYMPHIR, a targeted immunotherapy for the treatment of adults with relapsed or refractory Stage I–III CTCL after at least one prior systemic therapy. Citius Pharma’s late-stage pipeline also includes Mino-Lok®, a catheter lock solution to salvage catheters in patients with catheter-related bloodstream infections, and CITI-002 (Halo-Lido), a topical formulation for the relief of hemorrhoids. A pivotal Phase 3 trial for Mino-Lok and a Phase 2b trial for Halo-Lido were completed in 2023. Mino-Lok met primary and secondary endpoints of its Phase 3 trial. Citius Pharma is actively engaged with the FDA to outline next steps for both programs. For more information, please visit www.citiuspharma.com.
+Forward-Looking Statements
+This press release contains “forward-looking statements” within the meaning of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934. Such statements are made based on our expectations and beliefs concerning future events impacting Citius Oncology. You can identify these statements by the fact that they use words such as “will,” “anticipate,” “estimate,” “expect,” “plan,” “should,” and “may” and other words and terms of similar meaning or use of future dates. Forward-looking statements are based on management’s current expectations and are subject to risks and uncertainties that could negatively affect our business, operating results, financial condition and stock price. Factors that could cause actual results to differ materially from those currently anticipated include: the possibility that the preliminary, unaudited unit information in this press release may differ from our final results upon completion of quarter-end closing procedures; monthly and quarterly shipments may fluctuate based on wholesaler purchasing patterns and inventory levels; recent ordering trends, including the increases in wholesaler purchases and institutional vial orders in October and November 2026, may not continue; substantial doubt about our ability to continue as a going concern, and our expectation that our available funds, together with funding from Citius Pharma, will be sufficient to fund operations through March 2027; our need for substantial additional funds and our ability to raise additional money to fund our operations for at least the next 12 months as a going concern; dilution to our stockholders from future equity offerings and the exercise of outstanding warrants; our cash resources are expected to fund operations only through March 2027, and we may not satisfy the net revenue and liquidity milestones required to draw additional term loan tranches, including the requirement that we enter into a definitive acquisition agreement with an unaffiliated entity by March 31, 2027 in order to access Tranche 4B; our ability to successfully commercialize LYMPHIR and establish a sustainable revenue stream; our ability to regain compliance with Nasdaq’s continued listing standards by April 19, 2027; whether our evaluation of strategic alternatives will result in any transaction, and the timing and terms of any such transaction; the estimated markets for LYMPHIR and our product candidates and the acceptance thereof by any market; physician and patient acceptance of LYMPHIR in a competitive treatment landscape; the timing of, and our ability to obtain, approval of our Federal Supply Schedule application to make LYMPHIR available to Veterans Affairs institutions; our ability to obtain, perform under, and maintain third-party agreements and relationships, including our ability to complete the transfer of LYMPHIR bulk drug substance manufacturing to our new contract manufacturer, obtain regulatory approval of the new manufacturing site, and maintain continuity of commercial supply during the transition; claims the former manufacturer of LYMPHIR drug substance may assert in connection with approximately $19.3 million of termination fees that remain unpaid; our payment obligations to Dr. Reddy's, including the remaining deferred approval milestone, and to Eisai, including unpaid invoices and accrued interest, and the risk of losing our LYMPHIR license rights for nonpayment; our reliance on third-party logistics providers, distributors, and specialty pharmacies to support commercial operations; our ability to educate providers and payers, secure adequate reimbursement, and maintain uninterrupted product supply; our ability to secure and maintain strategic partnerships and expand international access to LYMPHIR; risks relating to the results of research and development activities; our ability to procure cGMP commercial-scale supply; risks related to our growth strategy; patent and intellectual property matters; government regulation; as well as other risks described in our Securities and Exchange Commission (“SEC”) filings. Accordingly, these forward-looking statements do not constitute guarantees of future performance, and you are cautioned not to place undue reliance on these forward-looking statements. Risks regarding our business are described in detail in our SEC filings, which are available on the SEC’s website at www.sec.gov, including in Citius Oncology’s Annual Report on Form 10-K for the year ended September 30, 2026, filed with the SEC on December 23, 2026. These forward-looking statements speak only as of the date hereof, and we expressly disclaim any obligation or undertaking to release publicly any updates or revisions to any forward-looking statements contained herein, except as required by law.
+Contacts
+Investor Contact:
+Ilanit Allen
+ir@citiuspharma.com
+908-967-6677 x113
+Media Contact:
+STiR-communications
+Greg Salsburg
+Greg@STiR-communications.com
+Financials Follow
+5/8
+CITIUS ONCOLOGY, INC.
+CONSOLIDATED BALANCE SHEETS
+SEPTEMBER 30, 2026 AND 2025
+2026 | 2025
+Current Assets:
+Cash and cash equivalents | $ | 6,466,610 | $ | 3,924,908
+Accounts receivable, net of allowances | 1,514,408 | —
+Inventory | 20,311,436 | 22,286,693
+Prepaid expenses and other current assets | 2,536,594 | 1,331,280
+Other Receivable | 2,531,280
+Total Current Assets | 33,360,328 | 27,542,881
+Other Assets:
+Intangible assets, net of accumulated amortization | 67,665,625 | 73,400,000
+Total Other Assets | 67,665,625 | 73,400,000
+Total Assets | $ | 101,025,953 | $ | 100,942,881
+LIABILITIES AND STOCKHOLDERS’ EQUITY
+Current Liabilities:
+Accounts payable | $ | 7,383,511 | $ | 13,234,684
+License payable | 15,350,000 | 22,650,000
+Accrued expenses | 25,670,064 | 4,093,124
+Due to related party | 8,893,886 | 9,513,771
+Total Current Liabilities | 57,297,461 | 49,491,579
+Notes payable, net of deferred financing costs | 6,679,399 | —
+Deferred tax liability | 2,603,295 | 2,784,960
+Note payable to related party | 3,800,111 | 3,800,111
+Total Liabilities | 70,380,266 | 56,076,650
+Stockholders’ Equity:
+Preferred stock - $0.0001 par value; 10,000,000 shares authorized: no shares issued and outstanding | — | —
+Common stock - $0.0001 par value; 400,000,000 shares authorized at September 30, 2026 and 2025; 105,758,982 and 83,513,442 shares issued and outstanding at September 30, 2026 and 2025, respectively | 10,576 | 8,351
+Additional paid-in capital | 147,507,732 | 108,897,836
+Accumulated deficit | (116,872,621 | ) | (64,039,956 | )
+Total Stockholders’ Equity | 30,645,687 | 44,866,231
+Total Liabilities and Stockholders’ Equity | $ | 101,025,953 | $ | 100,942,881
+6/8
+CITIUS ONCOLOGY, INC.
+CONSOLIDATED STATEMENTS OF OPERATIONS
+FOR THE YEARS ENDED SEPTEMBER 30, 2026 AND 2025
+2026 | 2025
+Revenues | $ | 9,206,119 | $ | —
+Cost of revenues | (2,492,154 | ) | —
+Gross Profit | 6,713,965 | —
+Operating Expenses:
+Research and development | 4,533,525 | 6,418,334
+Amortization of intangible assets | 5,734,375 | —
+General and administrative | 37,290,097 | 8,783,997
+Stock-based compensation – general and administrative | 13,069,299 | 8,320,419
+Total Operating Expenses | 60,627,296 | 23,522,750
+Operating loss | (53,913,331 | ) | (23,522,750 | )
+Other Income (Expense)
+Interest income | 255,932 | 36,373
+Gain on sale of New Jersey net operating losses | 1,762,000 | —
+Amortization of deferred financing costs | (448,730 | ) | —
+Interest expense | (670,201 | ) | (218,032 | )
+Total Other Income (Expense), Net | 899,001 | (181,659 | )
+Loss before Income Taxes | (53,014,330 | ) | (23,704,409 | )
+Income tax expense (benefit) | (181,665 | ) | 1,056,960
+Net Loss | $ | (52,832,665 | ) | $ | (24,761,369 | )
+Net Loss Per Share – Basic and Diluted | $ | (0.52 | ) | $ | (0.34 | )
+Weighted Average Common Shares Outstanding – Basic and Diluted | 102,041,308 | 73,267,969
+7/8
+CITIUS ONCOLOGY, INC.
+CONSOLIDATED STATEMENTS OF CASH FLOWS
+FOR THE YEARS ENDED SEPTEMBER 30, 2026 AND 2025
+2026 | 2025
+Cash Flows From Operating Activities:
+Net loss | $ | (52,832,665 | ) | $ | (24,761,369 | )
+Adjustments to reconcile net loss to net cash used in operating activities:
+Stock-based compensation expense | 13,069,299 | 8,320,419
+Amortization of intangible assets | 5,734,375 | -
+Amortization of deferred financing costs | 448,730 | -
+Deferred income tax expense (benefit) | (181,665 | ) | 1,056,960
+Changes in operating assets and liabilities:
+Accounts receivable | (1,514,408 | ) | -
+Inventory | (261,337 | ) | (12,649,207 | )
+Prepaid expenses | (1,500,000 | ) | -
+Accounts payable | (5,851,173 | ) | 9,523,062
+Accrued expenses | 19,814,440 | 4,093,124
+Due to related party | (619,885 | ) | 8,924,965
+Net Cash (Used in) Operating Activities | (23,694,289 | ) | (5,492,046 | )
+Cash Flows From Investing Activities:
+License payments | (7,300,000 | ) | (5,750,000 | )
+Net Cash Used In Investing Activities | (7,300,000 | ) | (5,750,000 | )
+Cash Flows From Financing Activities:
+Net proceeds from notes payable | 9,635,000 | -
+Deferred financing costs | (892,551 | ) | -
+Net proceeds from exercise of warrants and pre-funded warrants | 9,730,818 | -
+Net proceeds from issuance of common stock | 15,062,724 | 15,166,842
+Net Cash Provided By Financing Activities | 33,535,991 | 15,166,842
+Net Change in Cash and Cash Equivalents | 2,541,702 | 3,924,796
+Cash and Cash Equivalents – Beginning of Year | 3,924,908 | 112
+Cash and Cash Equivalents – End of Year | $ | 6,466,610 | $ | 3,924,908
+Supplemental Disclosures of Cash Flow Information and Non-cash Activities:
+Warrants issued for loan agreement included in deferred financing costs | $ | 749,280 | $ | -
+Deferred financing costs included in accrued expenses | $ | 1,762,500 | $ | -
+Inventory transferred to other assets | $ | 2,236,594 | $ | -
+Net prepaid manufacturing transferred to inventory | $ | - | $ | 1,368,720
+Interest Paid | $ | 538,627 | $ | 187,389
+8/8

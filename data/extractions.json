@@ -3330,5 +3330,124 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/ea031562301ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/0001213900-26-130282-index.htm",
     "saved_at": "2026-12-23T06:12:02+08:00"
+  },
+  {
+    "cik": "1851484",
+    "company": "CITIUS ONCOLOGY, INC.",
+    "accession": "0001213900-26-132617",
+    "release_date": "2026-12-23",
+    "period_end": "2026-09-30",
+    "period_label": "no quarterly results given (fiscal year ended 30 September 2026)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "LYMPHIR brought in $9.2 million of revenue in less than a full year on the market.",
+        "quote": "Available beginning December 2025, LYMPHIR generated $9.2 million in revenue in less than one full year on the market."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "Wholesalers bought more LYMPHIR in October and November 2026 than in the whole fiscal fourth quarter.",
+        "quote": "wholesalers purchased more LYMPHIR in October and November than in the entire fiscal fourth quarter of 2026"
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The net loss for the year was $52.8 million, up from $24.8 million the year before.",
+        "quote": "Net loss of $52.8 million, or $(0.52) per share, for the year ended September 30, 2026, compared to a net loss of $24.8 million, or $(0.34) per share, for the year ended September 30, 2025"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "Available funds, with funding from Citius Pharma and the December 2026 financings, are expected to fund operations through March 2027.",
+        "quote": "Available funds, together with funding from Citius Pharma and after giving effect to the December 2026 financings, are expected to be sufficient to fund operations through March 2027"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO speaks of momentum and rising orders, while the highlights report a larger net loss and funds expected to last through March 2027."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1851484-0001213900-26-132617.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/ea031640401ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/0001213900-26-132617-index.htm",
+    "saved_at": "2026-12-30T06:12:06+08:00"
+  },
+  {
+    "cik": "1726978",
+    "company": "Goosehead Insurance, Inc.",
+    "accession": "0001726978-26-000103",
+    "release_date": "2026-12-23",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 110.118,
+        "unit": "USD millions",
+        "quote": "Total revenues | 110,118"
+      },
+      "operating_income": {
+        "value": 22.877,
+        "unit": "USD millions",
+        "quote": "Income from operations | 22,877"
+      },
+      "net_income": {
+        "value": 6.888,
+        "unit": "USD millions",
+        "quote": "Net Income attributable to Goosehead Insurance, Inc. | $ | 6,888"
+      },
+      "diluted_eps": {
+        "value": 0.28,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.28"
+      }
+    },
+    "guidance": {
+      "text": "The company reaffirms its full year 2026 guidance: total revenues are expected to grow organically between 12% and 19%.",
+      "quote": "Total revenues are expected to grow organically between 12% and 19%"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the third quarter was strong, with total revenue up 17% and core revenue up 13%.",
+        "quote": "We delivered strong third quarter results, with total revenue of $110.1 million, up 17%, and core revenue of $94.7 million, up 13%"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "Third quarter net income fell to $12.4 million from $13.9 million a year ago.",
+        "quote": "Third quarter net income of $12.4 million decreased from net income of $13.9 million a year ago"
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The Adjusted EBITDA Margin fell 3 percentage points from the prior-year period to 30%.",
+        "quote": "Adjusted EBITDA Margin* decreased 3 percentage points over the prior-year period to 30%"
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "Total operating expenses rose to $87.2 million from $71.5 million in the prior-year period.",
+        "quote": "Total operating expenses for the third quarter of 2026 were $87.2 million, up from $71.5 million in the prior-year period."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO calls the quarter strong and points to a substantial growth opportunity, while the highlights report lower net income and a lower margin."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1726978-0001726978-26-000103.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/a20260930-earningsrelease1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/0001726978-26-000103-index.htm",
+    "saved_at": "2026-12-30T06:12:06+08:00"
   }
 ]

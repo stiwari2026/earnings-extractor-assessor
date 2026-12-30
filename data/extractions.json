@@ -3449,5 +3449,109 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/a20260930-earningsrelease1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/0001726978-26-000103-index.htm",
     "saved_at": "2026-12-30T06:12:06+08:00"
+  },
+  {
+    "cik": "40570",
+    "company": "GEE Group Inc.",
+    "accession": "0001477932-26-007799",
+    "release_date": "2026-12-29",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 21.738,
+        "unit": "USD millions",
+        "quote": "NET REVENUES | 21,738"
+      },
+      "operating_income": {
+        "value": -14.145,
+        "unit": "USD millions",
+        "quote": "LOSS FROM OPERATIONS | (14,145"
+      },
+      "net_income": {
+        "value": -13.97,
+        "unit": "USD millions",
+        "quote": "CONSOLIDATED NET LOSS | $ | (13,970"
+      },
+      "diluted_eps": {
+        "value": -3.81,
+        "unit": "USD per share",
+        "quote": "Consolidated net loss per share | $ | (3.81"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Consolidated revenue for the quarter was $21.7 million, down from $23.5 million a year earlier.",
+        "quote": "Consolidated revenue of $21.7 million for the quarter ended September 30, 2026, compared with $23.5 million for the quarter ended September 30, 2025."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The net loss from continuing operations was $(14.0) million, or $(3.81) per diluted share, against $(613) thousand a year earlier.",
+        "quote": "Consolidated net loss from continuing operations of $(14.0) million, or $(3.81) per diluted share, for the quarter ended September 30, 2026, compared with $(613) thousand, or $(0.17) per diluted share, for the quarter ended September 30, 2025."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "Gross profit was $8.6 million and gross margin 39.7%, against $8.4 million and 35.8% a year earlier.",
+        "quote": "Gross profit and gross margin of $8.6 million and 39.7%, respectively, for the quarter ended September 30, 2026, compared with $8.4 million and 35.8%, respectively for the quarter ended September 30, 2025."
+      },
+      {
+        "id": "M4",
+        "topic": "costs",
+        "claim": "SG&A expenses were $9.4 million for the quarter, against $8.9 million a year earlier.",
+        "quote": "Selling, general and administrative expenses (\"SG&A\") of $9.4 million for the quarter ended September 30, 2026, compared with $8.9 million for the quarter ended September 30, 2025."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The highlights state lower revenue and a larger net loss with a goodwill impairment charge, beside a higher gross margin, in plain factual words."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/40570-0001477932-26-007799.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/40570/000147793226007799/job_ex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/40570/000147793226007799/0001477932-26-007799-index.htm",
+    "saved_at": "2026-12-31T06:11:57+08:00"
+  },
+  {
+    "cik": "1992508",
+    "company": "21Shares Ethereum Staking ETF",
+    "accession": "0001213900-26-133562",
+    "release_date": "2026-12-29",
+    "period_end": "2026-12-29",
+    "period_label": "fund closure announcement of 29 December 2026 (no quarterly results given)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "21shares says it will close and liquidate three US-listed ETFs after a routine review of its US product suite.",
+        "quote": "today announced that it will close and liquidate three U.S.-listed ETFs (each a “Trust” and collectively the “Trusts”). The decision follows a routine review of 21shares’ U.S. product suite."
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The release says shares of the Trusts are expected to stop trading at the close of regular trading on January 28, 2027.",
+        "quote": "shares of the Trusts are expected to cease trading on their respective exchanges at the close of regular trading on January 28, 2027."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The release describes the closure as following a routine review and sets out the dates and steps in plain factual words."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1992508-0001213900-26-133562.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1992508/000121390026133562/ea031672901ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1992508/000121390026133562/0001213900-26-133562-index.htm",
+    "saved_at": "2026-12-31T06:11:57+08:00"
   }
 ]
